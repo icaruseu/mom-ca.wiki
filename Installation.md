@@ -17,9 +17,7 @@ Set the JAVA_HOME environment variable, e.g. on Ubuntu mostly with:
 
 # Checkout the XRX Source Code
 
-Before you checkout the source code you should choose a short name for your project, e.g. _mom_ which stands for the MOnasteriuM project.
-
-Then checkout the actual source code from the git repository into a directory containing the short name and the suffix _XRX_, e.g. _mom.XRX_, using the following command:
+Checkout the actual source code from the git repository into a directory called _mom.XRX_ with the following command:
 
 `git clone https://github.com/icaruseu/mom-ca.git mom.XRX`
 
