@@ -1,4 +1,4 @@
-# Setup your Linux Environment
+# Setup Your Linux Environment
 
 * If you dont already have installed it, install __svn__, __git__ and __ant__ on your machine. E.g. on Ubuntu with:
 
@@ -19,14 +19,15 @@
 
 # Checkout the XRX Source Code
 
-* Before you checkout the source code you should choose a short name for your project, e.g. > mom which stands for the MOnasteriuM project
-* Then checkout the actual source code from the git repository into a directory containing the short name and the suffix > XRX, e.g. > mom.XRX, using the following command
+* Before you checkout the source code you should choose a short name for your project, e.g. _mom_ which stands for the MOnasteriuM project
+* Then checkout the actual source code from the git repository into a directory containing the short name and the suffix _XRX_, e.g. _mom.XRX_, using the following command:
 
 `git clone https://subversion.rrz.uni-koeln.de/svn/eXist-A/trunk/ mom.XRX`
 
 # Configure the XRX Server
 
-* Move into the created directory __mom.eXist-A__. Here you can find a configuration file called __build.properties.xml__ for server and project configuration.{code lang="xml"}
+* Move into the created directory __mom.eXist-A__. Here you can find a configuration file called __build.properties.xml__ for server and project configuration.
+{code lang="xml"}
 <XRX>
 	<!-- ################################ XRX Project Settings ######################## -->
 	<project-name>mom</project-name>
