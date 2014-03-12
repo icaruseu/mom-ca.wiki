@@ -48,7 +48,7 @@
     <collection-cache>256</collection-cache>
     <lucene-buffer>256</lucene-buffer>
     <backup-cron-trigger>0 0 4 * * ?</backup-cron-trigger>
-    <revision>17527</revision>
+    <revision></revision>
   </exist>
 
   <!-- ################################ Jetty Settings ################################ -->
