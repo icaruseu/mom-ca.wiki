@@ -2,19 +2,18 @@
 
 If you dont already have installed it, install __svn__, __git__ and __ant__ on your machine. E.g. on Ubuntu with: 
 
-`sudo apt-get install ant
-sudo apt-get install svn
-sudo apt-get install git`
+`sudo apt-get install ant`
+`sudo apt-get install svn`
+`sudo apt-get install git`
 
-* on a production server open a suoder terminal (assuming that the name of the sudoer is 'exist'), e.g. with: 
+On a production server, open a suoder terminal (assuming that the name of the sudoer is 'exist'), e.g. with: 
 `sudo -u exist -i`
 
+Set the JAVA_HOME environment variable, e.g. on Ubuntu mostly with:
+`export JAVA_HOME="/usr/lib/jvm/default-java"`
 
-* Set the JAVA_HOME environment variable, e.g. on Ubuntu mostly with: {code}
-export JAVA_HOME="/usr/lib/jvm/default-java"
-{/code}
 
-=(2) Checkout the XRX Source Code=
+# Checkout the XRX Source Code
 
 * Before you checkout the source code you should choose a short name for your project, e.g. __mom__ which stands for the MOnasteriuM project
 * Then checkout the actual source code from the SVN repository into a directory containing the short name and the suffix 'eXist -A', e.g. mom.eXist-A, using the following command{code}svn co https://subversion.rrz.uni-koeln.de/svn/eXist-A/trunk/ mom.eXist-A{/code}
