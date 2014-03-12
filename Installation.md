@@ -23,7 +23,7 @@ Checkout the actual source code from the git repository into a directory called 
 
 # Configure the XRX Server
 
-Move into the created directory _mom.eXist-A_. Here you can find a configuration file called _build.properties.xml_ for server and project configuration.
+Move into the created directory _mom.XRX_. Here you can find a configuration file called _build.properties.xml_ for server and project configuration.
 ```xml
 <XRX>
   <!-- ################################ XRX Project Settings ################################ -->
