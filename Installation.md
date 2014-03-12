@@ -22,7 +22,7 @@
 * Before you checkout the source code you should choose a short name for your project, e.g. _mom_ which stands for the MOnasteriuM project
 * Then checkout the actual source code from the git repository into a directory containing the short name and the suffix _XRX_, e.g. _mom.XRX_, using the following command:
 
-`git clone https://subversion.rrz.uni-koeln.de/svn/eXist-A/trunk/ mom.XRX`
+`git clone https://github.com/icaruseu/mom-ca.git mom.XRX`
 
 # Configure the XRX Server
 
@@ -60,14 +60,12 @@
 </XRX>
 ```
 
-=(4) Install the XRX Server=
+# Install the XRX Server
+* Install the XRX environment by calling the following ant task:
 
-* if a directory called 'localhost' already exists remove it {code}
-rm -rf localhost
-{/code}
-* Install the XRX environment by calling the following ant task {code}ant install{/code}
+`ant install`
 
-=(5) Starting and Stopping the Server=
+# Starting and Stopping the Server
 
 * You can start the server with {code}
 ant start
