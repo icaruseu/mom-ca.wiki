@@ -1,9 +1,8 @@
 # Setup your Linux Environment
 
-If you dont already have installed it, install __svn__, __git__ and __ant__ on your machine. E.g. on Ubuntu with: 
-
-`sudo apt-get install ant`
-`sudo apt-get install svn`
+If you dont already have installed it, install __svn__, __git__ and __ant__ on your machine. E.g. on Ubuntu with:
+`sudo apt-get install ant` 
+`sudo apt-get install svn` 
 `sudo apt-get install git`
 
 On a production server, open a suoder terminal (assuming that the name of the sudoer is 'exist'), e.g. with: 
@@ -18,7 +17,7 @@ Set the JAVA_HOME environment variable, e.g. on Ubuntu mostly with:
 * Before you checkout the source code you should choose a short name for your project, e.g. __mom__ which stands for the MOnasteriuM project
 * Then checkout the actual source code from the SVN repository into a directory containing the short name and the suffix 'eXist -A', e.g. mom.eXist-A, using the following command{code}svn co https://subversion.rrz.uni-koeln.de/svn/eXist-A/trunk/ mom.eXist-A{/code}
 
-=(3) Configure the XRX Server=
+# Configure the XRX Server
 
 * Move into the created directory __mom.eXist-A__. Here you can find a configuration file called __build.properties.xml__ for server and project configuration.{code lang="xml"}
 <XRX>
