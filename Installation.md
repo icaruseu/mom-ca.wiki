@@ -57,12 +57,12 @@ Move into the created directory _mom.eXist-A_. Here you can find a configuration
 </XRX>
 ```
 
-# Installing the XRX Server
+# Install the XRX Server
 Install the XRX environment by calling the following ant task:
 
 `ant install`
 
-# Starting and Stopping the XRX Server
+# Start and Stop the XRX Server
 
 Start the server with:
 
