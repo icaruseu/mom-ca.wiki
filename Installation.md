@@ -28,20 +28,20 @@
 
 * Move into the created directory _mom.eXist-A_. Here you can find a configuration file called _build.properties.xml_ for server and project configuration.
 `<XRX>
-  <!-- ################################ XRX Project Settings ################################ -->
-  <project-name>mom</project-name>
-  <deploy>core/**,mom/**</deploy>
-  <password></password>
+    <!-- ################################ XRX Project Settings ################################ -->
+    <project-name>mom</project-name>
+    <deploy>core/**,mom/**</deploy>
+    <password></password>
 
 
-  <!-- ################################ Java Settings ################################ -->
-  <java>
-    <initmemory>256</initmemory>
-    <maxmemory>2048</maxmemory>
-  </java>
+    <!-- ################################ Java Settings ################################ -->
+    <java>
+        <initmemory>256</initmemory>
+        <maxmemory>2048</maxmemory>
+    </java>
 
 
-  <!-- ################################ eXist Settings ################################ -->
+    <!-- ################################ eXist Settings ################################ -->
   <exist>
     <cache-size>256</cache-size>
     <!-- if there are very large collections in your database, more than 5000 
