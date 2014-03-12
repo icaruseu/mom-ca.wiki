@@ -66,47 +66,18 @@ Install the XRX environment by calling the following ant task:
 
 # Starting and Stopping the Server
 
-You can start the server with:
+Start the server with:
 
 `ant start`
 
-* restart it with {code}
-ant restart
-{/code}
-* and stop it with {code}
-ant stop
-{/code}
-* After starting the server your project's homepage is reachable under [http://localhost:8181]  (assuming that you configured port 8181 in __build.properties__)
-* eXist's administration tools are available under [http://localhost:8181/apps/dashboard/]
+Restart the server with:
 
-=(6) Compile your custom Source Code=
+`ant restart`
 
-===Compile your XRX project===
+Stop the server with:
 
-* to compile your XRX project use {code}
-ant compile-xrx-project
-{/code}
-* to compile a specific app use {code}
-ant compile-xrx-app -Dapp=charter
-{/code}
-assuming that the name of the app is 'charter'
-* if you want to update eXist's index configuration files use {code}
-ant deploy-exist-xconf 
-{/code}
-Don't forget to reindex the database collections for which you have changed the index configuration
+`ant stop`
 
-===Compile your XQuery (eXist) extensions===
+After starting the server, your project's homepage is reachable under <http://localhost:8181>  (assuming that you configured port 8181 in _build.properties.xml_)
 
-* if you made extensions for eXist's source code you can compile them with the following Ant target{code}
-ant deploy-my-exist
-{/code}
-stop eXist before calling this ant target! 
-
-===Compile your XForms (betterFORM) extensions===
-
-* if you made some custom controls or functions for betterFORM's XForms processor use the following ant target (production environment){code}
-ant deploy-my-betterform
-{/code}
-* or this target in a development environment to have all client side debug information available {code}
-ant deploy-my-betterform-exploded
-{/code}
+eXist's administration tools are available under <http://localhost:8181/apps/dashboard/>
