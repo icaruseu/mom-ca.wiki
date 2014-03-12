@@ -76,6 +76,6 @@ Stop the server with:
 
 `ant stop`
 
-After starting the server, your project's homepage is reachable under <http://localhost:8181>  (assuming that you configured port _8181_ in _build.properties.xml_ and installed the platform on a _localhost_)
+After starting the server, your project's homepage is reachable under <http://localhost:8181>  (assuming that you configured port _8181_ in _build.properties.xml_ and installed the platform on a _localhost_).
 
-eXist's administration tools are available under <http://localhost:8181/apps/dashboard/>
+eXist's administration tools are available under <http://localhost:8181/apps/dashboard/>.
