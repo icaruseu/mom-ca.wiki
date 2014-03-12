@@ -1,14 +1,14 @@
 # (1) Setup your Linux Environment
 
-* If you dont already have installed it, install __svn__, __git__ and __ant__ on your machine. E.g. on Ubuntu with: {code}
-sudo apt-get install ant
-sudo apt-get install svn
-sudo apt-get install git
+If you dont already have installed it, install __svn__, __git__ and __ant__ on your machine. E.g. on Ubuntu with: 
 
-{/code}
-* on a production server open a suoder terminal (assuming that the name of the sudoer is 'exist'), e.g. with: {code}
-sudo -u exist -i
-{/code}
+`sudo apt-get install ant`
+`sudo apt-get install svn`
+`sudo apt-get install git`
+
+* on a production server open a suoder terminal (assuming that the name of the sudoer is 'exist'), e.g. with: 
+`sudo -u exist -i`
+
 
 * Set the JAVA_HOME environment variable, e.g. on Ubuntu mostly with: {code}
 export JAVA_HOME="/usr/lib/jvm/default-java"
