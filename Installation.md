@@ -1,8 +1,11 @@
 # Setup your Linux Environment
 
 If you dont already have installed it, install __svn__, __git__ and __ant__ on your machine. E.g. on Ubuntu with:
-`sudo apt-get install ant` 
-`sudo apt-get install svn` 
+
+`sudo apt-get install ant`
+
+`sudo apt-get install svn`
+
 `sudo apt-get install git`
 
 On a production server, open a suoder terminal (assuming that the name of the sudoer is 'exist'), e.g. with: 
