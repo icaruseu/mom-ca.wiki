@@ -19,8 +19,8 @@
 
 # Checkout the XRX Source Code
 
-* Before you checkout the source code you should choose a short name for your project, e.g. __mom__ which stands for the MOnasteriuM project
-* Then checkout the actual source code from the git repository into a directory containing the short name and the suffix 'XRX', e.g. mom.XRX, using the following command
+* Before you checkout the source code you should choose a short name for your project, e.g. > mom which stands for the MOnasteriuM project
+* Then checkout the actual source code from the git repository into a directory containing the short name and the suffix > XRX, e.g. > mom.XRX, using the following command
 
 `git clone https://subversion.rrz.uni-koeln.de/svn/eXist-A/trunk/ mom.XRX`
 
