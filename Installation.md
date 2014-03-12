@@ -1,6 +1,6 @@
 # Setup Your Linux Environment
 
-* If you dont already have installed it, install __svn__, __git__ and __ant__ on your machine. E.g. on Ubuntu with:
+If you dont already have installed it, install __svn__, __git__ and __ant__ on your machine. E.g. on Ubuntu with:
 
 `sudo apt-get install ant`
 
@@ -8,19 +8,20 @@
 
 `sudo apt-get install git`
 
-* On a production server, open a suoder terminal (assuming that the name of the sudoer is 'exist'), e.g. with:
+On a production server, open a suoder terminal (assuming that the name of the sudoer is 'exist'), e.g. with:
 
 `sudo -u exist -i`
 
-* Set the JAVA_HOME environment variable, e.g. on Ubuntu mostly with:
+Set the JAVA_HOME environment variable, e.g. on Ubuntu mostly with:
 
 `export JAVA_HOME="/usr/lib/jvm/default-java"`
 
 
 # Checkout the XRX Source Code
 
-* Before you checkout the source code you should choose a short name for your project, e.g. _mom_ which stands for the MOnasteriuM project
-* Then checkout the actual source code from the git repository into a directory containing the short name and the suffix _XRX_, e.g. _mom.XRX_, using the following command:
+Before you checkout the source code you should choose a short name for your project, e.g. _mom_ which stands for the MOnasteriuM project.
+
+Then checkout the actual source code from the git repository into a directory containing the short name and the suffix _XRX_, e.g. _mom.XRX_, using the following command:
 
 `git clone https://github.com/icaruseu/mom-ca.git mom.XRX`
 
@@ -61,15 +62,16 @@
 ```
 
 # Install the XRX Server
-* Install the XRX environment by calling the following ant task:
+Install the XRX environment by calling the following ant task:
 
 `ant install`
 
 # Starting and Stopping the Server
 
-* You can start the server with {code}
-ant start
-{/code}
+You can start the server with:
+
+`ant start`
+
 * restart it with {code}
 ant restart
 {/code}
