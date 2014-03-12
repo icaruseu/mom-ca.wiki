@@ -12,7 +12,7 @@
 
 `sudo -u exist -i`
 
-Set the JAVA_HOME environment variable, e.g. on Ubuntu mostly with:
+* Set the JAVA_HOME environment variable, e.g. on Ubuntu mostly with:
 
 `export JAVA_HOME="/usr/lib/jvm/default-java"`
 
@@ -20,7 +20,9 @@ Set the JAVA_HOME environment variable, e.g. on Ubuntu mostly with:
 # Checkout the XRX Source Code
 
 * Before you checkout the source code you should choose a short name for your project, e.g. __mom__ which stands for the MOnasteriuM project
-* Then checkout the actual source code from the SVN repository into a directory containing the short name and the suffix 'eXist -A', e.g. mom.eXist-A, using the following command{code}svn co https://subversion.rrz.uni-koeln.de/svn/eXist-A/trunk/ mom.eXist-A{/code}
+* Then checkout the actual source code from the git repository into a directory containing the short name and the suffix 'XRX', e.g. mom.XRX, using the following command
+
+`git clone https://subversion.rrz.uni-koeln.de/svn/eXist-A/trunk/ mom.XRX`
 
 # Configure the XRX Server
 
