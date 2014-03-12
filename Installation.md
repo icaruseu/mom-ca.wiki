@@ -1,6 +1,6 @@
 # Setup Your Linux Environment
 
-If you dont already have installed it, install _git_ and _ant_ on your machine. E.g. on Ubuntu with:
+Install _git_ and _ant_ on your machine. E.g. on Ubuntu with:
 
 `sudo apt-get install ant`
 
