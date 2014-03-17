@@ -38,7 +38,7 @@ _mom_ is the short name for the MOM-CA platform. For MOM-CA, this configuration 
 
 ### **&lt;deploy&gt;core/\*\*,mom/\*\*&lt;/deploy&gt;**:
 
-The _core/\*\*,mom/\*\*_ setting is relevant for XRX deployment. MOM-CA depends on the so called XRX _core_ project and thus includes all directories and files below the [_core_ directory](../tree/master/my/XRX/src/core). XRX platforms reusing the MOM-CA platform configure _core/\*\*,mom/\*\*,in/\*\*_ here. 
+The `core/\*\*,mom/\*\*` setting is relevant for XRX deployment. MOM-CA depends on the so called XRX _core_ project and thus includes all directories and files below the [_core_ directory](../tree/master/my/XRX/src/core). XRX platforms reusing the MOM-CA platform configure, for example, `core/\*\*,mom/\*\*,in/\*\*` here. 
 
 ### **&lt;password/&gt;**:
 ### **&lt;initmemory/&gt;**:
