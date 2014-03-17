@@ -34,7 +34,7 @@ MOM-CA is an XRX application based on the [eXist Native XML Database](http://exi
 ```
 ### &lt;project-name&gt;mom&lt;/project-name&gt;
 
-_mom_ is the short name for the MOM-CA platform. For MOM-CA, do not change this configuration option. MOM-CA can be and was (re)used by other XRX platforms as a XRX application framework for collaborative archives in general. The Virtual German Charter Network ()
+_mom_ is the short name for the MOM-CA platform. For MOM-CA, this configuration option should not be changed. MOM-CA can be and was (re)used by [other XRX platforms](https://subversion.rrz.uni-koeln.de/trac/eXist-A/browser/trunk/my/XRX/src) as a XRX application framework for collaborative archives in general. The platform Virtuelles deutsches Urkundennetzwerk and Itinera Nova use their own short names _vdu_ and _in_.
 
 ### **&lt;deploy/&gt;**:
 ### **&lt;password/&gt;**:
