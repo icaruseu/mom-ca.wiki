@@ -32,7 +32,8 @@ MOM-CA is an XRX application based on the [eXist Native XML Database](http://exi
   </jetty>
 </XRX>
 ```
-1. **&lt;project-name/&gt;**: _mom_ is the short name for the MOM-CA platform. For MOM-CA, do not change this configuration option. MOM-CA can be also (re)used by other platforms as a XRX application framework for collaborative archives in general. 
+### 1. **&lt;project-name/&gt;**
+_mom_ is the short name for the MOM-CA platform. For MOM-CA, do not change this configuration option. MOM-CA can be also (re)used by other platforms as a XRX application framework for collaborative archives in general. 
 1. **&lt;deploy/&gt;**:
 1. **&lt;password/&gt;**:
 1. **&lt;initmemory/&gt;**:
