@@ -7,7 +7,9 @@ Welcome to the MOM-CA Wiki!
 
 **XRX Development**
 
-1. Eclipse
+1. Eclipse Development Envrionment
+1. Deploying XRX Code
+1. Committing Changes to the Git Repository
 
 
 
