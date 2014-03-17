@@ -8,7 +8,7 @@ Welcome to the MOM-CA Wiki!
 **Developer's Guide**
 
 1. Eclipse Development Envrionment
-1. Deploying XRX++ Code
+1. Compiling XRX++ Code
 1. Compiling eXist
 1. Compiling betterFORM
 1. Committing Changes to the Git Repository
