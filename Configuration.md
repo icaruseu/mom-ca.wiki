@@ -50,7 +50,7 @@ These settings are highly important since they configure the initial heap size o
 
 ### **&lt;cache-size&gt;256&lt;/cache-size&gt;**<br/>**&lt;collection-cache&gt;256&lt;/collection-cache&gt;**<br/>**&lt;lucene-buffer&gt;256&lt;/lucene-buffer&gt;**
 
-These settings are internally used by eXist for indexing, updating and querying (large) XML document collections. Together, these parameters should not be larger than one third of the maximum heap size. For detailed information see the [eXist configuration guide](http://exist-db.org/exist/apps/doc/configuration.xml#conf.xml)
+These cache and buffer settings are internally used by eXist for indexing, updating and querying (large) XML document collections. Together, these parameters should not be larger than one third of the maximum heap size. Assuming _4096_ megabytes maximum heap size, _256_ megabytes for each cache setting parameter may be a good choice. For detailed information, see the [eXist configuration guide](http://exist-db.org/exist/apps/doc/configuration.xml#conf.xml)
 
 ### **&lt;backup-cron-trigger/&gt;**
 
