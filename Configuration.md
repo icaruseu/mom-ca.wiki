@@ -11,7 +11,7 @@ MOM-CA is an XRX application based on the [eXist Native XML Database](http://exi
   <!-- ################################ Java Settings ################################ -->
   <java>
     <initmemory>256</initmemory>
-    <maxmemory>4096</maxmemory>
+    <maxmemory>6144</maxmemory>
   </java>
 
 
@@ -44,13 +44,13 @@ The `core/**,mom/**` setting is relevant for XRX application deployment. MOM-CA 
 
 An XRX platform needs a project password to perform security-critical tasks such as the registration of new users. <b>A password is required, not optional!</b> The password is at the same time the database password for the [eXist _admin_ user](http://exist-db.org/exist/apps/doc/security.xml#changing-admin-password), which is allowed to use all database administration tools, for example the [Java Admin Client](http://exist-db.org/exist/apps/doc/java-admin-client.xml). It is recommended to always use the same password on the development server and on the production server to avoid security conflicts when deploying files directly from development to production or vice versa.
 
-### **&lt;initmemory&gt;256&lt;/initmemory&gt;**<br/>**&lt;maxmemory&gt;4096&lt;/maxmemory&gt;**
+### **&lt;initmemory&gt;256&lt;/initmemory&gt;**<br/>**&lt;maxmemory&gt;6144&lt;/maxmemory&gt;**
 
-These settings are highly important, since they configure the initial heap size of the Java Virtual Machine (JVM) running the MOM-CA platform. The size of the parameters depends on the number of documents stored in the eXist database. For the currently about 400.000 XML documents, _4096_ megabytes maximum heap size and _256_ megabytes initial heap size may be a good choice. It is required to configure the heap size as a power of two and in megabytes, e.g. _512_, _1024_, _2048_ and so on. <b>Make sure that the maximum heap size parameter is under no circumstances greater than the size of free memory available on your Linux machine!</b> For more information about Java performance tuning see, for example, the [eXist tuning guide](http://exist-db.org/exist/apps/doc/tuning.xml#memory).
+These settings are highly important, since they configure the initial heap size of the Java Virtual Machine (JVM) running the MOM-CA platform. The size of the parameters depends on the number of documents stored in the eXist database. For the currently about 400.000 XML documents, _6144_ megabytes maximum heap size and _256_ megabytes initial heap size may be a good choice. It is required to configure the heap size as a power of two and in megabytes, e.g. _512_, _1024_, _2048_ and so on. <b>Make sure that the maximum heap size parameter is under no circumstances greater than the size of free memory available on your Linux machine!</b> For more information about Java performance tuning see, for example, the [eXist tuning guide](http://exist-db.org/exist/apps/doc/tuning.xml#memory).
 
 ### **&lt;cache-size&gt;256&lt;/cache-size&gt;**<br/>**&lt;collection-cache&gt;256&lt;/collection-cache&gt;**<br/>**&lt;lucene-buffer&gt;256&lt;/lucene-buffer&gt;**
 
-These cache and buffer settings are internally used by eXist for indexing, updating and querying (large) XML document collections. Together, these parameters should not be larger than one third of the maximum heap size configured above. Assuming _4096_ megabytes of maximum heap size, _256_ megabytes for each cache setting parameter may be a good choice. For detailed information, see the [eXist configuration guide](http://exist-db.org/exist/apps/doc/configuration.xml#conf.xml).
+These cache and buffer settings are internally used by eXist for indexing, updating and querying (large) XML document collections. Together, these parameters should not be larger than one third of the maximum heap size configured above. Assuming _6144_ megabytes of maximum heap size, _256_ megabytes for each cache setting parameter may be a good choice. For detailed information, see the [eXist configuration guide](http://exist-db.org/exist/apps/doc/configuration.xml#conf.xml).
 
 ### **&lt;backup-cron-trigger&gt;0 0 4 \* \* ?&lt;/backup-cron-trigger&gt;**
 
