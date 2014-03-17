@@ -58,8 +58,8 @@ It is recommended to configure a daily database backup for the MOM-CA data. The 
 
 ### **&lt;revision/&gt;**
 
-When upgrading the MOM-CA platform from one eXist version to another, there sometimes appeared critical bugs in the past. In such situations, it was necessary to use specific revisions of the _eXist Native XML Database_ for production containing the necessary bug fixes. For the current eXist 2.0 release, this parameter is not needed though.
+When upgrading the MOM-CA platform from one eXist version to another, there sometimes appeared critical bugs in the past. In such situations, it was necessary to not use a release but a specific revision of the _eXist Native XML Database_ for production that contained the necessary bug fixes. For the current eXist 2.0 release, however, this parameter is not needed.
 
-### **&lt;port/&gt;**:
-### **&lt;port-ssl/&gt;**:
-### **&lt;servername/&gt;**:
+### **&lt;port/&gt;**<br/>**&lt;port-ssl/&gt;**<br/>**&lt;servername/&gt;**
+
+These parameters configure the Jetty server.
