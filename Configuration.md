@@ -62,4 +62,4 @@ When upgrading the MOM-CA platform from one eXist version to another, there some
 
 ### **&lt;port&gt;8181&lt;/port&gt;**<br/>**&lt;port-ssl&gt;8484&lt;/port-ssl&gt;**<br/>**&lt;servername&gt;localhost&lt;/servername&gt;**
 
-These parameters configure the Jetty server. ort 
+These parameters configure the Jetty server and all of them are required. _Port_ specifies the server port where MOM-CA shall run. The eXist-Jetty-bundle in addition expects a port number for SSL connections different from the main port number. Although SSL conncections are currently not used by MOM-CA, this parameter is also required. _Servername_ specifies the name of the Linux machine where MOM-CA is running. In the case of a local development machine, specify _localhost_ here; on a publuc server specify the host name.   It is remarkable that the host name is different from the name of the proxy server. See the [eXist documentation](http://exist-db.org/exist/apps/doc/production_web_proxying.xml) for more information.
