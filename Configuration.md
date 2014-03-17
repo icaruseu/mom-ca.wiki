@@ -40,7 +40,10 @@ _mom_ is the short name for the MOM-CA platform. For MOM-CA, this configuration 
 
 The `core/**,mom/**` setting is relevant for XRX deployment. MOM-CA depends on the so called XRX _core_ project and thus includes all directories and files below the [_core_ directory](../tree/master/my/XRX/src/core). XRX platforms reusing the MOM-CA platform configure, for example, `core/**,mom/**,in/**` here to include the XRX _core_ source code as well as the MOM-CA source code. 
 
-### **&lt;password/&gt;**:
+### **&lt;password/&gt;**
+
+A XRX platform needs a project password to perform security critical tasks such as the registration of new users. The configuration of a password is required, not optional! The password is at the same time the database password for the eXist _admin_ user which is allowed to use all database administration tools. 
+
 ### **&lt;initmemory/&gt;**:
 ### **&lt;maxmemory/&gt;**:
 ### **&lt;cache-size/&gt;**:
