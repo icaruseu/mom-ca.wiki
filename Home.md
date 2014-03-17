@@ -15,6 +15,6 @@ Welcome to the MOM-CA Wiki!
 
 **XRX++ Development**
 
-1. Motivation for a XRX++ XML modeling language
+1. Motivation for an XRX++ XML modeling language
 
 
