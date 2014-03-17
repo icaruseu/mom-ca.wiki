@@ -48,10 +48,13 @@ An XRX platform needs a project password to perform security-critical tasks such
 
 These settings are highly important since they configure the initial heap size of the Java Virtual Machine (JVM) running the MOM-CA platform. The size of the parameters depends on the number of documents stored in the eXist database. For the currently about 400.000 XML documents _4096_ megabytes maximum heap size and _256_ megabytes initial heap size may be a good choice. It is required to configure the heap size as a power of two and in megabytes, e.g. _512_, _1024_, _2048_ and so on. For more information about Java performance tuning see, for example, the [eXist tuning guide](http://exist-db.org/exist/apps/doc/tuning.xml#memory).
 
-### **&lt;cache-size/&gt;**:
-### **&lt;collection-cache/&gt;**:
-### **&lt;lucene-buffer/&gt;**:
-### **&lt;backup-cron-trigger/&gt;**:
+### **&lt;cache-size&gt;256&lt;/cache-size&gt;**, **&lt;collection-cache&gt;256&lt;/collection-cache&gt;** and **&lt;lucene-buffer&gt;256&lt;/lucene-buffer&gt;**
+
+
+
+### **&lt;backup-cron-trigger/&gt;**
+
+
 ### **&lt;revision/&gt;**:
 ### **&lt;port/&gt;**:
 ### **&lt;port-ssl/&gt;**:
