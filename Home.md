@@ -1,4 +1,4 @@
-Welcome to the mom-ca wiki!
+Welcome to the MOM-CA Wiki!
 
 **Server Administration**
 
