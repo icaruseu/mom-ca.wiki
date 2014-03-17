@@ -58,7 +58,7 @@ It is recommended to configure a daily database backup for the MOM-CA data. The 
 
 ### **&lt;revision/&gt;**
 
-When upgrading the MOM-CA platform from one eXist version to another, there sometimes appeared critical bugs in the past. In such situations, it was necessary to not use the new eXist release version but a specific revision for production that contained the necessary bug fixes. For the current eXist 2.0 release, however, this parameter is not needed and not in use.
+When upgrading the MOM-CA platform from one eXist version to another, there sometimes appeared critical bugs in the past. In such situations, it was necessary to not use the new eXist release version for production but a specific later revision that contained the necessary bug fixes. For the current eXist 2.0 release, however, this parameter is not needed and not in use.
 
 ### **&lt;port&gt;8181&lt;/port&gt;**<br/>**&lt;port-ssl&gt;8484&lt;/port-ssl&gt;**<br/>**&lt;servername&gt;localhost&lt;/servername&gt;**
 
