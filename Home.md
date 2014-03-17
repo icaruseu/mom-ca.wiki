@@ -5,11 +5,16 @@ Welcome to the MOM-CA Wiki!
 1. [Installation](./Installation)
 1. [Server Configuration](Configuration)
 
-**XRX Development**
+**Developer's Guide**
 
 1. Eclipse Development Envrionment
 1. Deploying XRX Code
+1. Compiling eXist
+1. Compiling betterFORM
 1. Committing Changes to the Git Repository
 
+**XRX++ Development**
+
+1. Motivation for a XRX++ modeling language
 
 
