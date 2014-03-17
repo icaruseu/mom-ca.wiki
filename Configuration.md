@@ -42,10 +42,12 @@ The `core/**,mom/**` setting is relevant for XRX deployment. MOM-CA depends on t
 
 ### **&lt;password/&gt;**
 
-A XRX platform needs a project password to perform security-critical tasks such as the registration of new users. <b>A password is required, not optional!</b> The password is at the same time the database password for the [eXist _admin_ user](http://exist-db.org/exist/apps/doc/security.xml#changing-admin-password) which is allowed to use all database administration tools, for example the [Java Admin Client](http://exist-db.org/exist/apps/doc/java-admin-client.xml). 
+A XRX platform needs a project password to perform security-critical tasks such as the registration of new users. <b>A password is required, not optional!</b> The password is at the same time the database password for the [eXist _admin_ user](http://exist-db.org/exist/apps/doc/security.xml#changing-admin-password), which is allowed to use all database administration tools, for example the [Java Admin Client](http://exist-db.org/exist/apps/doc/java-admin-client.xml). 
 
-### **&lt;initmemory/&gt;**:
-### **&lt;maxmemory/&gt;**:
+### **&lt;initmemory/&gt;** and **&lt;maxmemory/&gt;**
+
+These settings are highly important since they configure the initial heap size for the Java Virtual Machine (JVM) which runs the MOM-CA platform. The size of the parameters depends on the number of documents stored in the eXist database. For the currently about 400.000 XML documents 4096MB. It is required to in megabytes and as a power of two. For more information about Java performance tuning see, for example, the [eXist documentation](http://exist-db.org/exist/apps/doc/tuning.xml).
+
 ### **&lt;cache-size/&gt;**:
 ### **&lt;collection-cache/&gt;**:
 ### **&lt;lucene-buffer/&gt;**:
