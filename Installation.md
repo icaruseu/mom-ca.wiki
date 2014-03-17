@@ -57,7 +57,7 @@ Move into the created directory _mom.XRX_. Here you can find a configuration fil
 </XRX>
 ```
 
-For more options see the [configuration guide](./Configuration).
+For more information see the [configuration guide](./Configuration).
 
 # Install the XRX Server
 Install the XRX environment by calling the following ant task:
