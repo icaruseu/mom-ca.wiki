@@ -55,7 +55,10 @@ These cache and buffer settings are internally used by eXist for indexing, updat
 ### **&lt;backup-cron-trigger/&gt;**
 
 
-### **&lt;revision/&gt;**:
+### **&lt;revision/&gt;**
+
+When upgrading the MOM-CA platform from one eXist release to another, there sometimes appeared critical bugs in the past. In such situations, it was necessary to use specific revisions of the eXist for production, containing the necessary bug fixes. For the current eXist 2.0 release, this parameter is not needed though.
+
 ### **&lt;port/&gt;**:
 ### **&lt;port-ssl/&gt;**:
 ### **&lt;servername/&gt;**:
