@@ -42,7 +42,7 @@ The `core/**,mom/**` setting is relevant for XRX deployment. MOM-CA depends on t
 
 ### **&lt;password/&gt;**
 
-A XRX platform needs a project password to perform security-critical tasks such as the registration of new users. <b>A password is required, not optional!</b> The password is at the same time the database password for the [eXist _admin_ user](http://exist-db.org/exist/apps/doc/security.xml#changing-admin-password), which is allowed to use all database administration tools, for example the [Java Admin Client](http://exist-db.org/exist/apps/doc/java-admin-client.xml). 
+An XRX platform needs a project password to perform security-critical tasks such as the registration of new users. <b>A password is required, not optional!</b> The password is at the same time the database password for the [eXist _admin_ user](http://exist-db.org/exist/apps/doc/security.xml#changing-admin-password), which is allowed to use all database administration tools, for example the [Java Admin Client](http://exist-db.org/exist/apps/doc/java-admin-client.xml). 
 
 ### **&lt;initmemory&gt;256&lt;/initmemory&gt;** and **&lt;maxmemory&gt;4096&lt;/maxmemory&gt;**
 
