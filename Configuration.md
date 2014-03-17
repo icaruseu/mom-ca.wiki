@@ -54,7 +54,7 @@ These cache and buffer settings are internally used by eXist for indexing, updat
 
 ### **&lt;backup-cron-trigger/&gt;**
 
-It is recommended to configure a daily database backup for the MOM-CA platform. The time with the help of a cron trigger. Since the eXist database is completely blocked for all incoming HTTP requests, be it read operations or write operations, it is recommended to trigger the backup at a time when less users are working with MOM-CA, e.g. at 4:00 AM.
+It is recommended to configure a daily database backup for the MOM-CA data. The time is configured by means of a so called [cron expression](http://exist-db.org/exist/apps/doc/scheduler.xml?q=cron&field=all&id=D2.2.5#D2.2.5). Since the eXist database is completely blocked for all incoming HTTP requests, be it read operations or write operations, it is recommended to trigger the backup at a time when less users are working with MOM-CA, e.g. at 4:00 AM.
 
 ### **&lt;revision/&gt;**
 
