@@ -32,6 +32,6 @@ MOM-CA is an XRX application based on the [eXist Native XML Database](http://exi
   </jetty>
 </XRX>
 ```
-1. Project Name &lt;project-name/&gt;
-1. Deploy
-1. Password
+1. **&lt;project-name/&gt;**:
+1. **&lt;deploy/&gt;**:
+1. **&lt;password/&gt;**:
