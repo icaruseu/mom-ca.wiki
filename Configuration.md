@@ -36,7 +36,7 @@ MOM-CA is an XRX application based on the [eXist Native XML Database](http://exi
 
 _mom_ is the short name for the MOM-CA platform. For MOM-CA, this configuration option should not be changed! MOM-CA can be and was (re)used by [other XRX platforms](https://subversion.rrz.uni-koeln.de/trac/eXist-A/browser/trunk/my/XRX/src) as a XRX application framework for collaborative archives in general. The platform [Virtuelles deutsches Urkundennetzwerk](http://www.vdu.uni-koeln.de) and [Itinera Nova](http://itineranova.be) use their own short names such as _vdu_ or _in_.
 
-### **&lt;deploy&gt;core/**,mom/**&lt;/deploy&gt;**:
+### **&lt;deploy&gt;core/\*\*,mom/\*\*&lt;/deploy&gt;**:
 ### **&lt;password/&gt;**:
 ### **&lt;initmemory/&gt;**:
 ### **&lt;maxmemory/&gt;**:
