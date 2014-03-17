@@ -35,7 +35,7 @@ Move into the created directory _mom.XRX_. Here you can find a configuration fil
   <!-- ################################ Java Settings ################################ -->
   <java>
     <initmemory>256</initmemory>
-    <maxmemory>2048</maxmemory>
+    <maxmemory>4096</maxmemory>
   </java>
 
 
