@@ -37,3 +37,11 @@ MOM-CA is an XRX application based on the [eXist Native XML Database](http://exi
 1. **&lt;password/&gt;**:
 1. **&lt;initmemory/&gt;**:
 1. **&lt;maxmemory/&gt;**:
+1. **&lt;cache-size/&gt;**:
+1. **&lt;collection-cache/&gt;**:
+1. **&lt;lucene-buffer/&gt;**:
+1. **&lt;backup-cron-trigger/&gt;**:
+1. **&lt;revision/&gt;**:
+1. **&lt;port/&gt;**:
+1. **&lt;port-ssl/&gt;**:
+1. **&lt;servername/&gt;**:
