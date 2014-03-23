@@ -1,4 +1,4 @@
-MOM-CA is an XRX application based on the [eXist Native XML Database](http://exist-db.org/). _eXist_ itself is a Java application, which integrates a [Jetty](http://www.eclipse.org/jetty/) server for HTTP handling. All XRX project settings, Java settings, eXist settings and Jetty settings relevant for the MOM-CA platform can be centrally configured in the [build.properties.xml](../blob/master/build.properties.xml) configuration file to be found in the [topmost directory](../).
+MOM-CA is an XRX application running in a [eXist Native XML Database](http://exist-db.org/). _eXist_ itself is a Java application, which integrates a [Jetty](http://www.eclipse.org/jetty/) server for HTTP handling. All XRX project settings, Java settings, eXist settings and Jetty settings relevant for the MOM-CA platform can be centrally configured in the [build.properties.xml](../blob/master/build.properties.xml) configuration file to be found in the [topmost directory](../).
 
 ```xml
 <XRX>
