@@ -14,7 +14,7 @@ Set the JAVA_HOME environment variable, e.g. on Ubuntu mostly with:
 
 `export JAVA_HOME="/usr/lib/jvm/default-java"`
 
-**MOM-CA currently works with Java Version 6 only.**
+**MOM-CA currently works with Java Version 6 only!**
 
 # Checkout the XRX Source Code
 
