@@ -18,7 +18,7 @@ Open a terminal and move into the new created workspace _/home/jochen/XRX_. Inst
 
 # Import MOM-CA into the workspace
 
-[[../master/wiki/eclipse-import-project-dialog1.gif]]
+![Import MOM-CA Dialog 1](../master/wiki/eclipse-import-project-dialog1.gif)
 
 Select **File > Import... > General > Existing Projects into Workspace > Next > Browse... > Finish** to import the MOM-CA source code into the workspace. See figures 1, 2 and 3.
 
