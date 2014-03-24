@@ -48,7 +48,7 @@ Select the **XQDT Core** package only and follow the further instructions provid
 
 ![Import Software Menu](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-menu.gif)
 
-Select **Help > Install new Software... > Add...** and choose the [Indigo Update Site - http://download.eclipse.org/releases/indigo/](Indigo Update Site - http://download.eclipse.org/releases/indigo/) repository this time.
+Select **Help > Install new Software...** and choose the [Indigo Update Site - http://download.eclipse.org/releases/indigo/](Indigo Update Site - http://download.eclipse.org/releases/indigo/) repository directly from the select box this time.
 
 ![Install Software Dialog 4 ](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog4.gif)
 
