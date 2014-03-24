@@ -28,7 +28,8 @@ Open a terminal and move into the new created workspace _/home/jochen/XRX_. Inst
 
 Select **File > Import... > General > Existing Projects into Workspace > Next > Browse... > Finish** to import the MOM-CA source code into the workspace.
 
+# Install the XQuery Development Toolkit Plugin (XQDT)
 
-
+Select **Help > Install New Software... > Add...**.
 
 
