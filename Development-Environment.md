@@ -52,6 +52,10 @@ Select **Help > Install new Software...** and choose the [Indigo Update Site - h
 
 ![Install Software Dialog 4 ](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog4.gif)
 
+![Install Software Dialog 4 ](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog5.gif)
+
+Select **Web, XML, Java EE and OSGi Enterprise Development > ** and follow the further instructions provided by the installation wizard.
+
 # Setup the XQuery Editor
 
 Select **Window > Preferences > General > Editors > File Associations**.
