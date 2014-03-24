@@ -4,7 +4,7 @@ One development environment dealing with all these markup, scripting and program
 
 # Install Eclipse
 
-Install the Eclipse IDE on your Linux computer. Eclipse is available as a standard package on most Linux distributions. On Ubuntu, for example, install Eclipse via the _Ubuntu Software Center_ or via a terminal using the following command.
+Install the Eclipse IDE on your Linux computer. Eclipse is available as a standard package on most Linux distributions. On Ubuntu, for example, install Eclipse via the _Ubuntu Software Center_ or via a terminal using the following command:
 
 `sudo apt-get install eclipse`
 
