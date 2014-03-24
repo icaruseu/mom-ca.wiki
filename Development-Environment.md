@@ -12,7 +12,7 @@ Install the Eclipse IDE on your Linux computer. Eclipse is available as a standa
 
 ![Create Workspace](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-workspace.gif)
 
-Open Eclipse. A dialog appears where you are asked to open a so called _workspace_. Create a new workspace, e.g. _/home/jochen/XRX_.
+Open Eclipse. A dialog appears where you are asked to open a so called _workspace_. Choose a new workspace, e.g. _/home/jochen/XRX_, and press the OK button.
 
 # Install MOM-CA
 
