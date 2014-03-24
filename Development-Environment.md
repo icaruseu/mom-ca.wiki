@@ -46,6 +46,8 @@ Select the **XQDT Core** package only and follow the further instructions provid
 
 # Install the Web Development Plugins
 
+Also the web development tools for XML, XML Schema, XSLT and JavaScript have to be manually installed.
+
 ![Import Software Menu](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-menu.gif)
 
 ![Import Software Selectbox](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-selectbox.gif)
