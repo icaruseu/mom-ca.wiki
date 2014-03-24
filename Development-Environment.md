@@ -28,7 +28,11 @@ Open a terminal and move into the new created workspace _/home/jochen/XRX_. Inst
 
 Select **File > Import... > General > Existing Projects into Workspace > Next > Browse... > Finish** to import the MOM-CA source code into the workspace.
 
-# Install the XQuery Development Toolkit Plugin (XQDT)
+# Install XQDT
+
+The [XQuery Development Toolkit (XQDT)](https://wiki.eclipse.org/XQDT/Installation) Eclipse plugin is for XQuery syntax highlighting.
+
+
 
 Select **Help > Install New Software... > Add...** and fill in the plugin name _XQDT_ and the URL of the plugin repository [http://download.eclipse.org/webtools/incubator/repository/xquery/milestones/](http://download.eclipse.org/webtools/incubator/repository/xquery/milestones/).
 
