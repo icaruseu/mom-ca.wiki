@@ -1,3 +1,5 @@
-MOM-CA is a so called XRX application. XRX is an acronym for _XForms_, _REST_ and _XQuery_ and is the name for a web application architecture that uses the XML technology stack from front to back. As an XRX application, MOM-CA is mainly written in XQuery and XForms and makes use of other XML technologies such as XSLT and XML Schema.
+MOM-CA is a so called XRX application. XRX is an acronym for _XForms_, _REST_ and _XQuery_ and is the name for a web application architecture that uses the XML technology stack from front to back. As an XRX application, MOM-CA is mainly written in XQuery and XForms and makes use of other XML technologies such as XSLT and XML Schema. Some less parts of the software lie beyond the expressivenes of these XML languages and are thus written in JavaScript and Java.
+
+One development environment dealing with all these markup, scripting and programming languages is the Eclipse IDE, which is used for MOM-CA development as yet. Unfortunately, the environment is since there is a plugin for XQuery 1.0 snytax highlighting available but not for the new XQuery 3.0 recommendation. A future alternative might be [IntelliJ IDEA](http://www.jetbrains.com/idea/), which offers a [Xquery plugin](http://ligasgr.github.io/intellij-xquery/) supporting XQuery 3.0. 
 
 # Install Eclipse
