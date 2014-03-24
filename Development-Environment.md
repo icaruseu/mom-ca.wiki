@@ -10,7 +10,7 @@ Install the Eclipse IDE on your Linux Computer. Eclipse is available as a standa
 
 # Create a new Workspace
 
-Open Eclipse and create a new workspace, e.g. /home/jochen/XRX.
+Open Eclipse. A Dialog appears where you are asked to open a so called Eclipse _workspace_. Create a new workspace, e.g. _/home/jochen/XRX_.
 
 
 
