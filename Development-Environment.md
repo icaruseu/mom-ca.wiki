@@ -18,11 +18,11 @@ Open a terminal and move into the new created workspace _/home/jochen/XRX_. Inst
 
 # Import MOM-CA into the workspace
 
-<img width="50%" src="https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-import-project-menu.gif"/>
+<span><img width="40%" src="https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-import-project-menu.gif"/></span>
 
-<img width="50%" src="https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-import-project-dialog1.gif"/>
+<span><img width="40%" src="https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-import-project-dialog1.gif"/></span>
 
-<img width="50%" src="https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-import-project-dialog2.gif"/>
+<span><img width="40%" src="https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-import-project-dialog2.gif"/></span>
 
 Select **File > Import... > General > Existing Projects into Workspace > Next > Browse... > Finish** to import the MOM-CA source code into the workspace.
 
