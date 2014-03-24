@@ -8,9 +8,13 @@ Install the Eclipse IDE on your Linux Computer. Eclipse is available as a standa
 
 `sudo apt-get install eclipse`
 
-# Create a new Workspace
+# Create a New Workspace
 
-Open Eclipse. A Dialog appears where you are asked to open a so called Eclipse _workspace_. Create a new workspace, e.g. _/home/jochen/XRX_.
+Open Eclipse. A dialog appears where you are asked to open a so called _workspace_. Create a new workspace, e.g. _/home/jochen/XRX_.
+
+# Install MOM-CA
+
+Open a terminal and move into the new created workspace _/home/jochen/XRX_.
 
 
 
