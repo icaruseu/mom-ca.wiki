@@ -42,6 +42,6 @@ Select **Help > Install New Software... > Add...** and specify the plugin name _
 
 ![Install Software Dialog 3](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog3.gif)
 
-Select **XQDT Core** and follow the further instructions of the installation wizard.
+Select the **XQDT Core** package only and follow the further instructions provided by the installation wizard.
 
 # Setup the XQuery Editor
