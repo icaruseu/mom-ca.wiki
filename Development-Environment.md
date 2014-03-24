@@ -1,14 +1,14 @@
 MOM-CA is a so called XRX application. XRX is an acronym for _XForms_, _REST_ and _XQuery_ and is the name for a web application architecture using languages from the XML technology stack from front to back. As an XRX application, MOM-CA is mainly written in XQuery and XForms and makes use of other XML technologies such as XSLT and XML Schema. Some less parts of the software lie beyond the expressivenes of XML languages and are thus written in JavaScript and Java.
 
-One development environment dealing with all these markup, scripting and programming languages is the Eclipse IDE, which is used for MOM-CA development as yet. Developing MOM-CA is currently only possible on a Linux System. 
+One development environment dealing with all these markup, scripting and programming languages is the Eclipse IDE, which is used for MOM-CA development as yet. Developing MOM-CA is currently only possible on a Linux System.
 
-# Preparations
-
-## Install Eclipse
+# Install Eclipse
 
 Install the Eclipse IDE on your Linux Computer. Eclipse is available as a standard package on most Linux distributions. On Ubuntu, for example, install Eclipse via the Ubuntu Software Center or via the following command.
 
 `sudo apt-get install eclipse`
+
+# Create a new Workspace
 
 
 
