@@ -18,6 +18,8 @@ Open a terminal and move into the new created workspace _/home/jochen/XRX_. Inst
 
 # Import MOM-CA into the workspace
 
+![Import MOM-CA Menu](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-import-project-menu.gif)
+
 ![Import MOM-CA Dialog 1](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-import-project-dialog1.gif)
 
 ![Import MOM-CA Dialog 2](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-import-project-dialog2.gif)
