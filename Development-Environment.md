@@ -46,4 +46,4 @@ Select the **XQDT Core** package only and follow the further instructions provid
 
 # Setup the XQuery Editor
 
-Select **Window > Preferences > General > Editors > File Associations**
+Select **Window > Preferences > General > Editors > File Associations**.
