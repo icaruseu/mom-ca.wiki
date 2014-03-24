@@ -7,7 +7,8 @@ Welcome to the MOM-CA Wiki!
 
 **Developer's Guide**
 
-1. Eclipse Development Envrionment
+1. Development Envrionment
+1. Project Structure
 1. Compiling XRX++ Code
 1. Compiling eXist
 1. Compiling betterFORM
