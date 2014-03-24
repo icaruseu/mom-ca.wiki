@@ -1,6 +1,8 @@
 # Setup Your Linux Environment
 
-Install _git_ and _ant_ on your machine. E.g. on Ubuntu with:
+Install _Java_, _git_ and _ant_ on your machine. E.g. on Ubuntu with:
+
+`sudo apt-get install openjdk-6-jdk`
 
 `sudo apt-get install ant`
 
