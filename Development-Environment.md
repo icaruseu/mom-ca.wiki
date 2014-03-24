@@ -44,6 +44,10 @@ Select **Help > Install New Software... > Add...** and specify the plugin name _
 
 Select the **XQDT Core** package only and follow the further instructions provided by the installation wizard.
 
+# Install the Web Development Plugins
+
+Select **Help > Install new Software... > Add...** and choose the [Indigo Update Site - http://download.eclipse.org/releases/indigo/](Indigo Update Site - http://download.eclipse.org/releases/indigo/) repository this time.
+
 # Setup the XQuery Editor
 
 Select **Window > Preferences > General > Editors > File Associations**.
