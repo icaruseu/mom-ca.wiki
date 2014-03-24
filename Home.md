@@ -5,7 +5,7 @@ Welcome to the MOM-CA Wiki!
 1. [Installation](./Installation)
 1. [Server Configuration](Configuration)
 
-**Developer's Guide**
+**Development Basics**
 
 1. [Development Envrionment](./Development-Environment)
 1. [Project Structure](./Project-Structure)
