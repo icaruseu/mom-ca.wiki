@@ -48,11 +48,13 @@ Select the **XQDT Core** package only and follow the further instructions provid
 
 ![Import Software Menu](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-menu.gif)
 
+![Import Software Selectbox](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-selectbox.gif)
+
 Select **Help > Install new Software...** and choose the [Indigo Update Site - http://download.eclipse.org/releases/indigo/](Indigo Update Site - http://download.eclipse.org/releases/indigo/) repository directly from the select box this time.
 
-![Install Software Dialog 4 ](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog4.gif)
+![Install Software Dialog 4](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog4.gif)
 
-![Install Software Dialog 4 ](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog5.gif)
+![Install Software Dialog 5](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog5.gif)
 
 Select **Web, XML, Java EE and OSGi Enterprise Development > (Eclipse XML Editors and Tools, Eclipse XSL Developer Tools, JavaScript Development Tools)** and follow the further instructions provided by the installation wizard.
 
