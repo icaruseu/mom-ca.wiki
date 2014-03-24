@@ -2,9 +2,15 @@ MOM-CA is a so called XRX application. XRX is an acronym for _XForms_, _REST_ an
 
 One development environment dealing with all these markup, scripting and programming languages is the Eclipse IDE, which is used for MOM-CA development as yet. Developing MOM-CA is currently only possible on a Linux System. 
 
-# Integrate MOM-CA into Eclipse
+# Preparations
 
-Install the Eclipse IDE on your Linux Computer, which is available as a standard package for most Linux distributions. On Ubuntu, for example, install Eclipse via the Ubuntu Software Center.
+## Install Eclipse
+
+Install the Eclipse IDE on your Linux Computer. Eclipse is available as a standard package on most Linux distributions. On Ubuntu, for example, install Eclipse via the Ubuntu Software Center or via the following command.
+
+`sudo apt-get install eclipse`
+
+
 
 
 
