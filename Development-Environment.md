@@ -45,3 +45,5 @@ Select **Help > Install New Software... > Add...** and specify the plugin name _
 Select the **XQDT Core** package only and follow the further instructions provided by the installation wizard.
 
 # Setup the XQuery Editor
+
+Select **Window > Preferences > General > Editors > File Associations**
