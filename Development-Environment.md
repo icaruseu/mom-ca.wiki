@@ -30,9 +30,9 @@ Select **File > Import... > General > Existing Projects into Workspace > Next > 
 
 # Install XQDT
 
-The [XQuery Development Toolkit (XQDT)](https://wiki.eclipse.org/XQDT/Installation) Eclipse plugin is for XQuery syntax highlighting.
+The [XQuery Development Toolkit (XQDT)](https://wiki.eclipse.org/XQDT/Installation) Eclipse plugin is needed for XQuery syntax highlighting.
 
-
+![Import Software Menu](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-menu.gif)
 
 Select **Help > Install New Software... > Add...** and fill in the plugin name _XQDT_ and the URL of the plugin repository [http://download.eclipse.org/webtools/incubator/repository/xquery/milestones/](http://download.eclipse.org/webtools/incubator/repository/xquery/milestones/).
 
