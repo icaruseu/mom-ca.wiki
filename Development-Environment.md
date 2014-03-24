@@ -30,6 +30,5 @@ Select **File > Import... > General > Existing Projects into Workspace > Next > 
 
 # Install the XQuery Development Toolkit Plugin (XQDT)
 
-Select **Help > Install New Software... > Add...**.
-
+Select **Help > Install New Software... > Add...** and fill in the plugin name _XQDT_ and the URL of the plugin repository [http://download.eclipse.org/webtools/incubator/repository/xquery/milestones/](http://download.eclipse.org/webtools/incubator/repository/xquery/milestones/).
 
