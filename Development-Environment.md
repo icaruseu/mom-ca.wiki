@@ -14,7 +14,7 @@ Open Eclipse. A dialog appears where you are asked to open a so called _workspac
 
 # Install MOM-CA
 
-Open a terminal and move into the new created workspace _/home/jochen/XRX_.
+Open a terminal and move into the new created workspace _/home/jochen/XRX_. Install MOM-CA into the workspace as described in the [installation guide](./Installation).
 
 
 
