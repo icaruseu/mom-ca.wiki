@@ -4,4 +4,5 @@ One development environment dealing with all these markup, scripting and program
 
 # Install Eclipse
 
-Install Eclipse on your Linux Computer. On Ubuntu, for example, via the Ubuntu Software Center.
+Install the standard Eclipse IDE on your Linux Computer, which is available as a standard package for most Linux distributions. On Ubuntu, for example, install Eclipse via the Ubuntu Software Center.
+
