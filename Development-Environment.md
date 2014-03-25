@@ -82,4 +82,6 @@ One can later switch between the _XQuery Editor_ and the _XML Editor_ with a rig
 
 # Configure the XQuery Editor 2
 
+![Eclipse XQuery Editor Menu](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-menu.gif)
+
 ![Eclipse XQuery Editor Dialog 4](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-dialog4.gif)
