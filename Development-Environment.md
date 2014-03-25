@@ -64,7 +64,7 @@ Select **Web, XML, Java EE and OSGi Enterprise Development > (Eclipse XML Editor
 
 ![Eclipse XQuery Editor Menu](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-menu.gif)
 
-![Eclipse XQuery Editor Dialog 1](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-dialog1.gif)
+![Eclipse XQuery Editor Dialog 3](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-dialog3.gif)
 
 Select **Window > Preferences > General > Editors > File Associations**.
 
