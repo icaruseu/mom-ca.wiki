@@ -38,7 +38,7 @@ The [XQuery Development Toolkit (XQDT)](https://wiki.eclipse.org/XQDT/Installati
 
 ![Install Software Dialog 2](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog2.gif)
 
-Select **Help > Install New Software... > Add... >** and specify the plugin name _XQDT_ and the URL of the plugin repository [http://download.eclipse.org/webtools/incubator/repository/xquery/milestones/](http://download.eclipse.org/webtools/incubator/repository/xquery/milestones/).
+Select **Help > Install New Software... > Add... >** and specify the plugin name _XQDT_ and the URL of the plugin repository: [http://download.eclipse.org/webtools/incubator/repository/xquery/milestones/](http://download.eclipse.org/webtools/incubator/repository/xquery/milestones/).
 
 ![Install Software Dialog 3](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog3.gif)
 
