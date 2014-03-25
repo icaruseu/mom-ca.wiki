@@ -1,4 +1,4 @@
-Open a Linux terminal and move into the directory where MOM-CA is installed, e.g. into _/home/jochen/XRX/mom.XRX_.
+The MOM-CA community uses github for collaborative development. In the following it is assumed that the Linux terminal is placed in the directory where MOM-CA is installed, e.g. in _/home/jochen/XRX/mom.XRX_. All changes are commited into the master branch.
 
 # Update the Local Codebase
 
