@@ -1,4 +1,4 @@
-The MOM-CA developer community uses github for collaborative coding. In the following, it is assumed that your Linux terminal points to the directory where MOM-CA is installed, e.g. in _/home/jochen/XRX/mom.XRX_. It is also assumed, that all changes are commited into the master branch.
+The MOM-CA developer community uses github for collaborative coding. In the following, only some minimum information is provided for the handling of a Git repository. It is assumed that your Linux terminal points to the directory where MOM-CA is installed, e.g. in _/home/jochen/XRX/mom.XRX_. It is also assumed, that all changes are commited into the master branch.
 
 # Update Your Local Codebase
 
