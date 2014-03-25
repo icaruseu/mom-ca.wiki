@@ -31,7 +31,7 @@ See the [MOM-CA compiling and deployment guide](./Compiling-and-Deploying-Source
 
 The section [XRX++ development](./Home) gives detailed information about the XRX source code.
 
-See the [MOM-CA compiling and deployment guide](./Compiling-and-Deploying-Source-Code) on how to compile and deploy XRX source code into an eXist instance.
+See the [MOM-CA compiling and deployment guide](./Compiling-and-Deploying-Source-Code) on how to compile and deploy XRX source code into a MOM-CA instance.
 
 ### my/XRX/res/jssaxparser<br/>my/XRX/res/jquery<br/>my/XRX/res/codemirror<br/>my/XRX/res/xml
 
