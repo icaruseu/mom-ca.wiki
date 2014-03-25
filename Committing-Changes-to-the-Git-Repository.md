@@ -24,6 +24,6 @@ so that other MOM-CA developers get an idea about what you have changed.
 
 # Commit your Changes to the public Git Repository
 
-After you have tested your local changes carefully, commit your changes to the public Git repository with the following command:
+After you have tested your local changes carefully, commit your changes into the public Git repository with the following command:
 
 `git push origin master`
