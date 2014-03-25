@@ -38,3 +38,5 @@ See the [MOM-CA compiling and deployment guide](./Compiling-and-Deploying-Source
 ### my/XRX/system
 
 ### build
+
+The [build](../tree/master/build) directory contains the build system for the MOM-CA platform.
