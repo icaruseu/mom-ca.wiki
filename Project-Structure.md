@@ -29,7 +29,7 @@ See the [MOM-CA compiling and deployment guide](./Compiling-and-Deploying-Source
 
 [my/XRX/src/core](../tree/master/my/XRX/src/core) and [my/XRX/src/mom](../tree/master/my/XRX/src/mom) contain the XRX source code of the MOM-CA platform.
 
-See the section [XRX++ development](./Home) on how to develop new XRX widgets, XRX services and other XRX components for the MOM-CA platform.
+The section [XRX++ development](./Home) gives detailed information about the XRX source code.
 
 See the [MOM-CA compiling and deployment guide](./Compiling-and-Deploying-Source-Code) on how to compile and deploy XRX source code into an eXist instance.
 
