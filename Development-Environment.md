@@ -78,7 +78,7 @@ Since the MOM-CA software often uses XQuery snippets inside XML files it may be 
 
 ![Eclipse XQuery Editor Context Menu 2](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-contextmenu2.gif)
 
-One can later switch between the _XQuery Editor_ and the _XML Editor_ with a right click (context menu) on a nXML file if desired.
+One can later switch between the _XQuery Editor_ and the _XML Editor_ with a right click (context menu) on an XML file if desired.
 
 # Configure the XQuery Editor 2
 
