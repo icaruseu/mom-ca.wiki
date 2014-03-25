@@ -37,7 +37,7 @@ See the [MOM-CA compiling and deployment guide](./Compiling-and-Deploying-Source
 
 ### my/XRX/system
 
-The [my/XRX/system](../tree/master/my/XRX/system) directory contains database index configuration files important for the eXist database to perform well. See the [eXist index configuration guide](http://exist-db.org/exist/apps/doc/indexing.xml) for detailed information.
+The [my/XRX/system](../tree/master/my/XRX/system) directory contains database index configuration files important for the eXist database to perform well with the MOM-CA XML data collections. See the [eXist index configuration guide](http://exist-db.org/exist/apps/doc/indexing.xml) for detailed information.
 
 See the [MOM-CA compiling and deployment guide](./Compiling-and-Deploying-Source-Code) on how to deploy the index files.
 
