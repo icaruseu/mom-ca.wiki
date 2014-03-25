@@ -1,5 +1,3 @@
-# Common Ant Tasks
-
 # Compiling betterFORM extensions
 
 # Compiling eXist extensions
