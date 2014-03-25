@@ -67,6 +67,8 @@ Select **Web, XML, Java EE and OSGi Enterprise Development > (Eclipse XML Editor
 ![Eclipse XQuery Editor Dialog 3](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-dialog3.gif)
 
 Select **Window > Preferences > General > Editors > File Associations >**.
+Select the upper **Add... >** button and add a new file type _*.xqm_.
+Select the lower **Add... >** button and associate the _XQuery Editor_ to the _*.xqm_ type. 
 
 ![Eclipse XQuery Editor Dialog 2](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-dialog2.gif)
 
