@@ -86,4 +86,4 @@ One can later switch between the _XQuery Editor_ and the _XML Editor_ with a rig
 
 ![Eclipse XQuery Editor Dialog 4](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-dialog4.gif)
 
-Select **Window > Preferences > XQuery > Editor >** and choose a value of 2 for the _Indentation Size_ as well as for the _Displayed Tab Size_.
+Select **Window > Preferences > XQuery > Editor >** and choose a value of 2 for the _Indentation size_ as well as for the _Displayed tab size_.
