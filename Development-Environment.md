@@ -70,7 +70,7 @@ Select **Window > Preferences > General > Editors > File Associations >**.
 
 Select the upper **Add... >** button and add a new file type _*.xqm_.
 
-Select the lower **Add... >** button and associate the _XQuery Editor_ to the _*.xqm_ type. 
+Select the lower **Add... >** button and associate the _XQuery Editor_ with the _*.xqm_ file type. 
 
 ![Eclipse XQuery Editor Dialog 2](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-dialog2.gif)
 
