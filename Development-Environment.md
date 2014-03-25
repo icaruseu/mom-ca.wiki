@@ -44,6 +44,8 @@ Select **Help > Install New Software... > Add... >** and specify the plugin name
 
 Select the **XQDT Core >** package only and follow the further instructions provided by the installation wizard.
 
+Please be aware, that when you are using Eclipse Kepler you might have to install the DLTK version 3 from the indigo repository at http://download.eclipse.org/releases/indigo.
+
 # Install the Web Development Plugins
 
 Also the web development tools for XML, XML Schema, XSLT and JavaScript development have to be installed manually.
