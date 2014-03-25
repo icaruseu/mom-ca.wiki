@@ -27,7 +27,7 @@ See the [MOM-CA compiling and deployment guide](./Compiling-and-Deploying-Source
 
 ### my/XRX/src/core<br/>my/XRX/src/mom
 
-[my/XRX/src/core](../tree/master/my/XRX/src/core) and [my/XRX/src/mom](../tree/master/my/XRX/src/mom) are the most important directories for XRX development. They contain the source code of the MOM-CA platform.
+[my/XRX/src/core](../tree/master/my/XRX/src/core) and [my/XRX/src/mom](../tree/master/my/XRX/src/mom) contain the XRX source code of the MOM-CA platform.
 
 See the section [XRX++ development](./Home) on how to develop new XRX widgets, XRX services and other XRX components for the MOM-CA platform.
 
