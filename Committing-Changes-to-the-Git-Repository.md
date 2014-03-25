@@ -2,7 +2,7 @@ Open a Linux terminal and move into the directory where MOM-CA is installed, e.g
 
 # Update the Local Codebase
 
-Before committing any changes, update the local codebase with the changes done by other MOM-CA developers using the following command:
+Before committing any changes, update your local codebase with the changes done by other MOM-CA developers using the following command:
 
 `git pull origin master`
 
