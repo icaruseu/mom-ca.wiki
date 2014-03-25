@@ -31,7 +31,7 @@ See the [MOM-CA compiling and deployment guide](./Compiling-and-Deploying-Source
 
 See the section [XRX++ development](./Home) on how to develop new XRX widgets, XRX services and other XRX components for the MOM-CA platform.
 
-See the [MOM-CA compiling and deployment guide](./Compiling-and-Deploying-Source-Code) on how to compile and deplay XRX source code into an eXist instance.
+See the [MOM-CA compiling and deployment guide](./Compiling-and-Deploying-Source-Code) on how to compile and deploy XRX source code into an eXist instance.
 
 ### my/XRX/res/jssaxparser<br/>my/XRX/res/jquery<br/>my/XRX/res/codemirror<br/>my/XRX/res/xml
 
