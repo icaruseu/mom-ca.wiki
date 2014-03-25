@@ -60,6 +60,6 @@ Select **Help > Install new Software...** and choose the [Indigo Update Site - h
 
 Select **Web, XML, Java EE and OSGi Enterprise Development > (Eclipse XML Editors and Tools, Eclipse XSL Developer Tools, JavaScript Development Tools)** and follow the further instructions provided by the installation wizard.
 
-# Setup the XQuery Editor
+# Configure the XQuery Editor
 
 Select **Window > Preferences > General > Editors > File Associations**.
