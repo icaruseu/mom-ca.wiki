@@ -2,7 +2,7 @@
 
 ### my/betterFORM
 
-[betterFORM](http://betterform.de/) is the XForms processor bundled with the [eXist Native XML database](http://exist-db.org/). Normally, the betterFORM XForms processor is just used in MOM-CA for user interface development. The cooperation project [Virtuelles deutsches Urkundennetzwerk](http://www.vdu.uni-koeln.de), above that, implemented a betterFORM extension for MOM-CA, namely a control for XML Mixed Content edition. The code is located in [my/betterFORM](../tree/master/my/betterFORM). See the MOM-CA compiling and deployment guide on how to compile and integrate a custom betterFORM version into MOM-CA.
+[betterFORM](http://betterform.de/) is a XForms processor bundled with the [eXist Native XML database](http://exist-db.org/). Normally, the betterFORM XForms processor is just used in MOM-CA for user interface development. The cooperation project [Virtuelles deutsches Urkundennetzwerk](http://www.vdu.uni-koeln.de), above that, implemented a betterFORM extension for MOM-CA, namely a control for XML Mixed Content edition. The code is located in [my/betterFORM](../tree/master/my/betterFORM). See the MOM-CA compiling and deployment guide on how to compile and integrate a custom betterFORM version into MOM-CA.
 
 ### my/eXist/extensions/module/src<br/>my/eXist/src<br/>my/eXist/webapp
 
