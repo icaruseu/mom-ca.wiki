@@ -1,7 +1,7 @@
-# Compiling betterFORM extensions
+# Compiling betterFORM Extensions
 
-# Compiling eXist extensions
+# Compiling eXist Extensions
 
-# Compiling and Deploying XRX++ code
+# Compiling and Deploying XRX++ Code
 
 # Deploying Index Configuration Files
