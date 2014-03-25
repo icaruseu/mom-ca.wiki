@@ -18,3 +18,9 @@ Please note the following two particularities:
 
 1. Below the heading **_Untracked files_** there always appear two directories (_localhost_, _test_) and two files (_.XRX.compiler.tmp_, _xrx.conf.xml_). In the _localhost_ directory, the eXist application server was installed during the installation process. The _test_ directory is automatically crated by the Eclipse environment. _.XRX.compiler.tmp_ and _xrx.conf.xml_ are also automatically created utility files relevant for the XRX system. **Please do never commit these files and directories as well since they are only relevant for your local MOM-CA installation!**
 
+# Locally Commit and Label your changes
+
+so that other MOM-CA developers get an idea about what you have changed.
+
+# Commit your Changes to the public Git Repository
+
