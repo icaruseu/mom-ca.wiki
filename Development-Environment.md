@@ -72,8 +72,10 @@ Select **Web, XML, Java EE and OSGi Enterprise Development > (Eclipse XML Editor
 
 ![Eclipse XQuery Editor Dialog 2](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-dialog2.gif)
 
-Since the MOM-CA software often uses XQuery snippets inside XML files, it may be useful to also set the _XQuery Editor_ as the default editor for XML documents. One can later change the editor for XML files with a right click on a XML file if desired.
+Since the MOM-CA software often uses XQuery snippets inside XML files, it may be useful to also set the _XQuery Editor_ as the default editor for XML documents to have the XQuery code parts highlighted in the right way. Highlighting XML with a XQuery editor works, since a XML document is also a valid XQuery document according to the XQuery specification.
 
 ![Eclipse XQuery Editor Context Menu 1](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-contextmenu1.gif)
 
 ![Eclipse XQuery Editor Context Menu 2](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-contextmenu2.gif)
+
+One can later switch between the XQuery and the XML editor with a right click on a XML file if desired.
