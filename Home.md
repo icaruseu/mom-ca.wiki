@@ -12,7 +12,7 @@ Welcome to the MOM-CA Wiki!
 1. [Compiling and Deploying Source Code](./Compiling-and-Deploying-Source-Code)
 1. Committing Changes to the Git Repository
 
-**XRX Development**
+**XRX++ Development**
 
 1. Motivation for an XRX++ XML Modeling Language
 
