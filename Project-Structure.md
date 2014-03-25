@@ -39,4 +39,4 @@ See the [MOM-CA compiling and deployment guide](./Compiling-and-Deploying-Source
 
 ### build
 
-The [build](../tree/master/build) directory contains the build system for the MOM-CA platform.
+The [build](../tree/master/build) directory contains the build system for the MOM-CA platform which is based on [Apache Ant](http://ant.apache.org/).
