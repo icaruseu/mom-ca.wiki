@@ -17,7 +17,7 @@ Besides these two new modules, there are patches and extensions implemented for 
 
 * the [eXist SQL module](../tree/master/my/eXist/extensions/modules/src/org/exist/xquery/modules/sql) is extended with the possibility to dynamically load an SQL driver
 * the [eXist XSL-FO module](../tree/master/my/eXist/extensions/modules/src/org/exist/xquery/modules/xslfo) is extended with a server-side font cache machanism
-* the [eXist image module](../tree/master/my/eXist/extensions/modules/src/org/exist/xquery/modules/image) needs some fixes related to the image cropping feature
+* the [eXist image module](../tree/master/my/eXist/extensions/modules/src/org/exist/xquery/modules/image) has some fixes related to the image cropping feature
 
 Two eXist core XQuery modules are patched as well:
 * the [eXist text XQuery module](../tree/master/my/eXist/src/org/exist/xquery/functions/text) is extended with a function to compute text differences. The function forms the basis for the XML version difference tool.
