@@ -27,15 +27,19 @@ See the [MOM-CA compiling and deployment guide](./Compiling-and-Deploying-Source
 
 ### my/XRX/src/core<br/>my/XRX/src/mom
 
-[my/XRX/src/core](../tree/master/my/XRX/src/core) and [my/XRX/src/mom](../tree/master/my/XRX/src/mom) contain the XRX source code of the MOM-CA platform.
+The [my/XRX/src/core](../tree/master/my/XRX/src/core) and [my/XRX/src/mom](../tree/master/my/XRX/src/mom) directories contain the XRX source code of the MOM-CA platform, the most important part of the MOM-CA code project.
 
-The section [XRX++ development](./Home) gives detailed information about the XRX source code.
+See the section [XRX++ Development](./Home) for detailed information about the XRX project structure.
 
 See the [MOM-CA compiling and deployment guide](./Compiling-and-Deploying-Source-Code) on how to compile and deploy XRX source code into a MOM-CA instance.
 
 ### my/XRX/res/jssaxparser<br/>my/XRX/res/jquery<br/>my/XRX/res/codemirror<br/>my/XRX/res/xml
 
 ### my/XRX/system
+
+The [my/XRX/system](../tree/master/my/XRX/system) directory contains database index configuration files important for the eXist database to perform well. See the [eXist index configuration guide](http://exist-db.org/exist/apps/doc/indexing.xml) for detailed information.
+
+See the [MOM-CA compiling and deployment guide](./Compiling-and-Deploying-Source-Code) on how to deploy the index files.
 
 ### build
 
