@@ -52,7 +52,7 @@ Also the web development tools for XML, XML Schema, XSLT and JavaScript developm
 
 ![Import Software Selectbox](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-selectbox.gif)
 
-Select **Help > Install new Software...** and choose the [Indigo Update Site - http://download.eclipse.org/releases/indigo/](Indigo Update Site - http://download.eclipse.org/releases/indigo/) repository directly from the select box this time.
+Select **Help > Install new Software...** and choose the [Indigo Update Site - http://download.eclipse.org/releases/indigo/](Indigo Update Site - http://download.eclipse.org/releases/indigo/) repository directly from the select-box.
 
 ![Install Software Dialog 4](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog4.gif)
 
