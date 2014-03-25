@@ -14,7 +14,7 @@ MOM-CA uses and in some parts extends the [eXist application server](http://exis
 All these XQuery modules are located under [my/eXist/extensions/module/src](../tree/master/my/eXist/extensions/module/src). Besides these new modules, there are patches and extensions implemented for some existing eXist XQuery modules, also located under [my/eXist/extensions/module/src](../tree/master/my/eXist/extensions/module/src):
 
 * the [eXist SQL module](../tree/master/my/eXist/extensions/module/src/sql) is extended with the possibility to dynamically overload an SQL driver
-* the [eXist XSL-FO module](../tree/master/my/eXist/extensions/module/src/xslfo) is extended with a server-side cache maechanism for font files
+* the [eXist XSL-FO module](../tree/master/my/eXist/extensions/module/src/xslfo) is extended with a server-side font cache machanism
 * the [eXist image module](../tree/master/my/eXist/extensions/module/src/image) needs some fixes related to the image cropping feature
 
 
