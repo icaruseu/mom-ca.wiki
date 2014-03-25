@@ -26,7 +26,7 @@ Open a terminal and move into the new created workspace _/home/jochen/XRX_. Inst
 
 ![Import MOM-CA Dialog 2](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-import-project-dialog2.gif)
 
-Select **File > Import... > General > Existing Projects into Workspace > Next > Browse... > Finish** to import the MOM-CA source code into the workspace.
+Select **File > Import... > General > Existing Projects into Workspace > Next > Browse... > Finish >** to import the MOM-CA source code into the workspace.
 
 # Install XQDT
 
@@ -38,11 +38,11 @@ The [XQuery Development Toolkit (XQDT)](https://wiki.eclipse.org/XQDT/Installati
 
 ![Install Software Dialog 2](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog2.gif)
 
-Select **Help > Install New Software... > Add...** and specify the plugin name _XQDT_ and the URL of the plugin repository [http://download.eclipse.org/webtools/incubator/repository/xquery/milestones/](http://download.eclipse.org/webtools/incubator/repository/xquery/milestones/).
+Select **Help > Install New Software... > Add... >** and specify the plugin name _XQDT_ and the URL of the plugin repository [http://download.eclipse.org/webtools/incubator/repository/xquery/milestones/](http://download.eclipse.org/webtools/incubator/repository/xquery/milestones/).
 
 ![Install Software Dialog 3](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog3.gif)
 
-Select the **XQDT Core** package only and follow the further instructions provided by the installation wizard.
+Select the **XQDT Core >** package only and follow the further instructions provided by the installation wizard.
 
 # Install the Web Development Plugins
 
@@ -52,13 +52,13 @@ Also the web development tools for XML, XML Schema, XSLT and JavaScript developm
 
 ![Import Software Selectbox](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-selectbox.gif)
 
-Select **Help > Install new Software...** and choose the [Indigo Update Site - http://download.eclipse.org/releases/indigo/](Indigo Update Site - http://download.eclipse.org/releases/indigo/) repository directly from the select-box.
+Select **Help > Install new Software... >** and choose the [Indigo Update Site - http://download.eclipse.org/releases/indigo/](Indigo Update Site - http://download.eclipse.org/releases/indigo/) repository directly from the select-box.
 
 ![Install Software Dialog 4](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog4.gif)
 
 ![Install Software Dialog 5](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-install-software-dialog5.gif)
 
-Select **Web, XML, Java EE and OSGi Enterprise Development > (Eclipse XML Editors and Tools, Eclipse XSL Developer Tools, JavaScript Development Tools)** and follow the further instructions provided by the installation wizard.
+Select **Web, XML, Java EE and OSGi Enterprise Development > (Eclipse XML Editors and Tools, Eclipse XSL Developer Tools, JavaScript Development Tools) >** and follow the further instructions provided by the installation wizard.
 
 # Configure the XQuery Editor
 
@@ -66,7 +66,7 @@ Select **Web, XML, Java EE and OSGi Enterprise Development > (Eclipse XML Editor
 
 ![Eclipse XQuery Editor Dialog 3](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-dialog3.gif)
 
-Select **Window > Preferences > General > Editors > File Associations**.
+Select **Window > Preferences > General > Editors > File Associations >**.
 
 ![Eclipse XQuery Editor Dialog 2](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-dialog2.gif)
 
