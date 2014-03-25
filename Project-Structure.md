@@ -27,6 +27,7 @@ See the [MOM-CA compiling and deployment guide](./Compile-And-Deploy) on how to 
 
 ### my/XRX/src/core<br/>my/XRX/src/mom
 
+my/XRX/src/core and my/XRX/src/mom are the most important directories for XRX development.
 
 ### my/XRX/res/jssaxparser<br/>my/XRX/res/jquery<br/>my/XRX/res/codemirror<br/>my/XRX/res/xml
 
