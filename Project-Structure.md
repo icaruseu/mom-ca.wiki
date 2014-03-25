@@ -12,7 +12,7 @@ MOM-CA uses and in some parts extends the [eXist application server](http://exis
 * an XQuery text difference module which forms the basis to compare 
 * an XQuery minify module to minify JavaScript and CSS resources
 
-All these XQuery modules are located under [my/eXist/extensions/module/src](../tree/master/my/eXist/extensions/module/src). Besides these new modules, there are patches and extensions implemented for some existing eXist XQuery modules also located under [my/eXist/extensions/module/src](../tree/master/my/eXist/extensions/module/src):
+All these XQuery modules are located under [my/eXist/extensions/module/src](../tree/master/my/eXist/extensions/module/src). Besides these new modules, there are patches and extensions implemented for some existing eXist XQuery modules, also located under [my/eXist/extensions/module/src](../tree/master/my/eXist/extensions/module/src):
 
 * the eXist SQL module is extended with the possibility to dynamically load a SQL driver
 * the eXist XSL-FO module is extended with a server-side cache maechanism for fonts
