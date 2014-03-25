@@ -9,7 +9,7 @@ Welcome to the MOM-CA Wiki!
 
 1. [Development Envrionment](./Development-Environment)
 1. [Project Structure](./Project-Structure)
-1. Compiling and Deploying Source Code
+1. [Compiling and Deploying Source Code](./Compile-And-Deploy)
 1. Committing Changes to the Git Repository
 
 **XRX++ Development**
