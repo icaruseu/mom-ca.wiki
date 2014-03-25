@@ -60,7 +60,7 @@ Select **Help > Install new Software... >** and choose the [Indigo Update Site -
 
 Select **Web, XML, Java EE and OSGi Enterprise Development > (Eclipse XML Editors and Tools, Eclipse XSL Developer Tools, JavaScript Development Tools) >** and follow the further instructions provided by the installation wizard.
 
-# Configure the XQuery Editor
+# Configure the XQuery Editor 1
 
 ![Eclipse XQuery Editor Menu](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-menu.gif)
 
@@ -79,3 +79,6 @@ Since the MOM-CA software often uses XQuery snippets inside XML files, it may be
 ![Eclipse XQuery Editor Context Menu 2](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-contextmenu2.gif)
 
 One can later switch between the _XQuery Editor_ and the _XML Editor_ with a right click (context menu) on a XML file if desired.
+
+# Configure the XQuery Editor 2
+
