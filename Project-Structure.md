@@ -1,4 +1,4 @@
-On this page, the most important parts of the MOM-CA source code project are described.
+On this page, the overall project structure of the MOM-CA source code project is described.
 
 ![Java Perspective](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-java-perspective.gif)
 
