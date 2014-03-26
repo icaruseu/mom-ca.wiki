@@ -28,15 +28,15 @@ The betterFORM XForms processor is a [separate code project](https://github.com/
 
 Download the betterFORM source code into your local MOM-CA installation:
 
-`download-betterform`
+`ant download-betterform`
 
 Compile a exploded version of betterFORM with all debug information available, which is useful during development:
 
-`compile-betterform-exploded`
+`ant compile-betterform-exploded`
 
 Compile a betterFORM bundle, i.e. a single betterFORM *.jar file, which is ready for production:
 
-`compile-betterform`
+`ant compile-betterform`
 
 **The betterform.jar is compiled into your local eXist installation only at first, namely to localhost/extensions/betterform/main/lib/. If you want to provide your betterform.jar for the public Git repository as a default for all MOM-CA installations, you have to manually copy the betterform.jar file into the [my/eXist/extensions/betterform/main/lib](../tree/master/my/eXist/extensions/betterform/main/lib) directory.**
 
