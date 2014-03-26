@@ -55,4 +55,4 @@ The [my/XRX/system](../tree/master/my/XRX/system) directory contains index confi
 
 `ant deploy-exist-xconf`
 
-To make the new index configuration effective, the MOM-CA database must be reindexed! See the [eXist index configuration guide](http://exist-db.org/exist/apps/doc/indexing.xml) for more information.
+**To make the new index configuration effective, the MOM-CA database must be reindexed! See the [eXist index configuration guide](http://exist-db.org/exist/apps/doc/indexing.xml) for more information.**
