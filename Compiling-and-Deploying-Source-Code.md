@@ -4,4 +4,4 @@
 
 # Compiling and Deploying XRX++ Code
 
-# Deploying Index Configuration Files
+# Deploying eXist Index Configuration Files
