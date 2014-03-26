@@ -32,14 +32,15 @@ Download the betterFORM source code:
 
 `download-betterform`
 
-Compile a exploded version of betterFORM with all debug information available:
+Compile a exploded version of betterFORM with all debug information available, which is useful during development:
 
 `compile-betterform-exploded`
 
-Compile a betterFORM bundle, i.e. a single betterFORM *.jar file.
+Compile a betterFORM bundle, i.e. a single betterFORM *.jar file ready for production:
 
+`compile-betterform`
 
-The into your local eXist installation only. If you want to provide your betterFORM *.jar as the for all MOM-CA installations you have to manually copy the *.jar file into the [my/eXist/extensions/betterform/main/lib](../tree/master/my/eXist/extensions/betterform/main/lib) directory.
+The betterFORM *.jar is compiled into your local eXist installation only at first. If you want to provide your betterFORM *.jar to the public Git repository as the default *.jar for all MOM-CA installations you have to manually copy the *.jar file into the [my/eXist/extensions/betterform/main/lib](../tree/master/my/eXist/extensions/betterform/main/lib) directory.
 
 # Compiling eXist Extensions
 
