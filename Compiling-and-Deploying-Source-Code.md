@@ -48,6 +48,7 @@ The eXist application server is a modular software system offering a variety of 
 **The MOM-CA server must be manually stopped before running the `ant compile-exist` task and must be started again after the ant task has finished!**
 
 # Compiling and Deploying XRX++ Code
+Development of XRX source code, like Java or JavaScript, takes place on the Linux file system to benefit from the advantages of a Git repository for collaborative development. Although the XRX source code is _developed_ on the file system, it _runs_ from inside the eXist application server, i.e. from inside the eXist Native XML Database. Thus, the . The XRX architecture is used for smaller and simple web applications so far. Since the consisting of about and also, there is called XRX++, which offers a variety of additional for large scale XRX platforms, e.g. convetions for code, a inheritance concept for.
 
 # Deploying eXist Index Configuration Files
 
