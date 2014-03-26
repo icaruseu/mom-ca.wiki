@@ -56,7 +56,7 @@ The extensions making the XRX architecture useful for larger-scale web platforms
 
 To deploy XRX code and to compile XRX++ code into standard XRX code in one step, the following ant tasks are available:
 
-The most important task for daily development is to deploy and compile one single XRX application into the application server. If you are working on the XRX application named 'collection', for example, you would use the following command:
+The most important task in daily development is to deploy and compile one single XRX application into the application server. If you are working on the XRX application named 'collection', for example, you would use the following command:
 
 `ant compile-xrx-app -Dapp=collection`
 
