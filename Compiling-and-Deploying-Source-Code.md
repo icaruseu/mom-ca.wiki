@@ -52,7 +52,7 @@ The development of XRX source code, like Java or JavaScript, takes place on the 
 
 The XRX architecture is a relatively new web architecture and is at the moment not used for larger collaborative platforms normally but only for smaller and simple web applications, consisting of not more than five to ten HTML pages and server-side XQuery services or so. Since the MOM-CA software became a more and more large XRX platform within the last years, the XRX architecture alos needed more and more extensions.
 
-The extensions that make the XRX architecture useful for larger-scale web platforms are called XRX++. XRX++ is an additional code abstraction layer sitting in front of XRX offering a variety of extra concepts and features for XRX development including conventions for better code modularity, an inheritance concept to optimize code reusage, a common internationalization concept working accross XML technologies, a compression service for JavaScript and CSS files, and so on.
+The extensions making the XRX architecture useful for larger-scale web platforms are called XRX++. XRX++ is an additional code abstraction layer sitting in front of XRX offering a variety of extra concepts and features for XRX development including conventions for better code modularity, an inheritance concept to optimize code reusage, a common internationalization concept working accross XML technologies, a compression service for JavaScript and CSS files, and so on.
 
 To deploy XRX code and to compile XRX++ code into standard XRX code in one step, the following ant tasks are available:
 
