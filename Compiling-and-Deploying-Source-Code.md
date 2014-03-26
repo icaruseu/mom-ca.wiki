@@ -50,13 +50,17 @@ The eXist application server is a modular software system offering a variety of 
 # Compiling and Deploying XRX++ Code
 The development of XRX source code, like Java or JavaScript, takes place on the Linux file system in a usual way to benefit from the advantages of a Git repository for collaborative development, for example. Although the XRX source code is _developed_ on the file system, it _runs_ from inside the eXist application server, i.e. from inside the eXist Native XML Database. Thus, all modified XRX source code files have to be deployed into the eXist database at first to see the modifications in action.
 
-The XRX architecture is a relatively new web architecture and is at the moment not used for larger collaborative platforms but for smaller and simple web applications only, consisting of not more than five to ten HTML pages and server-side XQuery services or so. Since the MOM-CA software became a more and more large XRX platform within the last years, the XRX architecture was gradually extended.
+The XRX architecture is a relatively new web architecture and is at the moment not used for larger collaborative platforms but only for smaller and simple web applications, consisting of not more than five to ten HTML pages and server-side XQuery services or so. Since the MOM-CA software became a more and more large XRX platform within the last years, the XRX architecture was also gradually extended.
 
-The extensions that make the XRX architecture useful for large-scale web platforms are called XRX++. XRX++ is an additional code abstraction level offering a variety of concepts and features for XRX development including conventions for better code modularity, a inheritance concept to optimize code reusage, a common internationalization concept working accross XML technologies, a compression service for JavaScript and CSS files, and so on.
+The extensions that make the XRX architecture useful for large-scale web platforms are called XRX++. XRX++ is an additional code abstraction layer offering a variety of extra concepts and features for XRX development including conventions for better code modularity, an inheritance concept to optimize code reusage, a common internationalization concept working accross XML technologies, a compression service for JavaScript and CSS files, and so on.
 
 To deploy XRX code and to compile XRX++ code into standard XRX code in one step, the following ant tasks are available:
 
-The most important task is to deploy one XRX application into the. Assuming that you have
+The most important task is to deploy and compile one XRX application into the application server. If you are working on the XRX application named 'collection', for example, you would use the following command:
+
+`ant compile-xrx-app -Dapp=collection`
+
+
 
 # Deploying eXist Index Configuration Files
 
