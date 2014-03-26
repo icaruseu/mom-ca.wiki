@@ -50,4 +50,9 @@ The eXist application server is a modular software system offering a variety of 
 # Compiling and Deploying XRX++ Code
 
 # Deploying eXist Index Configuration Files
-The [my/XRX/system](../tree/master/my/XRX/system) directory contains configuration files for the eXist database that make a MOM-CA server installation run with good performance in consideration of the large XML data collections.
+
+The [my/XRX/system](../tree/master/my/XRX/system) directory contains configuration files for the eXist database that make a MOM-CA server installation run with good performance in consideration of the large XML data collections. Deploy the configuration files with the following command:
+
+`ant deploy-exist-xconf`
+
+
