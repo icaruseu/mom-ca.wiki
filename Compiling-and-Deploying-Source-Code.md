@@ -1,4 +1,4 @@
-The MOM-CA software offers an [Ant build file](../blob/master/build.xml) to compile and deploy source code into a MOM-CA installation. For XRX application development with XQuery, XForms and other XML technologies, the _Compiling and Deploying XRX++ Code_ section and the _Deploying eXist Index Configuration Files_ section are relevant. The section _Compiling betterFORM Extensions_ and _Compiling eXist Extensions_ is only relevant for developers that contribute Java code for the XRX application server. In the following it is assumed that your Linux terminal points to a MOM-CA installation, e.g. /home/jochen/XRX/mom.XRX.
+The MOM-CA software offers an [Ant build file](../blob/master/build.xml) to compile and deploy all kinds of source code into a MOM-CA installation. For XRX application development with XQuery, XForms and other XML technologies, the _Compiling and Deploying XRX++ Code_ section and the _Deploying eXist Index Configuration Files_ section are relevant. The section _Compiling betterFORM Extensions_ and _Compiling eXist Extensions_ is only relevant for developers that contribute Java code for the XRX application server. In the following it is assumed that your Linux terminal points to a MOM-CA installation, e.g. /home/jochen/XRX/mom.XRX.
 
 # Common Ant tasks
 
@@ -6,7 +6,17 @@ Get an overview of all possible Ant tasks with:
 
 `ant -projecthelp`
 
-One can start the MOM-CA server with:
+Start the server with:
+
+`ant start`
+
+Restart the server with:
+
+`ant restart`
+
+Stop the server with:
+
+`ant stop`
 
 # Compiling betterFORM Extensions
 
