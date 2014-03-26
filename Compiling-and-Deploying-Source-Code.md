@@ -38,7 +38,7 @@ Compile a betterFORM bundle, i.e. a single betterFORM *.jar file, which is ready
 
 `ant compile-betterform`
 
-**The betterform.jar is compiled into your local eXist installation only at first, namely to localhost/extensions/betterform/main/lib/. If you want to provide your betterform.jar for the public Git repository as a default for all MOM-CA installations, you have to manually copy the betterform.jar file into the [my/eXist/extensions/betterform/main/lib](../tree/master/my/eXist/extensions/betterform/main/lib) directory.**
+**The betterform.jar is compiled into your _local_ eXist installation only at first, namely to localhost/extensions/betterform/main/lib/. If you want to provide your betterform.jar for the public Git repository as a default for all MOM-CA installations, you have to manually copy the betterform.jar file into the [my/eXist/extensions/betterform/main/lib](../tree/master/my/eXist/extensions/betterform/main/lib) directory.**
 
 # Compiling eXist Extensions
 The eXist application server is a modular software system offering a variety of extension possibilities. The MOM-CA software implements [some new XQuery modules and some extensions for existing eXist XQuery modules](./Project-Structure) for the eXist application server. To compile custom eXist extensions into a MOM-CA installtion, the following ant task can be used:
