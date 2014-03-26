@@ -24,15 +24,22 @@ Stop the server with:
 
 # Compiling betterFORM Extensions
 
-The betterFORM XForms processor is a [separate code project](https://github.com/betterFORM/betterFORM) that is bundled as a single *.jar file to run inside the eXist application server. Normally, just used. It is possible to integrate extensions . To , the following Ant tasks are available:
+The betterFORM XForms processor is a [separate code project](https://github.com/betterFORM/betterFORM) that is bundled as a single *.jar file to run inside the eXist application server. Normally, the betterFORM bundle is just used. It is possible to integrate betterFORM extensions into the MOM-CA server, however.
 
-, download the betterFORM source code:
+For betterFORM development, the following Ant tasks are available:
+
+Download the betterFORM source code:
 
 `download-betterform`
 
-
+Compile a exploded version of betterFORM with all debug information available:
 
 `compile-betterform-exploded`
+
+Compile a betterFORM bundle, i.e. a single betterFORM *.jar file.
+
+
+The into your local eXist installation only. If you want to provide your betterFORM *.jar as the for all MOM-CA installations you have to manually copy the *.jar file into the [my/eXist/extensions/betterform/main/lib](../tree/master/my/eXist/extensions/betterform/main/lib) directory.
 
 # Compiling eXist Extensions
 
