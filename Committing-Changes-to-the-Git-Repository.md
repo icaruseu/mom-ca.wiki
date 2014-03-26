@@ -10,7 +10,7 @@ Before committing any changes, update your local codebase with the changes done 
 
 ![Compile Git Status](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/compile-gitstatus.gif)
 
-The `git status` command informs about the files modified and the files added or removed since your last commit.
+The `git status` command informs about the files, which you have modified, added or removed locally since your last commit.
 
 Please note the following two particularities:
 
