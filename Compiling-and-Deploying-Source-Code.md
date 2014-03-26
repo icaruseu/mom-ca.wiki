@@ -30,7 +30,7 @@ Download the betterFORM source code into your local MOM-CA installation:
 
 `ant download-betterform`
 
-Compile a exploded version of betterFORM with all debug information available, which is useful during development:
+Compile an exploded version of betterFORM with all debug information available, which is useful during development:
 
 `ant compile-betterform-exploded`
 
