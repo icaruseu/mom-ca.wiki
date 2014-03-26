@@ -38,7 +38,7 @@ Compile a betterFORM bundle, i.e. a single betterFORM *.jar file, which is ready
 
 `compile-betterform`
 
-**The betterFORM *.jar is compiled into your local eXist installation only at first, namely to localhost/extensions/betterform/main/lib. If you want to provide your betterFORM *.jar to the public Git repository as the default *.jar for all MOM-CA installations you have to manually copy the *.jar file into the [my/eXist/extensions/betterform/main/lib](../tree/master/my/eXist/extensions/betterform/main/lib) directory.**
+**The betterFORM *.jar is compiled into your local eXist installation only at first, namely to localhost/extensions/betterform/main/lib/betterform.jar. If you want to provide your betterFORM *.jar to the public Git repository as the default *.jar for all MOM-CA installations you have to manually copy the *.jar file into the [my/eXist/extensions/betterform/main/lib](../tree/master/my/eXist/extensions/betterform/main/lib) directory.**
 
 # Compiling eXist Extensions
 
