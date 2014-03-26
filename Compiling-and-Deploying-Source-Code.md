@@ -64,6 +64,14 @@ Sometimes it is useful to work on more than one application at the same time. A 
 
 `ant compile-xrx-app -Dapp=collection,fond`
 
+Deploy and compile the whole XRX++ platform with:
+
+`ant compile-xrx-project`
+
+Remove the whole XRX++ platform from the eXist application server with:
+
+`ant clean-xrx`
+
 
 
 # Deploying eXist Index Configuration Files
