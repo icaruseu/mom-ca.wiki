@@ -2,25 +2,23 @@ The MOM-CA software offers a central [Ant build file](../blob/master/build.xml) 
 
 # Common Ant tasks
 
-1. Get an overview of all possible Ant tasks with:
+Get an overview of all possible Ant tasks with:
 
 `ant -projecthelp`
 
-Install a fresh MOM-CA server:
+Install a fresh MOM-CA server (**Make sure to stop the server before running a fresh install!**):
 
 `ant install`
 
-**Make sure to stop the server before running a fresh install!**
-
-1. Start the server with:
+Start the server with:
 
 `ant start`
 
-1. Restart the server with:
+Restart the server with:
 
 `ant restart`
 
-1. Stop the server with:
+Stop the server with:
 
 `ant stop`
 
