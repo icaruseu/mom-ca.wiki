@@ -24,7 +24,7 @@ Stop the server with:
 
 # Compiling betterFORM Extensions
 
-The betterFORM XForms processor is a separate code project that is bundled as a single *.jar file inside the eXist application server. Normally, just used. It is possible to integrate extensions . To , the following Ant tasks are available:
+The betterFORM XForms processor is a [separate code project](https://github.com/betterFORM/betterFORM) that is bundled as a single *.jar file to run inside the eXist application server. Normally, just used. It is possible to integrate extensions . To , the following Ant tasks are available:
 
 , download the betterFORM source code:
 
