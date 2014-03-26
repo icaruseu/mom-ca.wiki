@@ -72,7 +72,7 @@ Remove the whole XRX++ platform from the eXist application server with:
 
 `ant clean-xrx`
 
-**It is to note that the XRX++ deployment and compilation mechanism does not automatically keep track on deleted source files! If you have deleted a source file on the file system, the file still remains inside the application server after deployment. To delete files from the application server execute the following two ant tasks:**
+**It is to note that the XRX++ deployment and compilation mechanism does not automatically keep track on deleted source files! If you have deleted a source file on the file system, the file still remains inside the application server after deployment. In order to completely delete files from the application server, execute the following two ant tasks:**
 
 `ant clean-xrx`
 
