@@ -20,7 +20,7 @@ Please note the following two particularities:
 
 # Locally Add New Files
 
-If there are new directories or files, add them with a command such as:
+If there are new local directories or files, add them with a command such as:
 
 `git add my/XRX/src/mom/app/collection/widget`
 
