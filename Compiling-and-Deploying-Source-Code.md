@@ -45,7 +45,7 @@ The eXist application server is a modular software system offering a variety of 
 
 `ant compile-exist`
 
-**The MOM-CA server must be manually stopped before running the compile-exist ant task and started again manually after the compilation!**
+**The MOM-CA server must be manually stopped before running the `ant compile-exist` task and started again manually after the compilation!**
 
 # Compiling and Deploying XRX++ Code
 
