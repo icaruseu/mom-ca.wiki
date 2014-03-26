@@ -1,4 +1,4 @@
-On this page, the overall project structure of the MOM-CA source code project is described.
+On this page, the overall project structure of the MOM-CA source code project is described. The figure shows how the MOM-CA source project looks like after you have installed MOM-CA successfully.
 
 ![Java Perspective](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-java-perspective.gif)
 
