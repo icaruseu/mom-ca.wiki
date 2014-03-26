@@ -96,4 +96,4 @@ Select **Window > Preferences > XQuery > Editor >** and choose a value of 2 for 
 
 ![Eclipse Text Editors Dialog 1](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-text-editors-dialog1.gif)
 
-Select **Window > Preferences > General > Editors > Text Editors >** and choose a value of 2 for _Displayed tab width_ and select the _Insert spaces for tabs_ option.
+Select **Window > Preferences > General > Editors > Text Editors >** and choose a value of 2 for _Displayed tab width_ and select the _Insert spaces for tabs_ option. **It is important that all MOM-CA developers use the same tab size (spaces only and size 2). Otherwise the github code diff view is not working in the right way.**
