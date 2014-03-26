@@ -23,7 +23,7 @@ Two eXist core XQuery modules are patched as well:
 * the [eXist text XQuery module](../tree/master/my/eXist/src/org/exist/xquery/functions/text) is extended with a function to compute text differences. The function forms the basis for the XML version difference tool.
 * the [eXist validation XQuery module](../tree/master/my/eXist/src/org/exist/xquery/functions/validation) is extended with a custom XRX XML validation error handler for user-friendly validation reports.
 
-See the [MOM-CA compiling and deployment guide](./Compiling-and-Deploying-Source-Code) on how to compile custom eXist XQuery modules into a MOM-CA instance.
+See the [MOM-CA compiling and deployment guide](./Compiling-and-Deploying-Source-Code) on how to compile custom eXist code into a MOM-CA instance.
 
 ### my/XRX/src/core<br/>my/XRX/src/mom
 
