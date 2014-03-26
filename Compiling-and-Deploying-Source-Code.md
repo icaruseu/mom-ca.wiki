@@ -6,7 +6,7 @@ Get an overview of all possible ant tasks with:
 
 `ant -projecthelp`
 
-Install a fresh MOM-CA server (**the MOM-CA server must be stopped before running a fresh install!**):
+Install a fresh MOM-CA server (**the MOM-CA server must be stopped before running this task!**):
 
 `ant install`
 
