@@ -89,3 +89,11 @@ One can later switch between the _XQuery Editor_ and the _XML Editor_ with a rig
 ![Eclipse XQuery Editor Dialog 4](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-dialog4.gif)
 
 Select **Window > Preferences > XQuery > Editor >** and choose a value of 2 for the _Indentation size_ as well as for the _Displayed tab size_. **It is important that all MOM-CA developers use the same tab size (spaces only and size 2). Otherwise the github code diff view is not working in the right way.**
+
+# Configure the Text Editors
+
+![Eclipse XQuery Editor Menu](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-xquery-editor-menu.gif)
+
+![Eclipse Text Editors Dialog 1](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-text-editors-dialog1.gif)
+
+Select **Window > Preferences > General > Editors > Text Editors >** and choose a value of 2 for _Displayed tab width_ and select the _Insert spaces for tabs_ option.
