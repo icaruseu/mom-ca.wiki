@@ -2,6 +2,8 @@ Instructions for the new functionalities in MOM -CA (Dec. 2013)
 i.e.: Environment for user collections, new editor ( EditMOM3 ) and
 tool for linking image areas with descriptions
 
+[more extensive German version](https://docs.google.com/document/d/1QsFodbmuOld4ZAmnURR2tKewE1tgRo1cGxpaIUy92Mw/edit?usp=sharing)
+
 # create new user collection/access existing user collections
 * register/login
 * Collections> Edit -My- Collections 
