@@ -1,0 +1,63 @@
+Instructions for the new functionalities in MOM -CA (Dec. 2013)
+i.e.: Environment for user collections, new editor ( EditMOM3 ) and
+tool for linking image areas with descriptions
+
+# create new user collection/access existing user collections
+* register/login
+* Collections> Edit -My- Collections 
+> create new or click on the existing collection
+# Transfer document into a collection
+* set a bookmark for the document to be copied into the user collection in the standard environment of MOM 
+* Go to My-Collections
+* Select Bookmarks> drag and drop the desired document into the target collection
+* Select collection : displays the documents of the collection with the following columns
+* Date (default is 99999999 , can be changed in the editor )
+* the new version of the document ("New Charter " as the default , in the editor ( idno , calendar entry ) will be changed)
+* Selection for display as link / new version as
+* Link to the original document
+
+# Create new document in collection
+* Change to My-Collections
+* Select the desired collection
+* Button " New Charter "
+# Edit document
+
+##  Editing description / transcription
+* Click on the link in the column " new document ": editor environment starts
+* Upper part: image, on the right you can select images for current document 
+* bottom area: on the left the editor, on he right supplementary information (attributes, XML validation)
+* Upper part of the editor menus for markup and below the input fields divided into 7 tabs
+  * Calendar entry : calendar entry , and date of issue
+  * transcription
+  * Source (of the data, e.g. if they are taken from an earlier printed edition )
+  * Original (archival information, description of the external features and list of annotated image areas)
+  * copies
+  * commentary( and bibliography)
+  * Appendix ( for index entries that are not made directly in the text of the Regests / in the transcription)
+* In most fields (eg, calendar entry , date of issue, place of issue, transcription , ...) you can markup the text (eg, for an index as Personen-/Ortsname , the roles exhibitors / Receiver / sigillant, quotes, transcription observations , diplomatic form , references ) with the menus above:
+  * original: font / lettering / characters , for example, Beginning of the line , abbreviation , corrections , highlighting, dimensions , dates , quotes
+  * index: content analysis , for example, Exhibitors and receiver , personal name , town name , index entry
+  * references : References to other documents , footnotes etc.
+  * formulary : Diplomatic form
+  * # : currently anassigned
+* The menus change by the current context (tab / box / label / existant markup)
+* you can store attributes to the input areas and the markup. 
+
+
+
+# #######TODO
+check translation!
+Effected by exposing the cursor directly after the " at the beginning or " at the end : The marker is highlighted in yellow on the right appear the attributes. The gray categories can be drawn in the dashed area to add a category. Then the input box appears (eg " normalized form " for personal and place names. )
+Incorrect entries in the fields or attributes are marked in red on the right tab " Validation Report " .
+The image can be enlarged by scrolling the mouse wheel ( often replaced by a strike on the touchpad on the right side , possibly in conjunction with the Ctrl / Ctrl keys) to move and drag and drop the display area.
+# link descriptions in the editor with image areas
+Fields (eg Siegel descriptions ) and markings (eg line breaks , special characters , abbreviations , emphasis added ) can be linked to image areas.
+top right of the editor to " Image tool" button . A floating menu appears over the image.
+"Create New " to create a new annotation : the editor area is hidden. Draw a rectangle with the mouse and click " Save selection " .
+By clicking on " add metadata " will appear field in which drag and drop the marker can be drawn , which should be linked to the image.
+For this purpose in the tabs / fields, select the relevant marker ( cursor behind "or" set , so that the color mark will appear ) , then click the name of the marker right over the attributes , hold down and drag it to the target field ( Notes by red arrows).
+Then Comments can be added in addition to the mark .
+With "Save Metadata " of the linkage process is complete.
+Working with image section links and stored image details
+In the editor after opening the image tools shows the button , the button " show annotation " existing image marks on .
+The image can be displayed > Image Tools under My archives and compared with the image editing tool / edited etc. .
