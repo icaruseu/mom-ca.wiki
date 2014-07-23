@@ -1,6 +1,6 @@
 Since the 2.1 version MOM-CA offers interfaces for the import in the following formats:
 
-* Import from XML [https://github.com/icaruseu/mom-ca/wiki/Import-from-XML more information]):
+* Import from XML ([https://github.com/icaruseu/mom-ca/wiki/Import-from-XML more information]):
 ** Charters Encoding Initiative (CEI)
 ** Encoded Archival Description (EAD)
 ** generic XML supported with you own XSLT conversion
