@@ -4,5 +4,5 @@ Metadata can be imported by a standardized Excel sheet into MOM-CA, which you ca
 
 Download Actual Version
 
-    MOMExcelImport _deu(2009-11-23)
-    MOMExcelImport _eng(2011-02-27)
+* [MOMExcelImport _deu (2009-11-23)](https://github.com/icaruseu/mom-ca/blob/GV/wiki/MOMExcelImport091123_deu.xls?raw=true)
+* [MOMExcelImport _eng (2011-02-27)](https://github.com/icaruseu/mom-ca/blob/GV/wiki/MOMExcelImport110227_eng.xls?raw=true)
