@@ -10,6 +10,6 @@ The [CEI-MOM-schema](http://wayback.archive.org/web/20140414085654/http://www.mo
 
 Archival fonds can be decribed with the usual vocabulary of EAD at the "collection"-level.
 
-A draft of a proposal how to encode single charters (at the "item"-level) with EAD for MOM-CA has been developed in several technical meetings. A first example is already online, which follows [this schema](http://wayback.archive.org/web/20140414085654/http://www.mom-ca.uni-koeln.de/mom/resource/?atomid=tag:www.monasterium.net,2011:/mom/resource/xsd/momEAD). You can even try a preliminary stylesheet to convert the EAD to the CEI-MOM format.
+A draft of a proposal how to encode single charters (at the "item"-level) with EAD for MOM-CA has been developed in several technical meetings. A first example is already online, which follows [this schema](http://www.mom-ca.uni-koeln.de/mom/resource/?atomid=tag:www.monasterium.net,2011:/mom/resource/xsd/momEAD). You can even try a preliminary stylesheet to convert the EAD to the CEI-MOM format.
 
 It is possible to import the XML-data directly into the MOM-CA-database. Please contact metadata@monasterium.net to discuss the necessary steps.
