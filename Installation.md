@@ -1,8 +1,14 @@
 # Setup Your Linux Environment
 
-Install _Java 6_, _git_ and _ant_ on your machine. E.g. on Ubuntu with:
+Install _Java 6_ on your machine. E.g. on Ubuntu with:
 
 `sudo apt-get install openjdk-6-jdk`
+
+Set the JAVA_HOME environment variable, e.g. on Ubuntu mostly with:
+
+`export JAVA_HOME="/usr/lib/jvm/default-java"`
+
+Install _git_ and _ant_ on your machine:
 
 `sudo apt-get install ant`
 
@@ -11,10 +17,6 @@ Install _Java 6_, _git_ and _ant_ on your machine. E.g. on Ubuntu with:
 On a production server, open a suoder terminal (assuming that the name of the sudoer is 'exist'), e.g. with:
 
 `sudo -u exist -i`
-
-Set the JAVA_HOME environment variable, e.g. on Ubuntu mostly with:
-
-`export JAVA_HOME="/usr/lib/jvm/default-java"`
 
 **MOM-CA currently works with Java version 6 only!**
 
