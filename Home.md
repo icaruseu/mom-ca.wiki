@@ -16,7 +16,7 @@ Welcome to the MOM-CA Wiki!
 
 1. [Create an initial user](./Create-an-initial-user)
 
-**[User guide to MOM-CA](.//Users-guide-to-MOM-CA)**
+**[User guide to MOM-CA](./Users-guide-to-MOM-CA)**
 
 
 
