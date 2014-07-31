@@ -1,0 +1,17 @@
+The MOM/XRX++-application comes without an initial user.
+You can use the admin user you create for the eXist-database as an MOM-CA user.
+All MOM-CA user information (roles, user generated content) resides in the db/mom-data/xrx.user collection, which you have to create manually.
+In this collection create the following:
+* a xml-file with the name of the user (e.g. admin.xml) looking like this:
+
+`<xrx:user xmlns:xrx="http://www.monasterium.net/NS/xrx"><xrx:username/><xrx:password/><xrx:firstname>admin</xrx:firstname><xrx:name>admin</xrx:name><xrx:email></xrx:email><xrx:moderator>admin</xrx:moderator><xrx:street/><xrx:zip/><xrx:town/><xrx:phone/><xrx:institution/><xrx:info/><xrx:storage><xrx:saved_list/><xrx:bookmark_list/></xrx:storage></xrx:user>`
+
+The &lt;xrx:password&gt; element should remain empty.
+
+* a collection with the name of the user (e.g. admin) which contains a role-definition file with the name of the user extende by .role.xml (e.g. admin.role.xml) in which you define the roles in a &lt;xrx:role&gt;-element. You can assign the roles of `metadata-manager`, `moderator`, `translator`, `html-author` and `user-administrator`.
+The file could look like
+
+`<xrx:roles xmlns:xrx="http://www.monasterium.net/NS/xrx">
+   <xrx:role>user-administrator</xrx:role>
+   <xrx:role>moderator</xrx:role>
+</xrx:roles>`
