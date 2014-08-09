@@ -1,0 +1,21 @@
+MOM-CA stores its data in the following eXist-collections:
+
+There are threee generic XRX++ eXist-collections:
+
+* `xrx.htdoc` contains static html pages
+* `xrx.i18n` contains the system messages and their translations
+* `xrx.user` contains the user specific data
+
+And there are several eXist-collections for the actual data in MOM-CA (i.e. charters):
+
+* `metadata.annotation`
+* `metadata.archive.public` contains the metadata of archives in EAG files
+* `metadata.charter.import` contains data during the import process
+* `metadata.charter.import.util`
+* `metadata.charter.public` contains the data of the single charters when they are published in CEI files encapuslated in ATOM metadata for the ID and the responsibility
+* `metadata.charter.saved` contains the data of single charters before they are published
+* `metadata.collection.public` contains the data of charter collections which do not represent an entity for archival management
+* `metadata.fond.public` contains the description of archival fonds in which the charters are organised
+* metadata.`imagecollections`
+* `metadata.mycollection.public` contains user generated collections which have been published
+* `metadata.portal.public contains` the organisation of the data into portals (e.g. by country)
