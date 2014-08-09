@@ -15,6 +15,7 @@ Welcome to the MOM-CA Wiki!
 **Deployment of MOM-CA**
 
 1. [Create an initial user](./Create-an-initial-user)
+1. [Data structure](./Data-structure)
 
 **[User guide to MOM-CA](./Users-guide-to-MOM-CA)**
 
