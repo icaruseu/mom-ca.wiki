@@ -26,16 +26,22 @@ tool for linking image areas with descriptions
 
 ##  Editing description / transcription
 * Click on the link in the column " new document ": editor environment starts
-* Upper part: image, on the right you can select images for current document 
-* bottom area: on the left the editor, on he right supplementary information (attributes, XML validation)
-* Upper part of the editor menus for markup and below the input fields divided into 7 tabs
+
+You see now four panels: 
+* Upper panel ("image area": image, on the right you can select images for current document 
+* three panels in the bottom area ("editor area"): on the left the editor with a small panel at the top for changing menus, on he right supplementary information (attributes, XML validation)
+
+* You can change the size of all panels by clicking on the grey area in the bar which seperates each of panels (simple click opens/closes the panel, you can change the size by holding the click on the grey area an dragging the seperation bar)
+
+In the main editor area you see 7 tabs for the input fields 
   * Calendar entry : calendar entry , and date of issue
   * transcription
   * Source (of the data, e.g. if they are taken from an earlier printed edition )
   * Original (archival information, description of the external features and list of annotated image areas)
-  * copies
-  * commentary( and bibliography)
-  * Appendix ( for index entries that are not made directly in the text of the Regests / in the transcription)
+  * copies (archival information on copies of the current document)
+  * commentary (and bibliography)
+  * Appendix (for index entries that are not made directly in the text of the Regests / in the transcription)
+
 * In most fields (eg, calendar entry , date of issue, place of issue, transcription , ...) you can markup the text (eg, for an index as Personen-/Ortsname , the roles exhibitors / Receiver / sigillant, quotes, transcription observations , diplomatic form , references ) with the menus above:
   * original: font / lettering / characters , for example, Beginning of the line , abbreviation , corrections , highlighting, dimensions , dates , quotes
   * index: content analysis , for example, Exhibitors and receiver , personal name , town name , index entry
@@ -43,13 +49,15 @@ tool for linking image areas with descriptions
   * formulary : Diplomatic form
   * # : currently anassigned
 * The menus change by the current context (tab / box / label / existant markup)
-* you can store attributes to the input areas and the markup. 
+* you can store attributes to the input areas and the markup.
+
+
 
 
 
 # #######TODO
 check translation!
-Effected by exposing the cursor directly after the " at the beginning or " at the end : The marker is highlighted in yellow on the right appear the attributes. The gray categories can be drawn in the dashed area to add a category. Then the input box appears (eg " normalized form " for personal and place names. )
+Effected by exposing the cursor directly after the >> at the beginning or << at the end: The marker is highlighted in yellow on the right appear the attributes. The gray categories can be drawn in the dashed area to add a category. Then the input box appears (eg " normalized form " for personal and place names. )
 Incorrect entries in the fields or attributes are marked in red on the right tab " Validation Report " .
 The image can be enlarged by scrolling the mouse wheel ( often replaced by a strike on the touchpad on the right side , possibly in conjunction with the Ctrl / Ctrl keys) to move and drag and drop the display area.
 # link descriptions in the editor with image areas
