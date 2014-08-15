@@ -1,14 +1,14 @@
 MOM-CA stores its data in the following eXist-collections:
 
-There are threee generic XRX++ eXist-collections:
+There are three generic XRX++ eXist-collections:
 
 * `xrx.htdoc` contains static html pages
 * `xrx.i18n` contains the system messages and their translations
-* `xrx.user` contains the user specific data
+* `xrx.user` contains the user specific data (roles and user generated content)
 
 And there are several eXist-collections for the actual data in MOM-CA (i.e. charters):
 
-* `metadata.annotation`
+* `metadata.annotation` contains published image annotations 
 * `metadata.archive.public` contains the metadata of archives in EAG files
 * `metadata.charter.import` contains data during the import process
 * `metadata.charter.import.util`
