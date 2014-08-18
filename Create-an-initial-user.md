@@ -8,7 +8,7 @@ All MOM-CA user information (roles, user generated content) resides in the `db/m
 
 The `<xrx:password>`-element is legacy and should of course remain empty.
 
-* a collection with the name of the user (e.g. admin) which contains a role-definition file with the name of the user extende by .role.xml (e.g. admin.role.xml) in which you define the roles in a &lt;xrx:role&gt;-element. You can assign the roles of `metadata-manager`, `moderator`, `translator`, `html-author` and `user-administrator`.
+* a collection with the name of the user (e.g. admin) which contains a role-definition file with the name of the user extended by `.role.xml` (e.g. `admin.role.xml`) in which you define the roles in a `<xrx:role>`-element. You can assign the roles of `metadata-manager`, `moderator`, `translator`, `html-author` and `user-administrator`.
 The file could look like
 
 `<xrx:roles xmlns:xrx="http://www.monasterium.net/NS/xrx">
