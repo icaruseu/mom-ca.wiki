@@ -2,7 +2,7 @@ The MOM/XRX++-application comes without an initial user. You can use the admin u
 
 All MOM-CA user information (roles, user generated content) resides in the `db/mom-data/xrx.user`-collection, which you have to create manually. In this collection create the following:
 
-* a xml-file with the name of the user (e.g. admin.xml) looking like this:
+* a xml-file with the name of the user (e.g. `admin.xml`) looking like this:
 
 `<xrx:user xmlns:xrx="http://www.monasterium.net/NS/xrx"><xrx:username/><xrx:password/><xrx:firstname>admin</xrx:firstname><xrx:name>admin</xrx:name><xrx:email></xrx:email><xrx:moderator>admin</xrx:moderator><xrx:street/><xrx:zip/><xrx:town/><xrx:phone/><xrx:institution/><xrx:info/><xrx:storage><xrx:saved_list/><xrx:bookmark_list/></xrx:storage></xrx:user>`
 
