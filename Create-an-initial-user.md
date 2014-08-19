@@ -1,4 +1,4 @@
-The MOM/XRX++-application comes without an initial user. You can use the admin user you created for the eXist-database as an MOM-CA user.
+The MOM/XRX++-application comes without an initial user. You can use the admin user you created for the eXist-database as an MOM-CA user. You have to the initial user to a group called `atom`
 
 All MOM-CA user information (roles, user generated content) resides in the `db/mom-data/xrx.user`-collection, which you have to create manually in the general exist client. In this collection create the following:
 
