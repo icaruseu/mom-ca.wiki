@@ -13,7 +13,7 @@ Registerd users can
 Special users can
 
 * review user changes
-* manage metadata on archives and collections ([How to edit an introduction into fonds (German)](./Bestandseinleitungen))
+* [manage metadata on archives and collections](./manage-metadata on-archives-and-collections)
 * [import new data](./Import)
 * translate system messages
 * manage users
