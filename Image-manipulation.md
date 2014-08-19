@@ -1,0 +1,5 @@
+In the MyArchive-area you find a menu entry "Image Editor". This feature lets you select images from your collections in to dropdown lists and load them into the editor below. The number of images in the editor is free.
+
+After selecting an image in the editor you see a tool bar, with which you can move, rotate, zoom, mirror horizontally and vertically of the images, modify contrast, brightness, colour values and glow. The image can be converted into grayscale, emboss and edges can be detected. With the help of the transparency function you can overlay two images to compare them on the spot. To use this feature you have to select an image und change the transparency with the slide bar.
+
+After editing and comparing the images you can save the result (single image, combination of several images) into a collection. Only rotation and moving of images isn’t saved. The save works similar as the when extracting an area from the image. In the end you can publish and work with the saved image in the same way as you did with the original extracted image.
