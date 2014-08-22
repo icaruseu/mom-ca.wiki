@@ -5,7 +5,7 @@ Since the 2.1 version MOM-CA offers interfaces for the import in the following f
 ** Encoded Archival Description (EAD)
 ** generic XML supported with you own XSLT conversion
 
-* Import from Excel ([[Importing-Metadata-via-Excel-Sheet|more information]], [[Excel-Ausfüllhilfe-(German)|Tutorial (German)]])
+* Import from Excel ([[Importing-Metadata-via-Excel-Sheet|more information]], [[Excel-Ausfüllhilfe-(German)|Tips für die Gestaltung der Tabellen (German)]])
 * Import from an SQL database
 * Import via an OAI-PMH interface
 
