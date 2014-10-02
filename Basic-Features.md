@@ -7,7 +7,7 @@ Registerd users can
 
 * bookmark
 * edit documents
-* [manipulate images](./Manipulate collections) (annotate images, create collections of image fragments, manipulate image fragments)
+* [manipulate images](./Manipulate-images) (annotate images, create collections of image fragments, manipulate image fragments)
 * create charter collections
 
 Special users can
