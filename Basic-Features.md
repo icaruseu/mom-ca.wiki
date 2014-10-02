@@ -5,10 +5,10 @@ General users can
 
 Registerd users can
 
-* bookmark
-* edit documents
+* bookmark documents
+* edit documents (description, transcription)
 * [manipulate images](./Manipulate-images) (annotate images, create collections of image fragments, manipulate image fragments)
-* create charter collections
+* create own charter collections
 
 Special users can
 
