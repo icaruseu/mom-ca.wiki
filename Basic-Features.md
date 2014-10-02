@@ -1,7 +1,7 @@
 General users can
 
 * browse
-* search
+* [search](./Search)
 
 Registerd users can
 
