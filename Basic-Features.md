@@ -3,7 +3,7 @@ General users can
 * browse
 * [search](./Search)
 
-Registerd users can
+Registered users can
 
 * bookmark documents
 * edit documents (description, transcription)
