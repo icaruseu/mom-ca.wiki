@@ -1,0 +1,1 @@
+Fußnotenreferenzen, die mit `cei:ref[@type='note' and target='#.*?']` kodiert sind, werden in der Anzeige hochgestellt und mit internem Link auf das entsprechende (@id) cei:note-Element dargestellt.
