@@ -97,3 +97,13 @@ Select **Window > Preferences > XQuery > Editor >** and choose a value of 2 for 
 ![Eclipse Text Editors Dialog 1](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/eclipse-text-editors-dialog1.gif)
 
 Select **Window > Preferences > General > Editors > Text Editors >** and choose a value of 2 for _Displayed tab width_ and select the _Insert spaces for tabs_ option. **It is important that all MOM-CA developers use the same tab size (spaces only and size 2). Otherwise the github code diff view is not working in the right way.**
+
+# Install Git plugin
+
+"The EGit plug-in can be installed into every Eclipse IDE installation. Usually EGit supports the last two Eclipse releases.
+
+Most Eclipse 4.2 and Eclipse 4.3 downloads from Eclipse.org contain EGit in their default configuration. In this case no additional installation is required.
+
+If the EGit plug-in is missing in your Eclipse installation, you can install it via the Eclipse installation manager. Start this manager via the Help → Install new Software menu entry.
+
+EGit can be installed from the following URL: http://download.eclipse.org/egit/updates" Lars VOGEL: Git version control with Eclipse (Egit)Tutorial. on: http://www.vogella.com/tutorials/EclipseGit/article.html [2014-11-07]. Follow the tutorial to learn more about configuration and use.
