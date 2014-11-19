@@ -51,7 +51,8 @@ In the main editor area you see 7 tabs for the input fields
 * The menus change by the current context (tab / box / label / existant markup)
 * you can store attributes to the input areas and the markup.
 
-
+# Sharing documents
+You can select a document in your collections and share it with other users by clicking selecting the document and clicking on the "share document" button in the head of the page. You then have to enter the e-mail-adress of the user you want to share your document with. The document will then appear in the section "shared collections" in the collection in which the original user has put it.
 
 
 
