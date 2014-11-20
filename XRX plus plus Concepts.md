@@ -11,4 +11,5 @@ XRX++ uses a schema of objects extending the general XRX concepts. It is describ
 * xsd
 * jss
 * template
+* ... to be continued ...
 
