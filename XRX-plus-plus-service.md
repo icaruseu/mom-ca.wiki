@@ -1,0 +1,1 @@
+A "service" in XRX++ defines an interaction with the server without interaction with the user.
