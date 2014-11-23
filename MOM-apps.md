@@ -7,4 +7,5 @@ In the monasterium project exist several [XRX++-apps](XRX-plus-plus-app):
 * annotation: contains the functionality of the text-image-linking and -annotation tools in EditMOM3
 * crop: contains the functionalities of the image cropping and manipulation tools
 * demo-annotation: contains functionalities to demonstrate the text-image-linking tools
+* migrate: functionalities used to migrate the metadata from mom-ca 1.5 to mom-ca 2.0 (e.g. change of data format of archival fonds descriptions)
 * ... to be continued ...
