@@ -1,4 +1,4 @@
-A "service" in XRX++ defines an interaction with the server without interaction with the user.
+A "service" in [XRX++](XRX-plus-plus-Concepts) defines an interaction with the server without interaction with the user.
 
 There are currently the following services defined:
 * core:
