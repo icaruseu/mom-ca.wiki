@@ -10,6 +10,6 @@ XRX++ uses a schema of objects extending the general XRX concepts. It is describ
 * [widget](xrx-plus-plus-widget)
 * xsd
 * jss
-* template
+* [template](xrx-plus-plus-template)
 * ... to be continued ...
 
