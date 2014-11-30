@@ -11,5 +11,8 @@ XRX++ uses a schema of objects extending the general XRX concepts. It is describ
 * xsd
 * jss
 * [template](xrx-plus-plus-template)
-* i18n
+* ... to be continued ...
+
+Additionally XRX++ contains elements for
+* internationalisation/[localisation](i18n) (i18n): `key`, `text` (the text displayed), `default` (the text displayed if there is no language specific `xrx:text`).
 * ... to be continued ...
