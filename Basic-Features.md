@@ -15,5 +15,5 @@ Special users can
 * review user changes
 * [manage metadata on archives and collections](./manage-metadata on-archives-and-collections)
 * [import new data](./Import)
-* translate system messages
+* [translate system messages](i18n-environment)
 * manage users
