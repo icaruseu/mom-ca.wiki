@@ -12,8 +12,9 @@ Registered users can
 
 Special users can
 
-* review user changes
-* [manage metadata on archives and collections](./manage-metadata on-archives-and-collections)
-* [import new data](./Import)
-* [translate system messages](i18n-environment)
-* manage users
+* review user changes (moderators only)
+* [manage metadata on archives and collections](./manage-metadata on-archives-and-collections) (metadata manager only)
+* [import new data](./Import) (metadata manager only)
+* [translate system messages](i18n-environment) (translators only)
+* manage users (user manager only)
+* manage static texts (like help, introduction etc.)
