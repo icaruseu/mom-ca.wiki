@@ -11,5 +11,5 @@ XRX++ uses a schema of objects extending the general XRX concepts. It is describ
 * xsd
 * jss
 * [template](xrx-plus-plus-template)
-* i18n: for the localisation
+* i18n
 * ... to be continued ...
