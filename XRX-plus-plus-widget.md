@@ -1,6 +1,19 @@
 A "widget" defines a part of the application visible to the user.
-It can have to modes:
-* main widget
-* embedded widget
 
-It can make use of XRX++-templates, XRX++ JavaScript objects or other [XRX++ apps](xrx-plus-plus-app)
+The XRX++-widget returns a HTML fragment. The HTML fragment to be returned is defined in `xrx:view`. `xrx:view` can contain explicit HTML, refer to definitions of html-divisions (`xrx:divs`), to XRX++-embedded widgets or a XRX++-template.
+The necessary CSS and JavaScript can be coded explicitely or imported via a reference to XRX++ CSS and XRX++ JavaScript objects (`xrx:csss` resp. `xrx:jss`).
+
+`xrx:variables` defines the locally defined variables. `xrx:constructor` defines parameters to be passed to the widget.
+
+It can have to modes:
+* main widget: The returned HTML will be inserted into the [XRX++-portal](xrx-plus-plus-portal) defined in the XRX++-widget.
+* embedded widget: The returned HTML will be inserted into another XRX++-widget.
+
+To be added:
+
+`xrx:init`
+`xrx:model`
+widgets missing a `xrx:view`?
+
+For further development see 
+* [issue #186](/icaruseu/mom-ca/issues/186)
