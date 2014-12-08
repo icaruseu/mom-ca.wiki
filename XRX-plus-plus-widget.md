@@ -11,9 +11,9 @@ It can have to modes:
 
 To be added:
 
-`xrx:init`
-`xrx:model`
-widgets missing a `xrx:view`?
+* `xrx:init`
+* `xrx:model`
+* widgets only with `xrx:div` but no `xrx:view`?
 
 For further development see 
 * [issue #186](/icaruseu/mom-ca/issues/186)
