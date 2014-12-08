@@ -17,3 +17,5 @@ To be added:
 
 For further development see 
 * [issue #186](/icaruseu/mom-ca/issues/186)
+
+The XRX++-widget is a [XRX++ object](XRX-plus-plus-Concepts)
