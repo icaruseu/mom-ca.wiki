@@ -1,6 +1,6 @@
 General users can
 
-* [browse](./Browsing-MOM-CA)
+* [browse](./Browsing-MOM-CA) and
 * [search](./Search)
 
 Registered users can
