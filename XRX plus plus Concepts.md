@@ -16,3 +16,6 @@ XRX++ uses a schema of objects extending the general XRX concepts. It is describ
 Additionally XRX++ contains elements for
 * [internationalisation/localisation](i18n) (i18n): `xrx:key`, `xrx:text` (the text displayed), `xrx:default` (the text displayed if there is no language specific `xrx:text`).
 * ... to be continued ...
+
+# XRX ++ inheritance
+XRX++ objects can inherit properties. For more details see [XRX-plus-plus--Inheritance]
