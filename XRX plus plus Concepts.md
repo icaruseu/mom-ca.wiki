@@ -18,4 +18,4 @@ Additionally XRX++ contains elements for
 * ... to be continued ...
 
 # XRX ++ inheritance
-XRX++ objects can inherit properties. For more details see [XRX-plus-plus--Inheritance]
+XRX++ objects can inherit properties. For more details see [XRX ++ Inheritance](XRX-plus-plus--Inheritance)
