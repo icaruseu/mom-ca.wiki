@@ -8,8 +8,6 @@ TODO:
 
 __________________________________________________
 
-Work in Progress, Bernhard is on it.
-
 This is a comprehensive list of all occurrences of ```<xrx:inherits>``` in the source code at the time of writing:
 
 All occurences are within the directory **mom.XRX/my/XRX/src/mom/app/**.
