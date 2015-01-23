@@ -150,4 +150,4 @@ For that, let's focus on the user context. It is by far showing the biggest amou
 
 Look at the above list, now! At the rows starting with user/
 
-...
+Note: Now it makes sense to open the two **registration.widget.xml** files of the two folders **my/XRX/src/core** and **my/XRX/src/mom** side by side.
