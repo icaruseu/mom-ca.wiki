@@ -1,9 +1,9 @@
 ##MVC-Architektur
 ###DATENMODELL
 Xrx-instance, 
-        <xrx:instances>
-           <xrx:instance id="icharter">{ $entry-as-string }</xrx:instance>
-        </xrx:instances>
+       ` <xrx:instances>`
+           `<xrx:instance id="icharter">{ $entry-as-string }</xrx:instance>`
+        `</xrx:instances>`
 dessen Eigenschaften und Methoden werden in XRX/res/xml/src/model/instance.js (class) beschrieben.
 
 Xrx-bind (data-binding), 
