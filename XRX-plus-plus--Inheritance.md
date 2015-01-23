@@ -137,7 +137,7 @@ We are left with a pretty reduced set of occurrences:
 * i18n/service/update-i18n-catalog.service.xml:  **/core/service/update-i18n-catalog**
 * i18n/service/save-i18n-entry.service.xml:  **/core/service/save-i18n-entry**
 
-Now it becomes apparent that there are only three things that are ever inherited from. It is **apps**, **widget**, **service**. For now, for an example and brief explanation of **app** inheritance see [Project Structure , my/XRX/src/core & mom]
+Now it becomes apparent that there are only three things that are ever inherited from. It is **apps**, **widget**, **service**. For now, for an example and brief explanation of **app** inheritance see [Project Structure , my/XRX/src/core & mom](https://github.com/icaruseu/mom-ca/wiki/Project-Structure#myxrxsrccoremyxrxsrcmom)
 
 
 So, what about the **widget** and **service**, now? Let's dive right into it...:
