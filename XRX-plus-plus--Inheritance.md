@@ -5,8 +5,7 @@ xrx++ objects can inherit properties. The `xrx:inherit` element contains the ato
 TODO:
 * check if valid for every object type.
 * check what kind of properties are inherited
-
--> Not properties, app, service & widget as a whole.
+(I guess checked?)
 __________________________________________________
 
 This is a comprehensive list of all occurrences of ```<xrx:inherits>``` in the source code at the time of writing:
