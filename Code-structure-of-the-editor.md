@@ -44,21 +44,23 @@ Durch JQUERY UI Widget  aus XRX/jquery.ui.visualxml.js wird codemirror initialsi
 	      	`} `
 ##Charter New
 Durch Service my-collection-charter-new.service.xml wird eine Neue Urkunde in der Datenbank in db/mom-data/xrx:user/[userl]/metadata.charter/[ID-Collection]/[ID-Urkunde] angelegt.
-    <xrx:variable>
-      <xrx:name>$charter-name</xrx:name>
-      <xrx:expression>i18n:translate(<xrx:i18n><xrx:key>new-charter</xrx:key><xrx:default>New Charter</xrx:default></xrx:i18n>)</xrx:expression>
-    </xrx:variable>
-    <xrx:variable>
-      <xrx:name>$entry</xrx:name>
-      <xrx:expression>mycollection:charter-new-empty($atomid, $uuid, $charter-name)</xrx:expression>
-    </xrx:variable>
-  <xrx:body>
-    {
-      let $post := atom:POST($feed, $entryname, $entry)
-      return
-      $post  
-    }
-  </xrx:body>
+       <xrx:variable>
+         <xrx:name>$charter-name</xrx:name>
+            <xrx:expression>i18n:translate(<xrx:i18n><xrx:key>new-charter</xrx:key><xrx:default>New Charter</xrx:default>
+        </xrx:i18n>
+       </xrx:expression>
+       </xrx:variable>
+      <xrx:variable>
+         <xrx:name>$entry</xrx:name>
+         <xrx:expression>mycollection:charter-new-empty($atomid, $uuid, $charter-name)</xrx:expression>
+      </xrx:variable>
+     <xrx:body>
+       {
+          let $post := atom:POST($feed, $entryname, $entry)
+          return
+          $post  
+         }
+     </xrx:body>
 
 Zusammensetzung von $entry:
 In mycollection.xqm gibt es eine Funktion my-collection-charter-new-empty wird Template einer leeren (Urkunden)-Instanz angefragt 
