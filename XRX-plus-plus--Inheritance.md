@@ -5,6 +5,7 @@ xrx++ objects can inherit properties. The `xrx:inherit` element contains the ato
 TODO:
 * check if valid for every object type.
 * check what kind of properties are inherited
+
 (I guess checked?)
 __________________________________________________
 
