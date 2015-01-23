@@ -44,52 +44,52 @@ Durch JQUERY UI Widget  aus XRX/jquery.ui.visualxml.js wird codemirror initialsi
 	      	`} `
 ##Charter New
 Durch Service my-collection-charter-new.service.xml wird eine Neue Urkunde in der Datenbank in db/mom-data/xrx:user/[userl]/metadata.charter/[ID-Collection]/[ID-Urkunde] angelegt.
-       <xrx:variable>
-         <xrx:name>$charter-name</xrx:name>
-            <xrx:expression>i18n:translate(<xrx:i18n><xrx:key>new-charter</xrx:key><xrx:default>New Charter</xrx:default>
-        </xrx:i18n>
-       </xrx:expression>
-       </xrx:variable>
-      <xrx:variable>
-         <xrx:name>$entry</xrx:name>
-         <xrx:expression>mycollection:charter-new-empty($atomid, $uuid, $charter-name)</xrx:expression>
-      </xrx:variable>
-     <xrx:body>
-       {
-          let $post := atom:POST($feed, $entryname, $entry)
-          return
-          $post  
-         }
-     </xrx:body>
+       `<xrx:variable>`
+         `<xrx:name>$charter-name</xrx:name>`
+            `<xrx:expression>i18n:translate(<xrx:i18n><xrx:key>new-charter</xrx:key><xrx:default>New Charter</xrx:default>`
+        `</xrx:i18n>`
+       `</xrx:expression>`
+       `</xrx:variable>`
+      `<xrx:variable>`
+         `<xrx:name>$entry</xrx:name>`
+         `<xrx:expression>mycollection:charter-new-empty($atomid, $uuid, $charter-name)</xrx:expression>`
+      `</xrx:variable>`
+     `<xrx:body>`
+     `  {`
+          `let $post := atom:POST($feed, $entryname, $entry)`
+          `return`
+          `$post  `
+         `}`
+     `</xrx:body>`
 
 Zusammensetzung von $entry:
-In mycollection.xqm gibt es eine Funktion my-collection-charter-new-empty wird Template einer leeren (Urkunden)-Instanz angefragt 
-let $template := template:get('tag:www.monasterium.net,2011:/mom/template/mycollection-charter', false())
+In mycollection.xqm gibt es eine Funktion my-collection-charter-new-empty wird Template einer leeren (Urkunden)-Instanz angefragt: 
+`let $template := template:get('tag:www.monasterium.net,2011:/mom/template/mycollection-charter', false())`
 ##Autosave im EDITOR-Widget 
-my-collection-charter-edit.widget.xml
+`my-collection-charter-edit.widget.xml`
 Benutze ich den Editor werden alle Änderungen mit der Funktion autosave() über POST dem Server übermittelt.
 ###PROGRAMMABLAUF z.B. ein Attribut wird eingefügt: 
 Drag and drop durch JQuery UI aus xrx/js/jquery.ui.xrxAttribute.js
 Das JQuery UI widget Objekt ruft die Funktion aus xrx/js/xrxinstance.js auf
-      $.fn.insertAttributes = function(contextId, attributes) {
-		$(this).text(window.XML.insertAttributes($(this).text(), contextId, attributes));
-		autosave();
-	};
-      function autosave() {
-	clearTimeout(onautosave);
-	$("#autoSaveStatus").text("Saving ...");		onautosave = setTimeout( function() {
-		// TODO: replace with event handler
-		$(document).xmleditor("save");
-		$(".xrx-report").xrxReport("validate");
-		$("#autoSaveStatus").text("All changes saved.");
-		}, 1000);
-	};
-xmleditor/js/jquery.ui.xmleditor.js
-        save: function() {		
-        var self = this;
-        $.ajax({url: self.options.requestRoot + serviceMyCollectionSave,
-			type: "POST",
-			contentType: "application/xml",
-			data: $(".xrx-instance").text()
-		});
+     ` $.fn.insertAttributes = function(contextId, attributes) {`
+		`$(this).text(window.XML.insertAttributes($(this).text(), contextId, attributes));`
+		`autosave();`
+	`};`
+      `function autosave() {`
+	`clearTimeout(onautosave);`
+	`$("#autoSaveStatus").text("Saving ...");		onautosave = setTimeout( function() {`
+		`// TODO: replace with event handler`
+		`$(document).xmleditor("save");`
+		`$(".xrx-report").xrxReport("validate");`
+		`$("#autoSaveStatus").text("All changes saved.");`
+		`}, 1000);`
+	`};`
+`xmleditor/js/jquery.ui.xmleditor.js`
+        `save: function() {		`
+        `var self = this;`
+        `$.ajax({url: self.options.requestRoot + serviceMyCollectionSave,`
+			`type: "POST",`
+			`contentType: "application/xml",`
+			`data: $(".xrx-instance").text()`
+		`});`
 
