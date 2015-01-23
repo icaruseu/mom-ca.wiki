@@ -1,10 +1,10 @@
 Welcome to the MOM-CA Wiki!
 
-# [User guide to MOM-CA](./Users-guide-to-MOM-CA)
+## [User guide to MOM-CA](./Users-guide-to-MOM-CA)
 
-# [Developer's Guide](./Developer's-Guide)
+## [Developer's Guide](./Developer's-Guide)
 
-# Getting started
+## Getting started
 
 **Server Administration**
 
