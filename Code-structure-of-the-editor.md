@@ -7,7 +7,7 @@ Xrx-instance,
         <xrx:instance id="icharter">{ $entry-as-string }</xrx:instance>
     </xrx:instances>
 
-dessen Eigenschaften und Methoden werden in XRX/res/xml/src/model/instance.js (class) beschrieben.
+dessen Eigenschaften und Methoden werden in `XRX/res/xml/src/model/instance.js` (class) beschrieben.
 
 Xrx-bind (data-binding), 
 
@@ -25,11 +25,11 @@ Xrx-bind (data-binding),
            </xrx:layout>
          </xrx:view>
 
-dessen Eigenschaften und Methoden werden in XRX/res/xml/src/model/bind.js (class) beschrieben.
+dessen Eigenschaften und Methoden werden in `XRX/res/xml/src/model/bind.js` (class) beschrieben.
 
 ###PROGRAMMSTEUERUNG
 
-in XRX/res/xml/src/model/controller.js werden xml-Daten synchronisiert.
+in `XRX/res/xml/src/model/controller.js` werden xml-Daten synchronisiert.
 
 ###PRÄSENTATION
 
@@ -38,7 +38,7 @@ CODEMIRROR-Bibliothek und JQery UI-Features werden in Widget eingebunden
        <xrx:resource>tag:www.monasterium.net,2011:/xrx/resource/js/codemirror/lib/codemirror</xrx:resource>
        <xrx:resource>tag:www.monasterium.net,2011:/xrx/resource/jquery/ui/draggable</xrx:resource>
 
-Durch JQUERY UI Widget  aus XRX/jquery.ui.visualxml.js wird codemirror initialsiert. 
+Durch JQUERY UI Widget  aus `XRX/jquery.ui.visualxml.js` wird codemirror initialsiert. 
 
       _create: function() {
 	      	var self = this, textarea = self.element[0];
@@ -55,7 +55,7 @@ Durch JQUERY UI Widget  aus XRX/jquery.ui.visualxml.js wird codemirror initialsi
 
 ##Charter New
 
-Durch Service my-collection-charter-new.service.xml wird eine Neue Urkunde in der Datenbank in db/mom-data/xrx:user/[userl]/metadata.charter/[ID-Collection]/[ID-Urkunde] angelegt.
+Durch Service `my-collection-charter-new.service.xml` wird eine Neue Urkunde in der Datenbank in `db/mom-data/xrx:user/[userl]/metadata.charter/[ID-Collection]/[ID-Urkunde]` angelegt.
 
     <xrx:variable>
         <xrx:name>$charter-name</xrx:name>
@@ -84,15 +84,17 @@ In mycollection.xqm gibt es eine Funktion ´my-collection-charter-new-empty´ wi
 
     my-collection-charter-edit.widget.xml
 
-Benutze ich den Editor werden alle Änderungen mit der Funktion autosave() über POST dem Server übermittelt.
+Benutze ich den Editor werden alle Änderungen mit der Funktion `autosave()` über POST dem Server übermittelt.
 
-###PROGRAMMABLAUF z.B. ein Attribut wird eingefügt: 
+###PROGRAMMABLAUF 
 
-Drag and drop durch JQuery UI aus xrx/js/jquery.ui.xrxAttribute.js: `_attributeDroppable: function(droppableAttribute) `
+z.B. ein Attribut wird eingefügt: 
+
+Drag and drop durch JQuery UI aus `xrx/js/jquery.ui.xrxAttribute.js`: `_attributeDroppable: function(droppableAttribute) `
 
     {… $('.xrx-instance').xrxInstance().insertAttributes(contextId, attributes);}
 
-Das JQuery UI widget Objekt ruft die Funktion aus xrx/js/xrxinstance.js auf
+Das JQuery UI widget Objekt ruft die Funktion aus `xrx/js/xrxinstance.js` auf
 
     $.fn.insertAttributes = function(contextId, attributes) {
         $(this).text(window.XML.insertAttributes($(this).text(), contextId, attributes));
