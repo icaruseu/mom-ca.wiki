@@ -23,7 +23,7 @@ Xrx-bind (data-binding),
 dessen Eigenschaften und Methoden werden in XRX/res/xml/src/model/bind.js (class) beschrieben.
 
 ###PROGRAMMSTEUERUNG
-in XRX/res/xml/src/model/controller.js werden xml-Daten synchronisieret.
+in XRX/res/xml/src/model/controller.js werden xml-Daten synchronisiert.
 
 ###PRÄSENTATION
 CODEMIRROR-Bibliothek und JQery UI-Features werden in Widget eingebunden
@@ -47,7 +47,7 @@ Durch Service my-collection-charter-new.service.xml wird eine Neue Urkunde in de
        `<xrx:variable>`
          `<xrx:name>$charter-name</xrx:name>`
             `<xrx:expression>i18n:translate(<xrx:i18n><xrx:key>new-charter</xrx:key><xrx:default>New Charter</xrx:default>`
-        `</xrx:i18n>`
+        `</xrx:i18n>)`
        `</xrx:expression>`
        `</xrx:variable>`
       `<xrx:variable>`
@@ -69,7 +69,9 @@ In mycollection.xqm gibt es eine Funktion my-collection-charter-new-empty wird T
 `my-collection-charter-edit.widget.xml`
 Benutze ich den Editor werden alle Änderungen mit der Funktion autosave() über POST dem Server übermittelt.
 ###PROGRAMMABLAUF z.B. ein Attribut wird eingefügt: 
-Drag and drop durch JQuery UI aus xrx/js/jquery.ui.xrxAttribute.js
+Drag and drop durch JQuery UI aus xrx/js/jquery.ui.xrxAttribute.js: `_attributeDroppable: function(droppableAttribute) `
+`{… $('.xrx-instance').xrxInstance().insertAttributes(contextId, attributes);}`
+
 Das JQuery UI widget Objekt ruft die Funktion aus xrx/js/xrxinstance.js auf
      ` $.fn.insertAttributes = function(contextId, attributes) {`
 		`$(this).text(window.XML.insertAttributes($(this).text(), contextId, attributes));`
