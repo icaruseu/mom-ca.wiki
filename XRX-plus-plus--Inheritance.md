@@ -146,7 +146,7 @@ Fun fact: What is the difference between a widget and a service? A widget the us
 
 How does the inheritance of **widget** and **service** work in detail now, and why do we do it?
 
-For that, let's user context. It is by far showing the biggest amount of inheritance-occurrence. Once the user context is explained, the rest is far easier to come to grasps with. Advantage here is that everyone is familiar with a stereotypical user and has a decent understanding of what use-cases arise. For example a user wants to register, change his password or remove his account.
+For that, let's focus on the user context. It is by far showing the biggest amount of inheritance-occurrence. Once the user context is explained, the rest is far easier to come to grasps with. Advantage here is that everyone is familiar with a stereotypical user and has a decent understanding of what use-cases arise. For example a user wants to register, change his password or remove his account.
 
 Look at the above list, now! At the rows starting with user/
 
