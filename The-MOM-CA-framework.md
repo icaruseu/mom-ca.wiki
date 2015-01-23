@@ -4,5 +4,5 @@ XRX++ is an additional code abstraction layer sitting in front of XRX offering a
 [More about XRX++ concepts](XRX-plus-plus-Concepts)
 
 # Flows and Functionalities
-* [Editing a charter](Editing-a-Charter:-process)
+* [Editing a charter](./Editing-a-Charter:-process)
 * ...
