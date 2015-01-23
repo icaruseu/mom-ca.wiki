@@ -1,6 +1,6 @@
 A "service" in [XRX++](XRX-plus-plus-Concepts) defines an interaction with the server without interaction with the user.
 
-Most of the time, a service is user-induced though. Meaning the user performs some action through the widgets (user interface elements) and a service performes connected tasks in reaction.
+Most of the time, a service is user-induced though. Meaning the user performs some action through the widgets (user interface elements) and a service performes connected operations (often database) in reaction.
 
 There are currently the following services defined:
 * core:
