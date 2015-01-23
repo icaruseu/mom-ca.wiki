@@ -150,4 +150,8 @@ For that, let's focus on the user context. It is by far showing the biggest amou
 
 Look at the above list, now! At the rows starting with user/
 
-Note: Now it makes sense to open the two **registration.widget.xml** files of the two folders **my/XRX/src/core** and **my/XRX/src/mom** side by side.
+Note: Now it makes sense to open the two **registration.widget.xml** files of the two folders **my/XRX/src/core/app/user** and **my/XRX/src/mom/app/user** side by side.
+
+So, what does core's registration.widget.xml offer you? It has an XForm inside of it, so the user can give personal information like wished username, the town he/she is living in, password etc. In addition there is a title of "Registration" present. That is nice, mom does not need to provide one then.
+
+What is mom's registration.widget.xml doing now? First of all, it inherits from core's one. And then, it provides an ```<xrx:portal>``` (which specifies the way the widget would like to be presented, some possible values are "default" as here and "desktop" or "fullscreen"). And mom's registration.widget.xml adds some CSS-properties that inform about how the widget would like to be presented. Now it is really making sense that inheritance is used here, right? How to present this specific widget is clearly a very specific thing and should not be placed withing the core folder. It is mom's responsibility, clearly!
