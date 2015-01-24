@@ -143,7 +143,7 @@ We are left with a pretty reduced set of occurrences:
 
 Now it becomes apparent that there are only three things that are ever inherited from. It is **apps**, **widget**, **service**. For now, for an example and brief explanation of **app** inheritance see [Project Structure , my/XRX/src/core & mom](https://github.com/icaruseu/mom-ca/wiki/Project-Structure#myxrxsrccoremyxrxsrcmom)
 
-# Why do use inheritance in widgets and services?
+# Why do we use inheritance in widgets and services?
 
 So, what about the **[widget](./xrx-plus-plus-widget)** and **[service](./xrx-plus-plus-service)**, now? Let's dive right into it...:
 
