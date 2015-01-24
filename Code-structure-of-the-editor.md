@@ -1,15 +1,15 @@
 
-###DATENMODELL
+# Datenmodell
 
-Xrx-instance,
+Eine XRX-instance,
 
     <xrx:instances>
         <xrx:instance id="icharter">{ $entry-as-string }</xrx:instance>
     </xrx:instances>
 
-dessen Eigenschaften und Methoden werden in `XRX/res/xml/src/model/instance.js` (class) beschrieben.
+deren Eigenschaften und Methoden in `XRX/res/xml/src/model/instance.js` (class) beschrieben werden.
 
-Xrx-bind (data-binding), 
+XRX-bind (data-binding), 
 
          <xrx:binds>
              <!-- abstract -->
@@ -27,18 +27,18 @@ Xrx-bind (data-binding),
 
 dessen Eigenschaften und Methoden werden in `XRX/res/xml/src/model/bind.js` (class) beschrieben.
 
-###PROGRAMMSTEUERUNG
+# Programmsteuerung
 
-in `XRX/res/xml/src/model/controller.js` werden xml-Daten synchronisiert.
+Mit `XRX/res/xml/src/model/controller.js` werden xml-Daten synchronisiert.
 
-###PRÄSENTATION
+# Präsentation
 
-CODEMIRROR-Bibliothek und JQery UI-Features werden in Widget eingebunden
+CODEMIRROR-Bibliothek und JQzery UI-Features werden in das Widget eingebunden:
 
        <xrx:resource>tag:www.monasterium.net,2011:/xrx/resource/js/codemirror/lib/codemirror</xrx:resource>
        <xrx:resource>tag:www.monasterium.net,2011:/xrx/resource/jquery/ui/draggable</xrx:resource>
 
-Durch JQUERY UI Widget  aus `XRX/jquery.ui.visualxml.js` wird codemirror initialsiert. 
+Durch das JQUERY UI Widget aus `XRX/jquery.ui.visualxml.js` wird codemirror initialsiert. 
 
       _create: function() {
 	      	var self = this, textarea = self.element[0];
@@ -53,9 +53,9 @@ Durch JQUERY UI Widget  aus `XRX/jquery.ui.visualxml.js` wird codemirror initial
 	    		…
 	      	}
 
-##Charter New
+## Charter New
 
-Durch Service `my-collection-charter-new.service.xml` wird eine Neue Urkunde in der Datenbank in `db/mom-data/xrx:user/[userl]/metadata.charter/[ID-Collection]/[ID-Urkunde]` angelegt.
+Durch Service `my-collection-charter-new.service.xml` wird eine neue Urkunde in der Datenbank in `db/mom-data/xrx:user/[userl]/metadata.charter/[ID-Collection]/[ID-Urkunde]` angelegt.
 
     <xrx:variable>
         <xrx:name>$charter-name</xrx:name>
@@ -80,13 +80,13 @@ In mycollection.xqm gibt es eine Funktion ´my-collection-charter-new-empty´ wi
 
     let $template := template:get('tag:www.monasterium.net,2011:/mom/template/mycollection-charter', false())
 
-##Autosave im EDITOR-Widget 
+## Autosave im EDITOR-Widget 
 
     my-collection-charter-edit.widget.xml
 
 Benutze ich den Editor werden alle Änderungen mit der Funktion `autosave()` über POST dem Server übermittelt.
 
-###PROGRAMMABLAUF 
+# PROGRAMMABLAUF 
 
 z.B. ein Attribut wird eingefügt: 
 
