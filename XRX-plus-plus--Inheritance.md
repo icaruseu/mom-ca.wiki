@@ -1,13 +1,16 @@
+TODO:
+* check if valid for every xrx++-object type. Currently we have only examples of inheritance in apps, services and widgets. modules etc. aren't inherited? structures like `xrx:divs`, `xrx:csss`, `xrx:jsss` can't have a seperate inheritance?
+* check what kind of properties are inherited/overwritten by local definition: e.g. when we inherit from a existing widget but want to add some `xrx:div`, we put an `xrx:divs` section into the inherting widget with the additional `xrx:div` elements, but as it currently seems this overwrites the `xrx:divs` section of the super-widget completely. If that's correct, it seems to be a strange behaviour.
+
+# Basics
+
 xrx++ objects can inherit properties. The `xrx:inherit` element contains the atom:id of the base object. Every property defined in the inheriting object overwrites properties with the same name in the base object.
 
 `xrx:inherit` is evaluated during the compilation (build/compiler.xql) in the `function xrx:inherit` and `xrx:inherited-objects`.
 
-TODO:
-* check if valid for every object type.
-* check what kind of properties are inherited
+Every XRX++-object only inherits from a single super-object. (TODO: only?)
 
-(I guess checked?)
-__________________________________________________
+# Where is `xrx:inherits` used?
 
 This is a comprehensive list of all occurrences of ```<xrx:inherits>``` in the source code at the time of writing:
 
@@ -87,14 +90,15 @@ For brevity the path is shortened, and the ```<xrx:inherits>tag:www.monasterium.
 * i18n/service/save-i18n-entry.service.xml:  **/core/service/save-i18n-entry**
 
 Admittedly this list seems a little overwhelming at first. The following information can be extracted from the above list:
-* Every thing only inherits from a single super-thing.
-* Inheritance within /mom/apps/... occurs in two main flavors: from inside the mom.XRX/my/XRX/src/mom/ folder and from inside the core-folder in mom.XRX/my/XRX/src/core. Namely the external infrastructural folder where all the fundamental XRX functionality is situated (to achieve conceptual clarity).
+
+* Inheritance within /mom/apps/... occurs in two main flavors: 
+ * from inside the mom.XRX/my/XRX/src/mom/ folder and 
+ * from inside the core-folder in mom.XRX/my/XRX/src/core, i.e. the external infrastructural folder where all the fundamental XRX functionality is situated (to achieve conceptual clarity).
 * The only thing inherited from inside the mom.XRX/my/XRX/src/mom/ folder are widgets though. Specifically from mom.XRX/my/XRX/src/mom/widget. And the widgets that are inherited from are often reused in different, albeit fitting contexts. For example the mom/widget/charter-import is inherited from in multiple import scenarios. So inheritance inside of the mom-folder is only used in a context of widget specialization. That these super-widgets are not in the core folder makes sense. The core folder is for un-Monasterium-specific source-code and the super widgets we are talking about here are already within the conceptual space of the more specific Monasterium application.
 
 The inheritance from the mom.XRX/my/XRX/src/core remains...:
 
 We are left with a pretty reduced set of occurrences:
-
 
 * portal/portal.app.xml:  **/core/app/portal**
 * editor/editor.app.xml:  **/core/app/editor**
@@ -136,22 +140,26 @@ We are left with a pretty reduced set of occurrences:
 * i18n/service/update-i18n-catalog.service.xml:  **/core/service/update-i18n-catalog**
 * i18n/service/save-i18n-entry.service.xml:  **/core/service/save-i18n-entry**
 
+
 Now it becomes apparent that there are only three things that are ever inherited from. It is **apps**, **widget**, **service**. For now, for an example and brief explanation of **app** inheritance see [Project Structure , my/XRX/src/core & mom](https://github.com/icaruseu/mom-ca/wiki/Project-Structure#myxrxsrccoremyxrxsrcmom)
 
+# Why do use inheritance in widgets and services?
 
-So, what about the **widget** and **service**, now? Let's dive right into it...:
+So, what about the **[widget](./xrx-plus-plus-widget)** and **[service](./xrx-plus-plus-service)**, now? Let's dive right into it...:
 
-Fun fact: What is the difference between a widget and a service? A widget the user interacts with, a service does stuff behind the scenes, often in reaction to previous widget user interaction.
+We remember the difference between a widget and a service: A widget the user interacts with, a service does stuff behind the scenes, often in reaction to previous widget user interaction.
 
 How does the inheritance of **widget** and **service** work in detail now, and why do we do it?
 
-For that, let's focus on the user context. It is by far showing the biggest amount of inheritance-occurrence. Once the user context is explained, the rest is far easier to come to grasps with. Advantage here is that everyone is familiar with a stereotypical user and has a decent understanding of what use-cases arise. For example a user wants to register, change his password or remove his account.
+## Example: user context
 
-Look at the above list, now! At the rows starting with user/
+Let's focus on the user context. It is by far showing the biggest amount of inheritance-occurrence. Once the user context is explained, the rest is far easier to come to grasps with. Advantage here is that everyone is familiar with a stereotypical user and has a decent understanding of what use-cases arise. For example a user wants to register, change his password or remove his account.
 
-Note: Now it makes sense to open the two **registration.widget.xml** files of the two folders **my/XRX/src/core/app/user** and **my/XRX/src/mom/app/user** side by side.
+If we look at the list of occurrences of `xrx:inherits` again at the rows starting with user/
 
-So, what does core's registration.widget.xml offer you? It has an XForm inside of it, so the user can give personal information like wished username, the town he/she is living in, password etc. In addition there is a title of "Registration" present. That is nice, mom does not need to provide one then.
+Note: It makes sense to open the two **registration.widget.xml** files of the two folders **my/XRX/src/core/app/user** and **my/XRX/src/mom/app/user** side by side to compare them:
+
+What does core's registration.widget.xml offer you? It has an XForm inside of it, so the user can give personal information like wished username, the town he/she is living in, password etc. In addition there is a title of "Registration" present. That is nice, mom does not need to provide one then.
 
 What is mom's registration.widget.xml doing now? First of all, it inherits from core's one. And then, it provides an ```<xrx:portal>``` (which specifies the way the widget would like to be presented, some possible values are "default" as here and "desktop" or "fullscreen"). And mom's registration.widget.xml adds some CSS-properties that inform about how the widget would like to be presented. Now it is really making sense that inheritance is used here, right? How to present this specific widget is clearly a very specific thing and should not be placed withing the core folder. It is mom's responsibility, clearly!
 
