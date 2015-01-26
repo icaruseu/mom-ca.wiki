@@ -19,3 +19,6 @@ Additionally XRX++ contains elements for
 
 # XRX ++ inheritance
 XRX++ objects can inherit properties. For more details see [XRX ++ Inheritance](XRX-plus-plus--Inheritance)
+
+# XRX ++ compilation
+... creates the `MOM-CA.live` collection in which the extended code from the definitions in `src` is written. You can find the source code for the compilation process in build/compiler.xql. [How to use the compiler](./Compiling-and-Deploying-Source-Code) ...
