@@ -1,12 +1,14 @@
 TODO:
 * check if valid for every xrx++-object type. Currently we have only examples of inheritance in apps, services and widgets. modules etc. aren't inherited? structures like `xrx:divs`, `xrx:csss`, `xrx:jsss` can't have a seperate inheritance?
-* check what kind of properties are inherited/overwritten by local definition: e.g. when we inherit from a existing widget but want to add some `xrx:div`, we put an `xrx:divs` section into the inherting widget with the additional `xrx:div` elements, but as it currently seems this overwrites the `xrx:divs` section of the super-widget completely. If that's correct, it seems to be a strange behaviour.
 
 # Basics
 
-xrx++ objects can inherit properties. The `xrx:inherits` element contains the atom:id of the base object. Every property defined in the inheriting object overwrites properties with the same name in the base object.
+xrx++ objects can inherit "properties". The `xrx:inherits` element contains the atom:id of the base object. 
 
 `xrx:inherits` is evaluated during the compilation (build/compiler.xql) in the `function xrx:inherit()` and `xrx:inherited-objects()`.
+
+The complier copies all elements at the second level (i.e. /root/*) into the inheriting object. Every element defined in the inheriting object overwrites properties with the same name in the base object.
+(i.e. it currently doesn't exist a type extension!).
 
 Every XRX++-object only inherits from a single super-object. (TODO: only?)
 
