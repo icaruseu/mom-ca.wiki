@@ -1,5 +1,5 @@
 TODO:
-* check if valid for every xrx++-object type. Currently we have only examples of inheritance in apps, services and widgets. modules etc. aren't inherited? structures like `xrx:divs`, `xrx:csss`, `xrx:jsss` can't have a seperate inheritance?
+* check if valid for every xrx++-object type. Currently we have only examples of inheritance in apps, services and widgets. modules etc. aren't inherited?
 
 # Basics
 
