@@ -80,7 +80,7 @@ Then there is this huge bulk of uncommented namespaces which originates from the
 
 Next, you import all the modules, which are used within the application context.
 
-The expression `import module namespace foo ="http://bar.com/whatever";` means that you import the module identified by the namespace "http://bar.com/whatever" and make it accessible inside you own application via the foo namespace. So if there is a function x() present in the this module, you can now call this function with foo:x() inside your own code.
+The expression `import module namespace foo ="http://bar.com/whatever";` means that you import the module identified by the namespace "http://bar.com/whatever" and make it accessible inside your own application via the foo namespace. So if there is a function x() present in the this module, you can now call this function with foo:x() inside your own code.
 
  Now first, four ordinary and pretty standard modules. eXist knows where to find them. You see the "kwic", meaning "keywords in context" (this is for example used for highlighting keywords in returned search results), json, excel, datetime. Everyday modules.
 
