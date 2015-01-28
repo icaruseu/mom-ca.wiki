@@ -72,7 +72,7 @@ So, we move inside the `/db/XRX.live/mom/app/xrx/main.xql` file.
 
 Go ahead and open the eXide IDE from the eXist Dashboard. Open this `/db/XRX.live/mom/app/xrx/main.xql` file.
 
-First of all, in the main.xql you will find namespace declarations. A lot of them. Don't be intimidated. Reminder: Namespaces in XML are just names, nothing more. They are only used to unambiguously identify "members" belonging to this namespace. So for example when you have two functions with the same name, you just append a different name(space) to each and thus introduce a way of clearly identifying them (by name(space)).
+First of all, in the main.xql you will find namespace declarations. A lot of them. Don't be intimidated. Reminder: Namespaces in XML are just names, nothing more. They are only used to unambiguously identify "members" belonging to this namespace. So for example when you have two functions with the same name, you just prepend a different name(space) to each and thus introduce a way of clearly identifying them (by name(space)).
 
 The namespaces are grouped. Look at them, they are well commented.
 
