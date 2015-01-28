@@ -134,3 +134,5 @@ So, this is how the http-request is handled! There is a lot going on under the h
 Now some people might wonder, why there is not a huge performance hit, when every single time a request comes in this enormous amount of code is executed. The reason behind this are the caching facilities of eXist. Because the queries you run are cached in memory in an optimized form hidden from the average programmer. And they are executed very fast once they are cached.
 
 You have noticed, that after you (re-)started your database instance, the first time you query takes ages to load. This is because the query has then not yet been cached. eXist being ever so hungry for memory is also connected.
+
+Quick teaser for what is contained in our own xrx-vocabulary: The xrx.xsd file that is also somewhere in the apps/xrx collection (my database just crashed and I cannot look myself) only defines in which format to feed the main.xql and all the imported modules with information. It should be used like a dictionary when in doubt, what is expected by the application framework and/or in doubt what to tell it. **A dictionary "xrx -> English" will follow soon.**
