@@ -5,5 +5,5 @@ XRX++ is an additional code abstraction layer sitting in front of XRX offering a
 
 # Flows and Functionalities
 * [Editing a charter](./Charter editors)
-* [jetty gets an http request](What-happens-when-an-http-request-comes-in%3F)
+* [From http request to app](What-happens-when-an-http-request-comes-in%3F)
 * ...
