@@ -33,7 +33,7 @@ Mit `XRX/res/xml/src/model/controller.js` werden xml-Daten synchronisiert.
 
 # Präsentation
 
-CODEMIRROR-Bibliothek und JQzery UI-Features werden in das Widget eingebunden:
+CODEMIRROR-Bibliothek und JQuery UI-Features werden in das Widget eingebunden:
 
        <xrx:resource>tag:www.monasterium.net,2011:/xrx/resource/js/codemirror/lib/codemirror</xrx:resource>
        <xrx:resource>tag:www.monasterium.net,2011:/xrx/resource/jquery/ui/draggable</xrx:resource>
@@ -53,7 +53,7 @@ Durch das JQUERY UI Widget aus `XRX/jquery.ui.visualxml.js` wird codemirror init
 	    		…
 	      	}
 
-## Charter New
+## Anlegen einer Urkunden Instanz durch Charter New Service
 
 Durch Service `my-collection-charter-new.service.xml` wird eine neue Urkunde in der Datenbank in `db/mom-data/xrx:user/[userl]/metadata.charter/[ID-Collection]/[ID-Urkunde]` angelegt.
 
@@ -80,7 +80,7 @@ In mycollection.xqm gibt es eine Funktion ´my-collection-charter-new-empty´ wi
 
     let $template := template:get('tag:www.monasterium.net,2011:/mom/template/mycollection-charter', false())
 
-## Autosave im EDITOR-Widget 
+## Aktualisieren der Urkundeninstanz durch Autosave im EDITOR-Widget 
 
     my-collection-charter-edit.widget.xml
 
