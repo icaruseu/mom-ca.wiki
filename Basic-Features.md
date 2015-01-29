@@ -7,6 +7,7 @@ Registered users can
 
 * bookmark documents
 * edit documents (description, transcription)
+ * [How to create indices](./Creating-indices-(places,-persons,-keywords))
 * [manipulate images](./Manipulate-images) (annotate images, create collections of image fragments, manipulate image fragments)
 * create own charter collections
 
