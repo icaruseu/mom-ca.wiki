@@ -10,4 +10,5 @@ To create this kind of information you have to mark up the passage in the descri
 Before creating a type consider if your index shouldn't be part of the appropriate description area (e.g. for persons represented by seals the can go into the "seal description", witnesses can be described in the transcription by setting the appropriate mark up from the "indexing" menu around the person mark).
 
 Best practice is to use for the lemma a term that starts with the word by which you want to sort the index and try to use a term which is used in public available controlled vocabularies like [VIAF](http://viaf.org), [geonames](http://geonames.org), the [Vocubulaire Internationale de la Diplomatique](http://www.cei.lmu.de/VID) etc.
+
 Currently the lemma unfortunateley isn't searched in the MOM-CA search. This is a bug, but we are working on it.
