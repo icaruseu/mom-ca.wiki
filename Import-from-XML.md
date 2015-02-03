@@ -1,6 +1,8 @@
 It is prefered to get xml-data from the archives.
 
-Currently your data should follow the CEI-Monasterium schema (http://www.monasterium.net/mom/resource/?atomid=tag:www.monasterium.net,2011:/mom/resource/xsd/cei. Archival fonds should be described in EAD.
+Internally MOM-CA uses the CEI-Monasterium schema (http://www.monasterium.net/mom/resource/?atomid=tag:www.monasterium.net,2011:/mom/resource/xsd/cei). Archival fonds should be described in EAD.
+
+To import data in these or other formats there is a import wizard helping you with test routines, simulations and storage of preliminary used files like conversion stylesheets.
 
 # CEI
 
@@ -13,3 +15,7 @@ Archival fonds can be decribed with the usual vocabulary of EAD at the "collecti
 A draft of a proposal how to encode single charters (at the "item"-level) with EAD for MOM-CA has been developed in several technical meetings. A first example is already online, which follows [this schema](http://www.monasterium.net/mom/resource/?atomid=tag:www.monasterium.net,2011:/mom/resource/xsd/momEAD). You can even try a preliminary stylesheet to convert the EAD to the CEI-MOM format.
 
 It is possible to import the XML-data directly into the MOM-CA-database. Please contact metadata@monasterium.net to discuss the necessary steps.
+
+# generic XML supported with you own XSLT conversion
+
+You will have to write your own XSLT conversion to create a document valid to the CEI describe above, but MOM-CA allows you to store that together with your preliminary import data and test it with the MOM-CA import wizard.
