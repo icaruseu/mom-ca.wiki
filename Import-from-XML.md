@@ -2,7 +2,7 @@ It is prefered to get xml-data from the archives.
 
 Internally MOM-CA uses the CEI-Monasterium schema (http://www.monasterium.net/mom/resource/?atomid=tag:www.monasterium.net,2011:/mom/resource/xsd/cei). Archival fonds should be described in EAD.
 
-To import data in these or other formats there is a import wizard helping you with test routines, simulations and storage of preliminary used files like conversion stylesheets.
+To import data in these or other formats there is a import wizard helping you with test routines, simulations and storage of preliminary used files like conversion stylesheets. The wizard accepts the original data, shows you in case you have to use a conversion stylesheet an editor for your stylesheet, validates the result against the MOM-CEI schema, lets you simulate the ingest and finally does the ingest.
 
 # CEI
 
