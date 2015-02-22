@@ -5,9 +5,9 @@ XRX++ identifies the code to be executed when calling an URL by a resolving meac
 * data object id (archival/collections context + local id)
 * application to be called
 
-Thus "http://monasterium.net/mom/home" leads to 
+Thus "http://monasterium.net/mom/search" to the MOM-CA app [search](../../tree/master/my/XRX/src/mom/app/search/search.app.xml), "http://monasterium.net/mom/AT-MAGresten/Urkunden/1/charter" to the charter with the id `1` in the archival fond `Urkunden` of the archive with the id `AT-MAGresten` and calls the MOM-CA app [charter](../../tree/master/my/XRX/src/mom/app/charter/charter.app.xml). Be aware that the app called is defined by the URI-pattern in the application manifesto, thus "http://monasterium.net/mom/home" leads to the MOM-CA-app [mom](../../tree/master/my/XRX/src/mom/app/mom/mom.app.xml) becaue it contains the appropriate uri-pattern for `home`.
 
-The basic entry point to resolving is "Request Context" Section of `core/app/xrx/xrx.xqm`. 
+To achieve this the basic entry point to resolving is "Request Context" Section of `core/app/xrx/xrx.xqm`. 
 During resolving a global variable `$xrx:tokenized-uri` is created which includes the sections of the URL after the server url and the project identification (e.g. `http://www.monasterium.net/mom/`) split by `/`. In MOM-CA the initial tokens (`last()-1`) contain information on archives, archival fonds, collections and signatures which are used in the [`atom:id`](./atom-id).
 
 The last token defines the application to be executed by matching it to the `xrx:resolver/xrx:map/xrx:uripattern` defined in the applications. This evaluation step is executed by the `resolver` function defined in `core/apps/xrx/resolver.xqm`.
