@@ -126,6 +126,8 @@ declare variable $xrx:mode :=
 
 To shorten this a little bit: Based on the URL-request, the resolver dives into the right collection and dives into the foo.app.xml "manifest" files, and extracts the content of the `<xrx:mode>` element inside the `<xrx:map>` element, whose `<xrx:uripattern>` is matching the current request's URL. If you like, look at the resolver:resolve() function inside the `/db/XRX.live/mom/xrx/resolver.xqm` file. All it does is loop through all the `<xrx:uripattern>` and see which one matches. Inside these `<xrx:mode>` elements it is specified which mode we have based on the foo.app.xml context. (for example atom, mainWidget, service etc.)
 
+See the [Resolving section of this wiki](./Resolving) for more information.
+
 Based on the mode that was defined inside the foo.app.xml the application now acts in the appropriate way and calls the respective mode-function. Look at the different mode functions and see what they do.
 
 Based on the huge bulk of imported modules and their underlying functionality (including having already declared variables at your disposal), paired up with and partly based on information that was obtained from the respective "manifest" foo.app.xml file (complete with xrx:uripattern and everything), we have full control over everything.
