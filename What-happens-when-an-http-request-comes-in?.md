@@ -114,7 +114,7 @@ We call the local:main() function. It is declared right above it. And we see tha
 
 Now the fun part is, that when we look inside `/db/XRX.live/mom/xrx/xrx.xqm` (remember, we specified this with the "at" + "path-to-module"  statement in the import module instruction), then we see that the resolver mentioned in the smilies above is defined here:
 
-== resolving ==
+## resolving
 ```
 (: the resolver :)
 declare variable $xrx:resolver :=
