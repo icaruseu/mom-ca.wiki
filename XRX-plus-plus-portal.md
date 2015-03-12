@@ -2,7 +2,7 @@ The portal document defines a html context for a widget.
 
 MainWidgets reference the portals by `portal-id`, i.e. saying how they would like to be presented to the user. Inside the *.portal.xml files, there is a placeholder for the mainwidget. In the editor, there is also a placeholder for the model. 
 
-At the time of writing there are only nine portals defined:
+At the time of writing there are nine portals defined:
 * src/core/app/xrx/portal/empty.portal.xml 
 * src/mom/app/mom/portal/empty.portal.xml 
 * src/mom/app/mom/portal/default.portal.xml 
