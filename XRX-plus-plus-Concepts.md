@@ -17,6 +17,18 @@ Additionally XRX++ contains elements for
 * [internationalisation/localisation](i18n) (i18n): `xrx:key`, `xrx:text` (the text displayed), `xrx:default` (the text displayed if there is no language specific `xrx:text`).
 * ... to be continued ...
 
+All main XRX++ objects can have the following properties:
+
+* `id` (following the rules of the [atom-id](atom:id))
+* `inherits` or `implements` (see [XRX-plus-plus--Inheritance](XRX++ inheritance]
+* `title`
+* `subtitle`
+* `description`
+* `author` (obligatory)
+* `licence` (obligatory) (see [licence](licence))
+* `constructor`
+* `variables`
+
 # XRX ++ inheritance
 XRX++ objects can inherit properties. For more details see [XRX ++ Inheritance](XRX-plus-plus--Inheritance)
 
