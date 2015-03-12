@@ -19,15 +19,15 @@ Additionally XRX++ contains elements for
 
 All main XRX++ objects can have the following properties:
 
-* `id` (following the rules of the [atom-id](atom:id))
-* `inherits` or `implements` (see [XRX-plus-plus--Inheritance](XRX++ inheritance))
-* `title`
-* `subtitle`
-* `description` (it is strongly recommended to document the taks your code should fulfill, the properties, and methods of the current obejct in this section)
-* `author` (obligatory)
-* `licence` (obligatory) (see [licence](licence))
-* `constructor`
-* `variables`
+* `xrx:id` (following the rules of the [atom-id](atom:id))
+* `xrx:inherits` or `xrx:implements` (see [XRX-plus-plus--Inheritance](XRX++ inheritance))
+* `xrx:title`
+* `xrx:subtitle`
+* `xrx:description` (it is strongly recommended to document the taks your code should fulfill, the properties, and methods of the current obejct in this section)
+* `xrx:author` (obligatory)
+* `xrx:licence` (obligatory) (see [licence](licence))
+* `xrx:constructor`
+* `xrx:variables`
 
 # XRX ++ inheritance
 XRX++ objects can inherit properties. For more details see [XRX ++ Inheritance](XRX-plus-plus--Inheritance)
