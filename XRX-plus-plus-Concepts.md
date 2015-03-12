@@ -20,10 +20,10 @@ Additionally XRX++ contains elements for
 All main XRX++ objects can have the following properties:
 
 * `id` (following the rules of the [atom-id](atom:id))
-* `inherits` or `implements` (see [XRX-plus-plus--Inheritance](XRX++ inheritance]
+* `inherits` or `implements` (see [XRX-plus-plus--Inheritance](XRX++ inheritance))
 * `title`
 * `subtitle`
-* `description`
+* `description` (it is strongly recommended to document the taks your code should fulfill, the properties, and methods of the current obejct in this section)
 * `author` (obligatory)
 * `licence` (obligatory) (see [licence](licence))
 * `constructor`
