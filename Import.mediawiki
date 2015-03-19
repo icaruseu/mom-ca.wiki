@@ -3,7 +3,7 @@ Since the 2.1 version MOM-CA offers interfaces for the import in the following f
 * Import from XML ([[Import-from-XML|more information]]):
 ** Charters Encoding Initiative (CEI)
 ** Encoded Archival Description (EAD)
-** generic XML supported with you own XSLT conversion
+** generic XML supported with your own XSLT conversion
 
 * Import from Excel ([[Importing-Metadata-via-Excel-Sheet|more information]], [[Excel-Ausfüllhilfe-(German)|Tips für die Gestaltung der Tabellen (German)]])
 * Import from an SQL database
