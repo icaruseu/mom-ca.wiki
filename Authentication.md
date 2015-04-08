@@ -1,4 +1,5 @@
 The rights of a user are defined by the `xrx:role`, `xrx:community` elements in the user collections or by the role of the user in the database user administration.
+The authentication control is addressed by `xrx:auth` in the widgets, services and modules.
 
 # Role
 The role of a user is defined in the element `xrx:role` in the `$user-id.role.xml` document in the user's collection. The element contains the [user roles](User-roles).
