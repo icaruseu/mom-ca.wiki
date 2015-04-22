@@ -17,5 +17,5 @@ Special users can
 * [manage metadata on archives and collections](./manage-metadata on-archives-and-collections) (metadata manager only)
 * [import new data](./Import) (metadata manager only)
 * [translate system messages](i18n-environment) (translators only)
-* manage users (user manager only)
-* manage static texts (like help, introduction etc.)
+* [manage users](./User-Management) (user manager only)
+* manage static texts (like help, introduction etc., html-authors only)
