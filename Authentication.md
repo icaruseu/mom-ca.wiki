@@ -9,7 +9,7 @@ A "community" contains all users with special rights to a collection or archive.
 
 The [community-module](https://github.com/icaruseu/mom-ca/blob/master/my/XRX/src/core/app/auth/community.xqm) handles the modification of community membership.
 
-Details:
+**Details:**
 
 The user-administrators are responsible for adding people to a community. Currently they are the ONLY ones, who can do that.
 
