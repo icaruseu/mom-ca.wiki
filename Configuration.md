@@ -1,3 +1,5 @@
+_Jochen Graf (ENArC)_
+
 MOM-CA is an XRX application running in an [eXist Native XML Database](http://exist-db.org/) instance. _eXist_ itself is a Java application, which integrates a [Jetty](http://www.eclipse.org/jetty/) server for HTTP handling. All XRX project settings, Java settings, eXist settings and Jetty settings relevant for the MOM-CA platform can be centrally configured in the [build.properties.xml](../blob/master/build.properties.xml) configuration file to be found in the [topmost directory](../).
 
 ```xml
@@ -43,6 +45,10 @@ The `core/**,mom/**` setting is relevant for XRX application deployment. MOM-CA 
 ### **&lt;password/&gt;**
 
 An XRX platform needs a project password to perform security-critical tasks such as the registration of new users. <b>A password is required, not optional!</b> The password is at the same time the database password for the [eXist _admin_ user](http://exist-db.org/exist/apps/doc/security.xml#changing-admin-password), which is allowed to use all database administration tools, for example the [Java Admin Client](http://exist-db.org/exist/apps/doc/java-admin-client.xml). It is recommended to always use the same password on the development server and on the production server to avoid security conflicts when deploying files directly from development to production or vice versa.
+
+### &lt;arch&gt;64&lt;/arch&gt;
+
+Specify whether you have a 32bit or 64bit operating system. This setting is relevant for Windows only
 
 ### **&lt;initmemory&gt;256&lt;/initmemory&gt;**<br/>**&lt;maxmemory&gt;6144&lt;/maxmemory&gt;**
 
