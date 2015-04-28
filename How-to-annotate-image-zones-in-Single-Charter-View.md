@@ -1,4 +1,4 @@
-(German version)[https://github.com/HKIKoeln/MOM-CA/wiki/Paleographic-Image-Editor]
+[German version](https://github.com/HKIKoeln/MOM-CA/wiki/Paleographic-Image-Editor)
 
 [Open the Image Editor of the Single Charter View and define your zone](./Markup-image-zone-in-Single-Charter-View).
 
