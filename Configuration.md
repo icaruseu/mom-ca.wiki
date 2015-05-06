@@ -13,8 +13,10 @@ MOM-CA is an XRX application running in an [eXist Native XML Database](http://ex
 
   <!-- ########## OS Settings ########## -->
   <os>
-    <arch>64</arch>
-    <!--arch>32</arch-->
+    <windows>
+      <bitness>64</bitness>
+      <serviceName>mom.XRX-1</serviceName>
+    </windows>
   </os>
 
   <!-- ########## Java Settings ########## -->
@@ -52,8 +54,8 @@ The `core/**,mom/**` setting is relevant for XRX application deployment. MOM-CA 
 
 An XRX platform needs a project password to perform security-critical tasks such as the registration of new users. <b>A password is required, not optional!</b> The password is at the same time the database password for the [eXist _admin_ user](http://exist-db.org/exist/apps/doc/security.xml#changing-admin-password), which is allowed to use all database administration tools, for example the [Java Admin Client](http://exist-db.org/exist/apps/doc/java-admin-client.xml). It is recommended to always use the same password on the development server and on the production server to avoid security conflicts when deploying files directly from development to production or vice versa.
 
-### &lt;arch&gt;64&lt;/arch&gt;
-Specify whether you have a 32bit or 64bit operating system. This setting is relevant for Windows only.
+### **&lt;bitness&gt;64&lt;/bitness&gt;**<br/>**&lt;serviceName&gt;mom.XRX-1&lt;/serviceName&gt;**
+Specify whether you have a 32-bit or 64-bit operating system. Note that the bitness of your _operating system_ is relevant here, not the bitness of your Java Virtual Machine. If you want to run more than one XRX server instance on one Windows computer, you have to choose a different _serviceName_ for each instance, e.g., _mom.XRX-1_ or mom.XRX-2. The name of the service may not contain any spaces and no special characters. **These two settings are relevant for installation on Windows only. Linux installations need no special settings.**
 
 ### **&lt;initmemory&gt;256&lt;/initmemory&gt;**<br/>**&lt;maxmemory&gt;6144&lt;/maxmemory&gt;**
 
