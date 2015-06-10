@@ -1,1 +1,1 @@
-[Wiki-Home](https://github.com/icaruseu/mom-ca/wiki) | [User Guide](./Users-guide-to-MOM-CA) | [Developer's Guide](./Developer%27s-Guide)
+[Wiki-Home](https://github.com/icaruseu/mom-ca/wiki) | [User Guide](./Users-guide-to-MOM-CA) | [Developer's Guide](./Developer%27s-Guide) | [Site search on Google](https://www.google.at/search?q=site%3Ahttps%3A%2F%2Fgithub.com%2Ficaruseu%2Fmom-ca%2Fwiki%2F&oq=site%3Ahttps%3A%2F%2Fgithub.com%2Ficaruseu%2Fmom-ca%2Fwiki%2F)
