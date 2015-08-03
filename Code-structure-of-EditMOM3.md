@@ -8,6 +8,7 @@ Eine XRX-instance,
     </xrx:instances>
 
 deren Eigenschaften und Methoden in `XRX/res/xml/src/model/instance.js` (class) beschrieben werden.
+Die XRX-Instance ist der Datenlieferant für die angebundenen Controlls. Diese beinhaltet das XML-Objekt (`<cei:text>`) einer Urkunde in Textform. Alle Änderungen, die während der Laufzeit des Editors vorgenommen werden, werden demnach nicht direkt in die korrespondierende XML-Datei in der Datenbank geschrieben. Sondern es erfolgt eine Änderung innerhalb der Variable `$entry-as-string`. Erst während der Speicherung werden die Änderungen serialisiert und in die XML-Datei zurück geschrieben.
 
 XRX-bind (data-binding), 
 
@@ -26,6 +27,7 @@ XRX-bind (data-binding),
          </xrx:view>
 
 dessen Eigenschaften und Methoden werden in `XRX/res/xml/src/model/bind.js` (class) beschrieben.
+Über `<XRX:bind>` werden Referenzen zu den Daten in der `<XRX:instance>` geschaffen. Über eine Zuordnung der Controls zu den Bindings erhalten die Controls schließlich den Zugriff auf die Daten und sind darüber in der Lage, Änderungen an die korrekten CEI-Felder zu übertragen.
 
 # Programmsteuerung
 
@@ -121,3 +123,9 @@ xmleditor/js/jquery.ui.xmleditor.js
 			data: $(".xrx-instance").text()
 		});
 
+# KOMPILIERUNG UND LAUFZEIT
+Das [XRX-Framework](https://github.com/icaruseu/mom-ca/wiki/The-MOM-CA-framework) ist eine Kodierungsform, die lediglich zum Zeitpunkt der Kompilierung relevant ist. Während des Kompilierungsprozesses werden alle XRX-Tags in HTML-konforme Anweisungen umgesetzt. Dies bedeutet, dass während der Kompilierung der Aufbau des Editors etc. bereits statisch festgelegt worden ist, während der Inhalt dynamisch über die Instanzen geladen wird.
+
+Zentrale Stelle für die Umsetzung ist die Datei [widget.xqm](https://github.com/icaruseu/mom-ca/blob/a20d132f6e2b5adf80f73cb2faabda93a6ad6bc8/my/XRX/src/core/app/xrx/widget.xqm).
+
+Für eine Übersicht der umgesetzten XRX-Tags und deren Entsprechungen, siehe: [Translation of XRX-Tags](https://github.com/icaruseu/mom-ca/wiki/Translations-of-XRX-Tags)
