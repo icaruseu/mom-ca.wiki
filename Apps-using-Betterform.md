@@ -1,7 +1,7 @@
 List of apps, which make use of Betterform:
 
-mom:
+**mom:**
 archive, mom, fond, charter, crop, publication, charters, search, bookmark, collection
 
-core:
+**core:**
 htdoc, i18n, user, (xrx), editor, auth
