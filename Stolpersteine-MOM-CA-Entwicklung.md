@@ -23,9 +23,9 @@ funktioniert allerdings ohne Probleme!
 ## Namespaces
 Sämtliche sind unter Ordner XRX - namespaces.txt so aufgeführt, wie sie auch verwendet werden müssen. Andere in files deklarierte namespaces werden sonst nicht erkannt.
 Beispiel:
-<tei:tei xmlns:tei="http://www.tei-c.org/ns/1.0">
---> wird nicht erkannt bei einer xquery Abfrage
+`<tei:tei xmlns:tei="http://www.tei-c.org/ns/1.0">`
+`--> wird nicht erkannt bei einer xquery Abfrage`
 
-<tei:tei xmlns:tei="http://www.tei-c.org/ns/1.0/">
---> ist die Schreibweise aus namspaces.txt
+`<tei:tei xmlns:tei="http://www.tei-c.org/ns/1.0/">`
+`--> ist die Schreibweise aus namspaces.txt`
 
