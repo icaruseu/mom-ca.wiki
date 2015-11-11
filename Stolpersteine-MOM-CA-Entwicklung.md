@@ -14,6 +14,14 @@ Beispiel:
 
 lässt sich über ein Widget nicht auslesen!
 
+## Namespaces
+Sämtliche sind unter Ordner XRX - namespaces.txt so aufgeführt, wie sie auch verwendet werden müssen. Andere in files deklarierte namespaces werden sonst nicht erkannt.
+Beispiel:
+tei:tei xmlns:tei="http://www.tei-c.org/ns/1.0"
+--> wird nicht erkannt bei einer xquery Abfrage
+tei:tei xmlns:tei="http://www.tei-c.org/ns/1.0/"
+--> ist die Schreibweise aus namspaces.txt
+
     <xrx:momathons>
     <xrx:momathon id="1"/>
     <xrx:momathon id="2"/>
