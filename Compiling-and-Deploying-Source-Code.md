@@ -64,8 +64,8 @@ Sometimes it is useful to work on more than one application at the same time. A 
 
 `ant compile-xrx-app -Dapp=collection,fond`
 
-Deploy and compile the whole XRX++ platform with:
-Warning: Does not include Changes on every File in the /res/-Folder!
+Deploy and compile the whole XRX++ platform with:<br/>
+Warning: Does not include Changes on every File in the /res/-Folder!<br/>
 `ant compile-xrx-project`
 
 Remove the whole XRX++ platform from the eXist application server with:
