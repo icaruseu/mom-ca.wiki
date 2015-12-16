@@ -29,3 +29,6 @@ Beispiel:
 `<tei:tei xmlns:tei="http://www.tei-c.org/ns/1.0/">`
 `--> ist die Schreibweise aus namspaces.txt`
 
+## Embedding of icons/images
+Bilder werden in der XRX-Umgebung über <xrx:resource type="image/..."> eingefügt, da eXist Binärdaten nur in der Base64-Kodierung verarbeitet.
+Trägt man eine image-resource in ein Widget ein
