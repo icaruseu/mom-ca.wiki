@@ -1,6 +1,8 @@
 
 # Datenmodell
 
+Im Editor-Widget (XRX/src/mom/app/collection/widget/my-collection-charter-edit.widget.xml) sind eine XRX-Instanz (Datenlieferant) und ein Binding zwischen HTML-div und XPath aus der XRX-Instanz definiert:
+
 Eine XRX-instance,
 
     <xrx:instances>
