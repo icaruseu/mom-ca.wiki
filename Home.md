@@ -18,7 +18,7 @@ Welcome to the MOM-CA Wiki!
 
 ## Credits
 
-The [team](./Development Team)
+The [team](./Development-Team)
 
 The development is supported by the [CO:OP-project](http://coop-project.eu/).
 
