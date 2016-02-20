@@ -17,7 +17,7 @@ Welcome to the MOM-CA Wiki!
 1. [Data structure](./Data-structure)
 
 **Credits**
-The [team]
+The [team](./team)
 
 The development is supported by the [CO:OP-project](http://coop-project.eu/).
 
