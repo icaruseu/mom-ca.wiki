@@ -20,4 +20,6 @@ They are standing on the work of the following giants (in descending chronologic
 * Mirko Gontek (Cologne)
 * Ben Burkhard (Cologne)
 
+and all those who created the basic technologies
+
 who where funded by Österreichischer Nationalfonds, DFG, EU
