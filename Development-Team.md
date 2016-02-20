@@ -12,7 +12,7 @@ The current MOM-CA development team are:
 
 You can contact the team at technik@monasterium.net
 
-They standing on the work of the following giants (in descenden chronological order):
+They standing on the work of the following giants (in descending chronological order):
 
 * [Jochen Graf](/JochenGraf) (Köln)
 * André Streicher (Köln)
