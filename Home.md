@@ -16,6 +16,9 @@ Welcome to the MOM-CA Wiki!
 1. [Create an initial user](./Create-an-initial-user)
 1. [Data structure](./Data-structure)
 
+**Credits**
+The [team]
+
 The development is supported by the [CO:OP-project](http://coop-project.eu/).
 
 ![CO:OP-project logo](http://coop-project.eu/wp-content/themes/coop_theme/images/coop-logo.png)
