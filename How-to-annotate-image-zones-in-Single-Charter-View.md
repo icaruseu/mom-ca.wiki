@@ -4,9 +4,9 @@ Then click on the _button _Create Annotation_ button_. It will open a window nea
 
 In the MyArchive area you find in _left hand side menus_ several menu entries for further modification of the annotations:
 
-* **My image collections**: Access images croppings and zone annotation in your own collections.
-* **Image Collections**: Shows published collections of image croppings.
-* **Annotation Requests**: The menu Annotation Requests shows the status of your moderation requests. When the moderator confirms your annotation, all users will see it when accessing the single charter view.
-* **Image Requests**: Shows your requests to publish immage annotation to charters already published.
+* _[My image collections](http://monasterium.net/mom/user-image-collections)_: Access images croppings and zone annotation in your own collections.
+* _Image Collections_: Shows published collections of image croppings.
+* _Annotation Requests_: The menu Annotation Requests shows the status of your moderation requests. When the moderator confirms your annotation, all users will see it when accessing the single charter view.
+* _Image Requests_: Shows your requests to publish immage annotation to charters already published.
 
 <[German version](https://github.com/HKIKoeln/MOM-CA/wiki/Paleographic-Image-Editor)>
