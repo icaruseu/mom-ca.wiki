@@ -11,6 +11,6 @@ Before creating a type consider if your index shouldn't be part of the appropria
 
 Best practice is to use for the lemma a term that starts with the word by which you want to sort the index and try to use a term which is used in public available controlled vocabularies like [VIAF](http://viaf.org), [geonames](http://geonames.org), the [Vocubulaire Internationale de la Diplomatique](http://www.cei.lmu.de/VID) etc.
 
-Places and persons can be identified by using the URI (permalink) of the place/person from a controlled vocabulary in the key-attribute. For example: The placename "Vitulano" get's the key-attribute "http://www.geonames.org/3164025" (referenced in the permalink section of the hit).
+Places and persons can be identified by using the URI (permalink) of the place/person from a controlled vocabulary in the key-attribute. For example: The placename "Vitulano" get's the key-attribute "http://www.geonames.org/3164025" (as referenced in the permalink section of the geonames page for Vitulano).
 
 Currently the lemma unfortunateley isn't searched in the MOM-CA search. This is a bug, but we are working on it.
