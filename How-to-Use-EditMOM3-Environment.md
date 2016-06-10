@@ -2,6 +2,8 @@ Instructions for the new functionalities in MOM -CA (Dec. 2013)
 i.e.: Environment for user collections, charter editor (EditMOM3) and
 tool for linking image areas with descriptions
 
+An interactive tutorial can be found at http://monasterium.net/tut_edit/
+
 [more extensive German version](https://docs.google.com/document/d/1QsFodbmuOld4ZAmnURR2tKewE1tgRo1cGxpaIUy92Mw/edit?usp=sharing)
 
 # create new user collection/access existing user collections
