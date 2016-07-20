@@ -4,7 +4,7 @@ The current MOM-CA development team are:
 * [Martina Bürgermeister](/maburg) (Graz)
 * [Simon Hoffmann](/s1hofmann) (Erlangen)
 * [Daniel Jeller](yngwi) (Vienna) (Master Merger)
-* [Stephan Makowksi](/StephanMa) (Cologne)
+* [Stephan Makowski](/StephanMa) (Cologne)
 * [Marcello Perathoner](/MarcelloPerathoner) (Cologne)
 * [Gerlinde Schneider](/digsc) (Graz)
 * [Bernhard Strecker](/strec) (Cologne)
