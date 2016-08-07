@@ -3,7 +3,7 @@ The portal document defines a html context for a [widget](xrx-plus-plus-widget).
 [Main widgets](xrx-plus-plus-widget) reference the portal by the portal-id in their `<xrx:portal>` referencing the atom:id of the portal definition to be used. This says how the main widget would like to be presented to the user (header, footer, basic css and javascript inclusions etc.). Inside the *.portal.xml files, there is a placeholder for the mainwidget. In the editor, there is also a placeholder for the model. 
 
 At the time of writing there are nine portals defined:
-* src/core/app/xrx/portal/empty.portal.xml 
+* [src/core/app/xrx/portal/empty.portal.xml](https://github.com/icaruseu/mom-ca/blob/master/my/XRX/src/core/app/xrx/portal/empty.portal.xml)
 * [src/mom/app/mom/portal/default.portal.xml](https://github.com/icaruseu/mom-ca/blob/master/my/XRX/src/mom/app/mom/portal/default.portal.xml) 
 * src/mom/app/mom/portal/default.portal.xml 
 * src/mom/app/mom/portal/subeditor.portal.xml 
