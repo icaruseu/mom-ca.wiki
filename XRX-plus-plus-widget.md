@@ -9,7 +9,10 @@ It can have to modes:
 * main widget: The returned HTML will be inserted into the [XRX++-portal](xrx-plus-plus-portal) defined in the XRX++-widget.
 * embedded widget: The returned HTML will be inserted into another XRX++-widget.
 
-To be added:
+The widget builds its HTML page via the [widget module](https://github.com/icaruseu/mom-ca/blob/master/my/XRX/src/core/app/xrx/widget.xqm) which evaluates the references to CSS and JavaScripts defined in the widget and integrates it into the [portal](./XRX-plus-plus-Concepts)
+
+
+# **TODO**: To be added:
 
 * `xrx:init`
 * `xrx:model`
