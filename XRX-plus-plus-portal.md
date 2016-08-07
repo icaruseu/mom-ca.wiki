@@ -4,7 +4,7 @@ The portal document defines a html context for a [widget](xrx-plus-plus-widget).
 
 At the time of writing there are nine portals defined:
 * src/core/app/xrx/portal/empty.portal.xml 
-* src/mom/app/mom/portal/empty.portal.xml 
+* [src/mom/app/mom/portal/default.portal.xml](https://github.com/icaruseu/mom-ca/blob/master/my/XRX/src/mom/app/mom/portal/default.portal.xml) 
 * src/mom/app/mom/portal/default.portal.xml 
 * src/mom/app/mom/portal/subeditor.portal.xml 
 * src/mom/app/mom/portal/fullscreen.portal.xml 
