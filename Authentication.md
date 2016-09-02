@@ -48,4 +48,4 @@ For the community-things the most important (contextually more or less) top-leve
 
 The actual access to managing the respective community-members is done through the "archive" app as mentioned above and only accessible by user-administrators.
 
-Side-Note: Frontend-GUI access for user-administrators is through clicking on "Fonds", then choosing any of the archives, then clicking on "Manage Archivists".
+Side-Note: Frontend-GUI access to archivist assignment for user-administrators is through clicking on "Fonds", then choosing any of the archives, then clicking on "Manage Archivists".
