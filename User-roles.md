@@ -4,7 +4,9 @@
 * html-author (can modify static texts)
 * translator (can modify translations of system messages)
 * user-administrator (can assign and remove roles to users)
-* archivist of a specific archive/collection (can be assigned through choosing any of the archives/collections and clicking on "Manage Archivists": internally called a `community`
+* archivist of a specific archive/collection (can change description of archive and fonds, create and delete fonds, import charters)
+
+If you are a user-adminstrator you can assign user roles are through my-archive > manage-roles
 
 There are the following exist-user groups:
 * admin
