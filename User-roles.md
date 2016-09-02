@@ -6,7 +6,7 @@
 * user-administrator (can assign and remove roles to users)
 * archivist of a specific archive/collection (can change description of archive and fonds, create and delete fonds, import charters)
 
-If you are a user-adminstrator you can assign user roles are through my-archive > manage-roles
+If you are a user-adminstrator you can assign user roles are through my-archive > manage-roles. Only the the role of archivist is assigned in the page of the archive.
 
 There are the following exist-user groups:
 * admin
