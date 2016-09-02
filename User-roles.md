@@ -1,5 +1,5 @@
 * general user (=all other roles romved: can bookmark, save and edit charters, submit modified charters to the moderator for publication, create and publish own collections, create image annotations and submit them to the moderator for publication)
-* moderator (can publish a submitted new version of a charter from 'their' users)
+* moderator (can publish a submitted new version of a charter from 'their' users; own changes are published immediately)
 * metadata-manager (can add data and manage archive/fonds/collection level information)
 * html-author (can modify static texts)
 * translator (can modify translations of system messages)
