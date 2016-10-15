@@ -11,12 +11,14 @@ It can have to modes:
 
 The widget builds its HTML page via the [widget module](https://github.com/icaruseu/mom-ca/blob/master/my/XRX/src/core/app/xrx/widget.xqm#138) which evaluates the references to CSS and JavaScripts defined in the widget and integrates it into the [portal](./XRX-plus-plus-Concepts)
 
+* `xrx:model` defines XForms models which binds input elements to data. The references to the model in the `xrx:view` are handled by BetterForm.
+
 
 # **TODO**: To be added:
 
 * `xrx:init`
-* `xrx:model`
 * widgets only with `xrx:div` but no `xrx:view`?
+* extend on `xrx:model` in particular how BetterForm is part of the processing.
 
 For further development see 
 * [issue #186](/icaruseu/mom-ca/issues/186)
