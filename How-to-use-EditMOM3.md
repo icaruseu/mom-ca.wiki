@@ -10,7 +10,7 @@ In the EditMOM3 editing environment you see four panels:
 
 In the main editor area you see 7 tabs for the input fields
 
-* calendar entry : calendar entry , and date of issue
+* calendar entry : abstract (incl. markup for issuer and receipient), place and date of issue
 * transcription
 * Source (of the data, e.g. if they are taken from an earlier printed edition )
 * Original (archival information, description of the external features and list of annotated image areas)
