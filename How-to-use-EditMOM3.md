@@ -2,6 +2,8 @@ Preliminarily see the [How to Use EditMOM3 Environment-Section](./How-to-Use-Edi
 
 In the EditMOM3 editing environment you see four panels:
 
+![Screenshot EditMOM3](http://images.monasterium.net/illum/images-wiki/image07.png)
+
 * Upper panel ("image area": image, on the right you can select images for current document
 
 * three panels in the bottom area ("editor area"): on the left the editor with a small panel at the top for changing menus, on he right supplementary information (attributes, XML validation)
