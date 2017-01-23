@@ -24,6 +24,8 @@ On a production server, open a suoder terminal (assuming that the name of the su
 
 ## Windows
 
+The system has never been installed on a Windows machine, so do not expect the following to work! But would be glad to hear if you were able to run it!
+
 1. Download and install [GitHub for Windows](https://windows.github.com/).
 
 2. Download and install [Java JDK 6 for Windows](http://www.oracle.com/technetwork/java/javaee/downloads/java-ee-sdk-6u3-jdk-6u29-downloads-523388.html).
