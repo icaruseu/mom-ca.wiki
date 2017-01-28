@@ -8,4 +8,5 @@
 * "add bookmarked charter to collection": creates an empty XML from the template in the collection, adding an `<atom:link rel="versionOf" href="[ATOM:ID]">` to the atom-header
 * "publish collection": copies the charter data from the user-space (user/metadata.charters) to metadata.charters.public and the collection data from user/metadata.mycollection to metata.mycollection.public
 
-* [Code structure of the editor](./Code-structure-of-EditMOM3)
+
+* [Code structure of EditMOM3](./Code-structure-of-EditMOM3)
