@@ -1,7 +1,7 @@
 # VdU-Edit:
-* "Save and edit": creates an `xrx:saved`-entry in the `user.xml//xrx:saved_list` and copies the actual XML into metadata.charter.saved under the name of the atom:id (replacing / with #)
-* "edit": User changes the copy in metadata.charter.saved
-* "release": ?? and send a notification to the moderator stored in the user.xml
+* "Save and edit": creates an `xrx:saved`-entry in the `user.xml//xrx:saved_list` and copies the actual XML into `metadata.charter.saved` under the name of the atom:id (replacing `/` with `#`)
+* "edit": User modifies the copy in `metadata.charter.saved`
+* "release": ?? and send a notification to the moderator stored in `xrx.user\{user-id}\user.xml`
 * "moderate": ??
 
 # EditMOM3:
