@@ -4,7 +4,7 @@
 * html-author (can modify static texts)
 * translator (can modify translations of system messages)
 * user-administrator (can assign and remove roles to users)
-* archivist of a specific archive/collection (can change description of archive and fonds, create and delete fonds, import charters)
+* archivist of a specific archive/collection (['community'](authentication#community)) (can change description of archive and fonds, create and delete fonds, import charters; can publish [released](Charter-editors#modifying-existing-charters) charters from thier archive/collection)
 
 If you are a user-adminstrator you can assign user roles in the front end through my-archive > manage-roles. Only the the role of archivist is assigned in the page of the archive.
 
