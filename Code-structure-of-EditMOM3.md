@@ -132,6 +132,11 @@ Zentrale Stelle für die Umsetzung ist die Datei [widget.xqm](https://github.com
 
 Für eine Übersicht der umgesetzten XRX-Tags und deren Entsprechungen, siehe: [Translation of XRX-Tags](https://github.com/icaruseu/mom-ca/wiki/Translations-of-XRX-Tags)
 
+# Die kontextbezogenen Element-Menüs in EditMOM3
+
+https://github.com/icaruseu/mom-ca/blob/master/my/XRX/src/mom/app/xmleditor/xsd/cei-collection-editor.xsd.xml definiert, welche Elemente in welchen Menüs aufscheinen.
+Elemente, die hier nicht aufgelistet werden, sind über unbezeichnete Menüs zugänglich.
+
 # Aufbau des Editors 
 Seit dem Commit #[9009b29](https://github.com/StephanMa/mom-ca/commit/9009b299d190279dd39b85c556797a612beab0a4) zum Issue #[340](https://github.com/icaruseu/mom-ca/pull/340/commits) ist der Editor in seinem Aufbau nicht länger statisch. Dieses wurde notwendig, da der Editor zwangsläufig davon ausging, dass alle Urkundenobjekte ein Mindestmaß an Daten beinhalten. Insbesondere Altdaten oder Importe über die Schnittstellen weisen allerdings oft weniger Inhalt aus. Das hatte zur Folge, dass der Editor für solche Urkunden nicht mehr nutzbar war.<br/>
 Der Editor folgt nun folgendem Aufbau:<br/>
