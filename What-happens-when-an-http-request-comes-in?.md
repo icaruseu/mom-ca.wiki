@@ -68,7 +68,7 @@ else
 ```
 And this is where we enter the **inner XRX++ circle for the first time** and where the magic begins.
 
-#MOM-CA: main.xql
+## MOM-CA: main.xql
 So, we move inside the `/db/XRX.live/mom/app/xrx/main.xql` file.
 
 **The magnitude of this main.xql file cannot be exaggerated.** It is hidden so deep down inside the collection hierarchy, that you might happen to overlook it. But it is the de facto heart of the entire application. Once you thoroughly understand what is going on in this file, the "black-box" gains transparency.
