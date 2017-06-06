@@ -17,7 +17,7 @@ Every XRX++-object only inherits from a single super-object. (TODO: only?)
 This is a comprehensive list of all occurrences of ```<xrx:inherits>``` in the source code at the time of writing:
 
 All occurences are within the directory **mom.XRX/my/XRX/src/mom/app/**.
-For brevity the path is shortened, and the ```<xrx:inherits>tag:www.monasterium.net,2011:```[XY]`</xrx:inherits>``` are left out of the following list:
+For brevity the path is shortened, and the ```<xrx:inherits>tag:www.monasterium.net,2011:```[XY]```</xrx:inherits>``` are left out of the following list:
 
 * portal/portal.app.xml:  **/core/app/portal**
 * editor/editor.app.xml:  **/core/app/editor**
