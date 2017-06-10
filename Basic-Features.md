@@ -6,7 +6,7 @@ General users can
 Registered users can
 
 * bookmark documents
-* [edit documents](./User-interventions:-edit-documents) (description, transcription) with [VdUEdit](http://monasterium.net/mom/help) or [EditMOM3](./User-interventions:-How-to-use-EditMOM3)
+* [save and edit documents](./User-interventions:-edit-documents) (description, transcription) with [VdUEdit](http://monasterium.net/mom/help) or [EditMOM3](./User-interventions:-How-to-use-EditMOM3)
  * [How to create indices](./Creating-indices-(places,-persons,-keywords))
 * [manipulate images](./Manipulate-images) (annotate images, create collections of image fragments, manipulate image fragments)
 * create own charter collections
