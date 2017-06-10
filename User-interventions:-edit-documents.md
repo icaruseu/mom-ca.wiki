@@ -16,7 +16,7 @@ You have seven options:
 * View Private Version
 * View version differences between Public Version and Private Version
 * Add a Bookmark to Private Version
-* Edit Private Version (with [VdUEdit ('edit charter')](http://monasterium.net/mom/help) or with [EditMOM3 (beta)}(./User-interventions:-How-to-use-EditMOM3))
+* Edit Private Version (with [VdUEdit ('edit charter')](http://monasterium.net/mom/help) or with [EditMOM3 (beta)](./User-interventions:-How-to-use-EditMOM3))
 * Release Private Version
 * Remove Private Version
  
