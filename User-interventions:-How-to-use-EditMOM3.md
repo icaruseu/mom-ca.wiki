@@ -1,4 +1,4 @@
-Preliminarily see the [How to Use EditMOM3 Environment-Section](./How-to-Use-EditMOM3-Environment).
+Preliminarily see the [How to Use EditMOM3 Environment-Section](./User-interventions:-How-to-Use-EditMOM3-Environment).
 
 In the EditMOM3 editing environment you see four panels:
 
