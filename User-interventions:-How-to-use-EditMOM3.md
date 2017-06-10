@@ -2,7 +2,7 @@ Preliminarily see the [How to Use EditMOM3 Environment-Section](./How-to-Use-Edi
 
 In the EditMOM3 editing environment you see four panels:
 
-![Screenshot EditMOM3](http://images.monasterium.net/illum/images-wiki/image07.png)
+![Screenshot EditMOM3](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/images-wiki/EditMOM3.png)
 
 * Upper panel ("image area": image, on the right you can select images for current document
 
@@ -10,7 +10,7 @@ In the EditMOM3 editing environment you see four panels:
 
 * You can change the size of all panels by clicking on the grey area in the bar which seperates each of panels (simple click opens/closes the panel, you can change the size by holding the click on the grey area an dragging the seperation bar)
 
-In the main editor area you see 7 tabs for the input fields
+In the main editor area you see seven tabs for the input fields
 
 * calendar entry : abstract (incl. markup for issuer and receipient), place and date of issue
 * transcription
