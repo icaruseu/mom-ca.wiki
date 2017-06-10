@@ -6,10 +6,10 @@ In “MyArchiv” click on “My Collections”.
  
 ## Edit My Collections:
 4 Menuitems:
-Create collection
-Bookmarks
-My Collections
-Shared Collections
+* Create collection
+* Bookmarks
+* My Collections
+* Shared Collections
  
  
 ## Create collection:
@@ -17,9 +17,9 @@ Popup appears with a Textfield to Name the new Collection.
 After created the new Collection the Collection Name appears under “My Collections”
  
 ## Create new Charter in collection:
-Click on Collection Name under My Collections. 
-Click on “Create Charter” → New Charter appears.  
-To Edit Charter click on “Default Editor” 
+* Click on Collection Name under My Collections. 
+* Click on “Create Charter” → New Charter appears.  
+* To Edit Charter click on “Default Editor” 
  
  
 ## Add a bookmarked Charter to Collection:
@@ -28,6 +28,6 @@ In “Edit My Collections” click on “Bookmarks” then drag and drop the Cha
  
  
 ## Share a collection:
-Click on checkbox from new created Charter, then click on “Share”.
+Click on checkbox from new created charter, then click on “Share”.
 A Popup appears with a Textfield, insert Email of an Mom-ca user an click on Invite. 
 You can invite more than one User.
