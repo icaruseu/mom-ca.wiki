@@ -4,8 +4,8 @@ XRX++ is an additional code abstraction layer sitting in front of XRX offering a
 [More about XRX++ concepts](XRX-plus-plus-Concepts)
 
 # Flows and Functionalities
-* [From http request to MOM-CA](What-happens-when-an-http-request-comes-in%3F)
-* [Editing a charter](./Charter-editors)
-* [Authentication](./authentication)
+* [From http request to MOM-CA](./MOM-CA:-What-happens-when-an-http-request-comes-in%3F)
+* [Editing a charter](./MOM-CA:-Charter-editors)
+* [Authentication](./MOM-CA:-authentication)
 * ...
 
