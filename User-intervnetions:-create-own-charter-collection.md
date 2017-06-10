@@ -20,6 +20,8 @@ After created the new Collection the Collection Name appears under “My Collect
 * Click on Collection Name under My Collections. 
 * Click on “Create Charter” → New Charter appears.  
 * To Edit Charter click on “Default Editor” 
+
+You can access the charters in your private collection as well via Collections ->  My Collections (Preview) -> {select you collection and your charter, you will find an [EditMOM3](./User-interventions:-How-to-use-EditMOM3)-button in the head}
  
  
 ## Add a bookmarked Charter to Collection:
