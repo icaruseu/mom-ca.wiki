@@ -32,5 +32,5 @@ Sends the private version of charter in the user space to the moderator the user
 The moderators review the modifications of the charter. They can release it to public or send back it to the user for amendments.
  
 ### Remove Charter:
-deletes Private version of Charter. The current Public version remains as it is. 
+deletes the private version of the charter in the user space. The current Public version remains as it is. 
 
