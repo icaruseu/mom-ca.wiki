@@ -1,7 +1,7 @@
 # Modifying existing charters:
-* "Save and edit": creates an `xrx:saved`-entry in the `user.xml//xrx:saved_list` and copies the actual XML into `metadata.charter.saved` under the name of the atom:id (replacing `/` with `#`)
+* "Save and edit": creates an `xrx:saved`-entry in the `{user}.xml//xrx:saved_list` and copies the actual XML into `metadata.charter.saved` under the name of the atom:id (replacing `/` with `#`). Attention: if by any reasons the `/xrx:user/xrx:storage/xrx:saved_list`-path does not exist, the service cannot create the entry in the {user}.xml.
 * "edit": User modifies the copy in `metadata.charter.saved`
-* "release": ?? and send a notification to the moderator stored in `xrx.user\{user-id}\user.xml`
+* "release": ?? and send a notification to the moderator stored in `xrx.user\{user-id}\{user}.xml`
 * "moderate": ??
 
 # Creating a new charter via the MyCollections environment:
