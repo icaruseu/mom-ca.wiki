@@ -1,4 +1,4 @@
-Instructions for the new functionalities in MOM -CA (Dec. 2013)
+Instructions for the new functionalities in MOM-CA (Dec. 2013)
 i.e.: Environment for user collections, charter editor (EditMOM3) and
 tool for linking image areas with descriptions
 
