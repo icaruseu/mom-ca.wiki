@@ -49,7 +49,7 @@ In the main editor area you see 7 tabs for the input fields
   * index: content analysis , for example, Exhibitors and receiver , personal name , town name , index entry
   * references : References to other documents , footnotes etc.
   * formulary : Diplomatic form
-  * # : currently anassigned
+  * `#` : currently unassigned
 * The menus change by the current context (tab / box / label / existant markup)
 * you can store attributes to the input areas and the markup.
 
