@@ -5,6 +5,10 @@ The authentication control is addressed by `xrx:auth` in the widgets, services a
 The role of a user is defined in the element `xrx:role` in the `$user-id.role.xml` document in the user's collection. The element contains the [user roles](User-roles).
 
 # Community
+Frontend-GUI access to archivist assignment for user-administrators is through 
+1. defining a user as archivist in MyArchive > Manage Roles -> Archivists
+2. assigning archivist to archive: select the appropriate archives, then clicking on "Manage Archivists".
+
 A "community" contains all users with special rights to a collection or archive. The community-membership of a user is defined by the `$user-id.community.xml` in the user's collection. It refers to the `atom:id` of the archival fonds.
 
 The [community-module](https://github.com/icaruseu/mom-ca/blob/master/my/XRX/src/core/app/auth/community.xqm) handles the modification of community membership.
@@ -51,5 +55,3 @@ https://github.com/icaruseu/mom-ca/blob/master/my/XRX/src/core/app/auth/auth.app
 For the community-things the most important (contextually more or less) top-level XQuery-modules are of course `community.xqm` and `member.xqm`
 
 The actual access to managing the respective community-members is done through the "archive" app as mentioned above and only accessible by user-administrators.
-
-Side-Note: Frontend-GUI access to archivist assignment for user-administrators is through clicking on "Fonds", then choosing any of the archives, then clicking on "Manage Archivists".
