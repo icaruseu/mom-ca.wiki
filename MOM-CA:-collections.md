@@ -6,7 +6,7 @@ These MOM-CA-collections (not to be confounded with the collections used by eXis
 
 MOM-CA-collections are identified by atom:id entries, in which the local ID is either the ID defined when a metadata manager creates the collection or an UUID assigned when a user creates a private collection.
 
-Metadata of MOM-CA-collections is stored in CEI files (with standard MOM-CA atom wrapper) in eXist-collections carrying the name of the local ID defined when creating the collection. The files are stored in a eXist-collection with the local ID as name.
+Metadata of MOM-CA-collections is stored in CEI files (with standard MOM-CA atom wrapper) in eXist-collections carrying the name of the local ID defined when creating the collection (e.g. `metadata.collection.public/DO/DO.cei.xml`). The files are stored in a eXist-collection with the local ID as name (e.g. `metadata.mycollection.public/a190bdab-1e64-4a4a-a969-36c77120e3e6/a190bdab-1e64-4a4a-a969-36c77120e3e6.mycollection.xml`).
 
 Imported collections and meta-collections store these files in the eXist collection `metadata.collection.public`. Public user collections store it in the eXist-collection `metadata.mycollection.public`.
 
