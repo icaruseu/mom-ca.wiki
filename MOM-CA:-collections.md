@@ -10,6 +10,19 @@ Metadata of MOM-CA-collections is stored in CEI files (with standard MOM-CA atom
 
 Imported collections and meta-collections store these files in the eXist collection `metadata.collection.public`. Public user collections store it in the eXist-collection `metadata.mycollection.public`.
 
+The atom-wraper for metadata of MOM-CA-collections can contain MOM-CA related information on sharing (private collections) and keywords for the display in the collection app:
+e.g.
+```
+<xrx:sharing xmlns:xrx="http://www.monasterium.net/NS/xrx">
+  <xrx:visibility>private</xrx:visibility>
+  <xrx:user/>
+</xrx:sharing>
+<xrx:keywords xmlns:xrx="http://www.monasterium.net/NS/xrx">
+  <xrx:keyword>Illuminierte Urkunden</xrx:keyword>
+</xrx:keywords>
+```
+Metadata contains information on image server (`cei:image_server_address`) of the MOM-CA-collection in the `cei:front` section. Information on the country is stored in `cei:provenance/cei:country`).
+
 Example metadata of a **meta-collection**:
 ```
 <cei:cei xmlns:cei="http://www.monasterium.net/NS/cei">
