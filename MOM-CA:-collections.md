@@ -12,7 +12,16 @@ Imported collections and meta-collections store these files in the eXist collect
 
 Example metadata of a **meta-collection**:
 ```
-<cei:cei xmlns:cei="http://www.monasterium.net/NS/cei"><cei:teiHeader><cei:fileDesc><cei:titleStmt><cei:p/></cei:titleStmt><cei:sourceDesc><cei:p/></cei:sourceDesc></cei:fileDesc></cei:teiHeader><cei:text type="collection"><cei:front><cei:image_server_address/><cei:image_server_folder/><cei:provenance abbr="" pid="DOZA">Sammlung Deutscher Orden</cei:provenance><cei:publicationStmt><cei:availability n="ENRICH" status="restricted"/></cei:publicationStmt><cei:div type="preface">...</cei:div></cei:div><cei:sourceDesc/></cei:front>
-<cei:group><cei:text id="tag:www.monasterium.net,2011:/fond/AT-DOZA/Urkunden" type="fond"/><cei:text id="tag:www.monasterium.net,2011:/fond/DE-HStAMa/Urk.37" type="fond"/><cei:text id="tag:www.monasterium.net,2011:/fond/DE-StALB/DOMergentheimOriginalurkundenI" type="fond"/><cei:text id="tag:www.monasterium.net,2011:/fond/DE-StALB/DOMuehringenHauskomtur" type="fond"/>
-</cei:group></cei:text></cei:cei>
+<cei:cei xmlns:cei="http://www.monasterium.net/NS/cei">
+  <cei:teiHeader><cei:fileDesc><cei:titleStmt><cei:p/></cei:titleStmt><cei:sourceDesc><cei:p/></cei:sourceDesc></cei:fileDesc></cei:teiHeader>
+  <cei:text type="collection">
+    <cei:front><cei:image_server_address/><cei:image_server_folder/><cei:provenance abbr="" pid="DOZA">Sammlung Deutscher Orden</cei:provenance><cei:publicationStmt><cei:availability n="ENRICH" status="restricted"/></cei:publicationStmt><cei:div type="preface">...</cei:div></cei:div><cei:sourceDesc/></cei:front>
+    <cei:group>
+      <cei:text id="tag:www.monasterium.net,2011:/fond/AT-DOZA/Urkunden" type="fond"/>
+      <cei:text id="tag:www.monasterium.net,2011:/fond/DE-HStAMa/Urk.37" type="fond"/>
+      <cei:text id="tag:www.monasterium.net,2011:/fond/DE-StALB/DOMergentheimOriginalurkundenI" type="fond"/>
+      <cei:text id="tag:www.monasterium.net,2011:/fond/DE-StALB/DOMuehringenHauskomtur" type="fond"/>
+    </cei:group>
+  </cei:text>
+</cei:cei>
 ```
