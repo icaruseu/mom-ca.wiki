@@ -9,5 +9,6 @@ XRX++ is an additional code abstraction layer sitting in front of XRX offering a
 * [Authentication](./MOM-CA:-authentication)
 * [Collections of charters](./MOM-CA:-collections)
 * [Data structures in eXist-DB](./MOM-CA:Data-structure)
+* [Versioning](./MOM-CA:-versioning)
 * ...
 
