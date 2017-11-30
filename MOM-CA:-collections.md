@@ -10,6 +10,14 @@ Metadata of MOM-CA-collections is stored in CEI files (with standard MOM-CA atom
 
 Imported collections and meta-collections store these files in the eXist collection `metadata.collection.public`. Public user collections store it in the eXist-collection `metadata.mycollection.public`.
 
+The name of imported MOM-CA-collection are stored in `cei:provenance/text()`. User collections use `cei:teiHeader/cei:fileDesc/cei:titleStmt/cei:title`. Any future development should prefer the last solution.
+
+Metadata contains information on image server (`cei:image_server_address`) of the MOM-CA-collection in the `cei:front` section.
+
+Information on the country is stored in `cei:provenance/cei:country`.
+
+`cei:front` contains additional information from legacy projects: `cei:user_name`, `cei:password`, `cei:publicationStmt/cei:availability[@n="ENRICH"][@status="restricted"]`. The further use of this is deprecated.
+
 The atom-wraper for metadata of MOM-CA-collections can contain MOM-CA related information on sharing (private collections) and keywords for the display in the collection app:
 e.g.
 ```
@@ -21,7 +29,6 @@ e.g.
   <xrx:keyword>Illuminierte Urkunden</xrx:keyword>
 </xrx:keywords>
 ```
-Metadata contains information on image server (`cei:image_server_address`) of the MOM-CA-collection in the `cei:front` section. Information on the country is stored in `cei:provenance/cei:country`).
 
 Example metadata of a **meta-collection**:
 ```
