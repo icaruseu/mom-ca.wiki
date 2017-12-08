@@ -6,7 +6,7 @@ The necessary CSS and JavaScript can be coded explicitely or imported via a refe
 `xrx:variables` defines the locally defined variables. `xrx:constructor` defines parameters to be passed to the widget.
 
 It can have to modes:
-* main widget: The returned HTML will be inserted into the [XRX++-portal](xrx-plus-plus-portal) defined in the XRX++-widget.
+* main widget: The returned HTML will be inserted into the [XRX++-portal](xrx-plus-plus-portal) referenced in the XRX++-widget.
 * embedded widget: The returned HTML will be inserted into another XRX++-widget.
 
 The widget builds its HTML page via the [widget module](https://github.com/icaruseu/mom-ca/blob/master/my/XRX/src/core/app/xrx/widget.xqm#138) which evaluates the references to CSS and JavaScripts defined in the widget and integrates it into the [portal](./XRX-plus-plus-Concepts)
