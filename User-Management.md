@@ -1,4 +1,4 @@
-user-administrators can assign the [roles](./User-roles) to users via `My Archive > Manage roles`:
+user-administrators can assign the [roles](./MOM-CA-User-roles) to users via `My Archive > Manage roles`:
 
 * **simple user** (=all other roles romved: can bookmark, save and edit charters, submit modified charters to the moderator for publication, create and publish own collections, create image annotations and submit them to the moderator for publication)
 
