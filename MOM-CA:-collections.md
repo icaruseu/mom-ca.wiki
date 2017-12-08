@@ -10,7 +10,7 @@ Metadata of MOM-CA-collections is stored in CEI files (with standard MOM-CA atom
 
 Imported collections and meta-collections store these files in the eXist collection `metadata.collection.public`. Public user collections store it in the eXist-collection `metadata.mycollection.public`.
 
-The name of imported MOM-CA-collection are stored in `cei:provenance/text()`. User collections use `cei:teiHeader/cei:fileDesc/cei:titleStmt/cei:title`. Any future development should prefer the last solution.
+The name of imported MOM-CA-collections are stored in `cei:provenance/text()`. User collections use `cei:teiHeader/cei:fileDesc/cei:titleStmt/cei:title`. Any future development should prefer the last solution.
 
 Metadata contains information on image server (`cei:image_server_address`) of the MOM-CA-collection in the `cei:front` section.
 
