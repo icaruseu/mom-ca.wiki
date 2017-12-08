@@ -1,6 +1,11 @@
 A "widget" defines a part of the application visible to the user.
 
-The XRX++-widget returns a HTML fragment. The HTML fragment to be returned is defined in `xrx:view`. `xrx:view` can contain explicit HTML, refer to definitions of html-divisions (`xrx:divs`), to XRX++-embedded widgets or a XRX++-template.
+The XRX++-widget returns a HTML fragment. The HTML fragment to be returned is defined in `xrx:view`. `xrx:view` can 
+* contain explicit HTML, 
+* refer to 
+  * definitions of html-divisions (`xrx:divs`), 
+  * XRX++-embedded widgets (`xrx:subwidget`), or 
+  * a XRX++-template.
 The necessary CSS and JavaScript can be coded explicitely or imported via a reference to XRX++ CSS and XRX++ JavaScript objects (`xrx:csss` resp. `xrx:jss`).
 
 `xrx:variables` defines the locally defined variables. `xrx:constructor` defines parameters to be passed to the widget.
