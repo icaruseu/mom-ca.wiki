@@ -1,7 +1,7 @@
 MOM-CA organises the charters into "archival fonds" (representing the organisation of the physical charters in the archives) and "collection" (charters organised by users).
 These MOM-CA-collections (not to be confounded with the collections used by eXist-db to group single xml-documents) can be:
 * collections of charters _imported_ via the [import workflow](./import)
-* collections of charters _created in the _private_ space of user and published via the my-collections-edit environment. This includes private collections with public charters only hooked-in via the `@source` reference.
+* collections of charters created in the _private_ space of user and published via the my-collections-edit environment. This includes private collections with public charters only hooked-in via the `@source` reference.
 * collections of charters as _meta-collections_ of archival fonds created by referencing the original fond via the atom:id of the original fond in `cei:group/cei:text/@id` (example below).
 
 MOM-CA-collections are identified by atom:id entries, in which the local ID is either the ID defined when a metadata manager creates the collection or an UUID assigned when a user creates a private collection.
