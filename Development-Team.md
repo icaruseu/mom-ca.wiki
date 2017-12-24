@@ -3,12 +3,12 @@ The current MOM-CA development team are:
 * [Jan Bigalke](/JBigalke) (Cologne)
 * [Martina Bürgermeister](/maburg) (Graz)
 * [Simon Hoffmann](/s1hofmann) (Erlangen)
-* [Daniel Jeller](yngwi) (Vienna) (Master Merger)
+* [Daniel Jeller](/yngwi) (Vienna) (Master Merger)
 * [Stephan Makowski](/StephanMa) (Cologne)
-* [Marcello Perathoner](/MarcelloPerathoner) (Cologne)
 * [Gerlinde Schneider](/digsc) (Graz)
 * [Bernhard Strecker](/strec) (Cologne)
 * [Georg Vogeler](/GVogeler) (Graz)
+* [Chris Theysen](/CTeyson) (Cologne)
 
 You can contact the team at technik@monasterium.net
 
