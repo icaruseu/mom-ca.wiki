@@ -14,7 +14,7 @@ Registered users can
 Special users can
 
 * review user changes (moderators only)
-* [manage metadata on archives and collections](./manage-metadata on-archives-and-collections) (metadata manager only)
+* [manage metadata on archives and collections](./manage-metadata-on-archives-and-collections) (metadata manager only)
 * [import new data](./Import) (metadata manager only)
 * [translate system messages](i18n-environment) (translators only)
 * [manage users](./User-Guide:-User-Management) (user manager only)
