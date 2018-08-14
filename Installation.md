@@ -88,6 +88,7 @@ Install the XRX environment by calling the following ant task:
 
 `ant install`
 
+
 # Start and Stop the XRX Server
 
 Start the server with:
@@ -101,6 +102,15 @@ Restart the server with:
 Stop the server with:
 
 `ant stop`
+
+# Initial (admin) user
+
+`ant init-user`
+
+# Deploy Index configuration
+
+`ant deploy-exist-xconf`
+
 
 After starting the server, the MOM-CA homepage is reachable under <http://localhost:8181>  (assuming that you configured port _8181_ in _build.properties.xml_ and installed the platform on a _localhost_).
 
