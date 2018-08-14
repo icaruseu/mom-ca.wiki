@@ -110,6 +110,10 @@ Stop the server with:
 # Deploy Index configuration
 
 `ant deploy-exist-xconf`
+Use exide to reindex the DB:
+`xmldb:reindex("/db")`
+
+
 
 
 After starting the server, the MOM-CA homepage is reachable under <http://localhost:8181>  (assuming that you configured port _8181_ in _build.properties.xml_ and installed the platform on a _localhost_).
