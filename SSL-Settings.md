@@ -4,6 +4,7 @@ Commands for exporting the certchain from letsencrypt and import to keystore:
 
 ```sudo keytool -importkeystore -srckeystore keystore.pkcs12 -srcstoretype PKCS12 -destkeystore mom.XRX/localhost/tools/jetty/etc/KeyStore.jks```
 
+Before replacing old one:
 ```sudo keytool -delete -alias jetty -keystore mom.XRX/localhost/tools/jetty/etc/KeyStore.jks```
 
 Keystorepassword: Standardadminpassword
