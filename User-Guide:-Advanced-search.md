@@ -1,3 +1,1 @@
-In the advanced search (beta) (http://monasterium.net/mom/search2) you can drill down to the part of list of charters containing your search term. After submitting the search with the standard syntax you see a list of categories in which the term occurs on the left side. After the name of the category, archive, or collection you find the number of charters containing the search term in this category. 
-
-Select/deselect the categories, archives and collections you are interested in and click on one of the buttons with the arrow to apply the selection.
+[Deprecated, as search2 has become [standard search](./User-Guide:-Standard-search)
