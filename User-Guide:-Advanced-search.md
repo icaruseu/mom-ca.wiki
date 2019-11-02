@@ -1,1 +1,1 @@
-[Deprecated, as search2 has become [standard search](./User-Guide:-Standard-search)
+Deprecated, as search2 has become [standard search](./User-Guide:-Standard-search)
