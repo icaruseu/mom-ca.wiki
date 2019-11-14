@@ -1,3 +1,5 @@
+There is dockerized version of the installation at https://github.com/icaruseu/momca-docker. Please check first, if this fits to your use case.
+
 # Setup Your Linux Environment
 
 **MOM-CA currently works with Java version 6 only!**
