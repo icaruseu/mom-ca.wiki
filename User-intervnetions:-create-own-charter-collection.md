@@ -33,3 +33,6 @@ In “Edit My Collections” click on “Bookmarks” then drag and drop the Cha
 Click on checkbox from new created charter, then click on “Share”.
 A Popup appears with a Textfield, insert Email of an Mom-ca user an click on Invite. 
 You can invite more than one User.
+
+## Preview a private collection
+If you are logged in and access Monasterium.net via the "collections" menu (https://www.monasterium.net/mom/collections) you see a "My Collections (Preview)" function in the red box on the right. There you can see a preview of your own charter description. In this preview you can select a single collection, manage it (remove, edit the preface) and download it ("Download collection as XML/CEI").
