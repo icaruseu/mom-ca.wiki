@@ -4,7 +4,7 @@ Internally MOM-CA uses the CEI-Monasterium schema (http://www.monasterium.net/mo
 
 To import data in these or other formats there is a import wizard helping you with test routines, simulations and storage of preliminary used files like conversion stylesheets. The wizard accepts the original data, shows you in case you have to use a conversion stylesheet an editor for your stylesheet, validates the result against the MOM-CEI schema, lets you simulate the ingest and finally does the ingest.
 
-To use the import wizard you have to be asigned the ['metadata-manager' role](./MOM-CA:-User-roles). Before you start the wizard, you have to create the collection or fonds in which you want to import the data. After the import you can preview the data from the last step in the wizard or via the list of fonds / collections to be published ( `archives -> publish fond` resp. `collections -> publish collection`.
+To use the import wizard you have to be asigned the ['metadata-manager' role](./MOM-CA:-User-roles). Before you start the wizard, you have to create the collection or fonds in which you want to import the data. After the import you can preview the data from the last step in the wizard or via the list of fonds / collections to be published ( `archives -> publish fond` resp. `collections -> publish collection`. This is also the place to publish imported fonds/collections. When reimporting a fonds/collection the existing public data will be replaced completely.
 
 # CEI
 
