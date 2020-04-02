@@ -4,6 +4,8 @@ Internally MOM-CA uses the CEI-Monasterium schema (http://www.monasterium.net/mo
 
 To import data in these or other formats there is a import wizard helping you with test routines, simulations and storage of preliminary used files like conversion stylesheets. The wizard accepts the original data, shows you in case you have to use a conversion stylesheet an editor for your stylesheet, validates the result against the MOM-CEI schema, lets you simulate the ingest and finally does the ingest.
 
+To use the import wizard you have to be asigned the ['metadata-manager' role](./MOM-CA:-User-roles).
+
 # CEI
 
 The [CEI-MOM-schema](http://www.monasterium.net/mom/resource/?atomid=tag:www.monasterium.net,2011:/mom/resource/xsd/cei) defines the elements and attribtutes to be editable in the MOM-CA-editor at ./xs:annotation/xs:appinfo/xrxe:relevant, so it is a good decision to map your data preferable to these elements. [Stiftsarchiv Geras, Urkunden 1303 VII 12](http://www.mom-ca.uni-koeln.de/mom/atom/GET/metadata.charter.public/AT-StiAGe/Urkunden/1303_VII_12.cei.xml) gives you an example with extensive markup (although it does not include the full range of possible markup). The only mandatory elements are cei:idno and cei:issued/cei:date@value (default: 99999999 representing an unkown date) for each charter.
