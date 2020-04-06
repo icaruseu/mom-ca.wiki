@@ -8,6 +8,8 @@ For the code see https://github.com/icaruseu/mom-ca
 
 ## Getting started
 
+** (Docker version of the MOM-CA-framework)[https://github.com/icaruseu/momca-docker]
+
 **Server Administration**
 
 1. [Installation](./Installation)
@@ -22,10 +24,11 @@ For the code see https://github.com/icaruseu/mom-ca
 
 The [team](./Development-Team)
 
-The development is supported by the [CO:OP-project](http://coop-project.eu/).
+The development is supported by the [CO:OP-project](http://coop-project.eu/) and the [FWF](https://www.fwf.ac.at/) in various projects.
 
 ![CO:OP-project logo](http://coop-project.eu/wp-content/themes/coop_theme/images/coop-logo.png)
 ![EU - Creative Europe Program](http://coop-project.eu/wp-content/themes/coop_theme/images/creative_europe_logo.jpg)
+![FWF](https://static.uni-graz.at/fileadmin/_processed_/2/9/csm_fwf-logo_var2_426ab71c4f.jpg)
 
 
 
