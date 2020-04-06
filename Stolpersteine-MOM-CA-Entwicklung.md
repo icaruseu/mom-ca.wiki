@@ -27,7 +27,7 @@ Beispiel:
 `--> wird nicht erkannt bei einer xquery Abfrage`
 
 `<tei:tei xmlns:tei="http://www.tei-c.org/ns/1.0/">`
-`--> ist die Schreibweise aus namspaces.txt`
+`--> ist die Schreibweise aus namspaces.txt` (vgl. https://github.com/icaruseu/mom-ca/issues/942)
 
 ## Embedding of icons/images
 Bilder werden in der XRX-Umgebung über <xrx:resource type="image/..."> eingefügt, da eXist Binärdaten nur in der Base64-Kodierung verarbeitet.
