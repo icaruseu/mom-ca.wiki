@@ -8,7 +8,8 @@ For the code see https://github.com/icaruseu/mom-ca
 
 ## Getting started
 
-** (Docker version of the MOM-CA-framework)[https://github.com/icaruseu/momca-docker]
+**Docker version of the MOM-CA-framework**
+https://github.com/icaruseu/momca-docker
 
 **Server Administration**
 
