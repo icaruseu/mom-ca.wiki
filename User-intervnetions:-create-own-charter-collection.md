@@ -2,7 +2,7 @@
 User must be logged in.
  
 # How to Proceed:
-In “MyArchiv” click on “My Collections”.
+In “MyArchiv” click on “[My Collections](https://www.monasterium.net/mom/my-collections-edit)”.
  
 ## Edit My Collections:
 4 Menuitems:
@@ -11,23 +11,25 @@ In “MyArchiv” click on “My Collections”.
 * My Collections
 * Shared Collections
  
- 
 ## Create collection:
-Popup appears with a Textfield to Name the new Collection.
-After created the new Collection the Collection Name appears under “My Collections”
+Popup appears with a text field to name the new Collection.
+After created the new collection the collection name appears under “My Collections”
  
-## Create new Charter in collection:
-* Click on Collection Name under My Collections. 
-* Click on “Create Charter” → New Charter appears.  
+## Create a new charter in your own collection:
+* Click on collection name under "My Collections". 
+* Click on “Create Charter” → new charter appears, with default values for title ("New Charter") and issue date ("99999999" = undated).
 * To Edit Charter click on “Default Editor” 
 
 You can access the charters in your private collection as well via Collections ->  My Collections (Preview) -> {select you collection and your charter, you will find an [EditMOM3](./User-interventions:-How-to-use-EditMOM3)-button in the head}
  
  
-## Add a bookmarked Charter to Collection:
-In Charterview “Add Bookmark”
-In “Edit My Collections” click on “Bookmarks” then drag and drop the Charter on Collection under “My Collections” 
- 
+## Add a bookmarked charter to collection:
+Display the charter in its original context. Click “Add Bookmark”. 
+The select “Edit My Collections” and click on “Bookmarks”. Drag and drop the charter on the target collection under “My Collections” 
+If you want to use the description of the charter from the source, select (white background) the "public version" in the "display" column. If you prefer to display your own description of the charter, select your "own version".
+
+## Copy the description of a charter to your collection:
+Go the charter you want do use as base description for your own. Click on "Copy charter". Select your collection, in which the charter should appear. You will be warned about possible consequences on intellectual property. After accepting this, the copy process will take a while. You will then find the charter in your "My Collections" area or in the [preview of your collection](#preview-a-private-collection)
  
 ## Share a collection:
 Click on checkbox from new created charter, then click on “Share”.
