@@ -26,7 +26,7 @@ You can access the charters in your private collection as well via Collections -
 ## Add a bookmarked charter to collection:
 Display the charter in its original context. Click “Add Bookmark”. 
 The select “Edit My Collections” and click on “Bookmarks”. Drag and drop the charter on the target collection under “My Collections” 
-If you want to use the description of the charter from the source, select (white background) the "public version" in the "display" column. If you prefer to display your own description of the charter, select your "own version".
+If you want to use the description of the charter from the source, select the "public version" in the "display" column (button "public version" will get a white background). If you prefer to display your own description of the charter, select your "own version".
 
 ## Copy the description of a charter to your collection:
 Go the archival fond/collection containing the charter you want do use as base description for your own. Go there to the full display of your charter. Then, click on "Copy charter". Select your collection, in which the charter should appear. You will be warned about possible consequences on intellectual property. After accepting this, the copy process will take a while. You will then find the charter in your "My Collections" area or in the [preview of your collection](#preview-a-private-collection)
