@@ -5,7 +5,7 @@ User must be logged in and the charter must not be in use by another user.
 
 ## How to proceed: 
 * Navigate to Charter. 
-* In charter view click on “Save and edit charter”. The user functionalities will then change from "save and edit charter" to "[Edit charter](http://monasterium.net/mom/help)" and "[Edit charter with EditMOM3 (beta)](./User-interventions:-How-to-use-EditMOM3)". As the default Editor (VdUEdit) has some flaws and will be replace by EditMOM3 in the near future, we recommend to use the EditMOM3 (beta).
+* In charter view click on “Save and edit charter”. The user functionalities will then change from "save and edit charter" to "[Edit charter](./User-interventions:-How-to-use-EditMOM3)".
 
 ## Work on saved Charters:
 You can access your save saved charters under “MyArchive” clicking on “..saved”. All Saved Charters will be listed.
@@ -21,7 +21,7 @@ You have seven options:
 * Remove Private Version
  
  
-### Version Difference:
+### Version Difference: 
 Compares the Versions of Charter. The symbols used have the following meanings:
 * Green colour: In Private Version added
 * Red colour with strikethrough: In Privat Version deleted
