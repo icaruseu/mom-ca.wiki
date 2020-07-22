@@ -7,23 +7,37 @@ An interactive tutorial can be found at http://monasterium.net/tut_edit/
 [more extensive German version](https://docs.google.com/document/d/1QsFodbmuOld4ZAmnURR2tKewE1tgRo1cGxpaIUy92Mw/edit?usp=sharing)
 
 # create new user collection/access existing user collections
+see the extensive description in [the wiki page "Create your own charter collection"](./User-interventions:-create-own-charter-collection)
+
 * register/login
-* Collections> Edit -My- Collections 
-> create new or click on the existing collection
+* Collections > [Edit-My-Collections](https://www.monasterium.net/mom/my-collections-edit)
+> "create new" or click on the existing collection
+
+Each collection will displays the documents of the collection with the following columns:
+  * Date (default is 99999999 = undated charter). You can change this the [editor](./User-interventions:-How-to-use-EditMOM3).
+  * the new version of the document ("New Charter " as the default). You can change this the [editor](./User-interventions:-How-to-use-EditMOM3).
+  * Selection for display as "Public version" and "own version". Your current selection has the white back ground. "Public version" displays the description from original document instead of the new description
+  * Link to the original document
+
 # Transfer document into a collection
+see the extensive description in the [wiki page "Create your own charter collection"](./User-interventions:-create-own-charter-collection)
+
 * set a bookmark for the document to be copied into the user collection in the standard environment of MOM 
 * Go to My-Collections
 * Select Bookmarks> drag and drop the desired document into the target collection
 * Select collection : displays the documents of the collection with the following columns
-* Date (default is 99999999 , can be changed in the editor )
-* the new version of the document ("New Charter " as the default , in the editor ( idno , calendar entry ) will be changed)
-* Selection for display as link / new version as
-* Link to the original document
+  * Date (default is 99999999 , can be changed in the editor )
+  * the new version of the document ("New Charter " as the default , in the editor ( idno , calendar entry ) will be changed)
+  * Selection for display as "Public version" and "own version". "Public version" displays the description from original document instead of the new description
+  * Link to the original document
 
 # Create new document in collection
 * Change to My-Collections
 * Select the desired collection
 * Button " New Charter "
+
+You can also copy an existing description of a charter into your own collection (see [wiki page](./User-interventions:-create-own-charter-collection#copy-the-description-of-a-charter-to-your-collection).
+
 # Edit document
 
 ##  Editing description / transcription
