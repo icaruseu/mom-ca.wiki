@@ -38,3 +38,4 @@ You can invite more than one User.
 
 ## Preview a private collection
 If you are logged in and access Monasterium.net via the "collections" menu (https://www.monasterium.net/mom/collections) you see a "My Collections (Preview)" function in the red box on the right. There you can see a preview of your own charter descriptions as it would look like when published. In this preview you can select a single collection, manage it (remove, edit the preface) and download it ("Download collection as XML/CEI").
+Please note, that the preview will disply your own versions of the documents. In case you've selected the public version to be displayed, only the published version of your collection will display the description from the source, not the preview.
