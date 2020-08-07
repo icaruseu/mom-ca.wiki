@@ -1,5 +1,3 @@
-Preliminarily see the [How to Use EditMOM3 Environment-Section](./User-interventions:-How-to-Use-EditMOM3-Environment).
-
 In the EditMOM3 editing environment you see four panels:
 
 ![Screenshot EditMOM3](https://raw.githubusercontent.com/icaruseu/mom-ca/master/wiki/images-wiki/EditMOM3.png)
@@ -40,3 +38,5 @@ In the "attribute" panel on the right you can add information to the currently s
 * `key` (available for place and person names): refers to an unique identifier, either in monasterium.net or on the internet. Use the URI of the entity (e.g. from wikidata, geonames, or prosopographical resources) for external resource. The key-attribute to person names provides an autocomplete functionality searching for your term in the person index of Monasterium.net[*](https://www.monasterium.net/mom/index).
 * `index term`s can be linked to glossary entries in Monasterium.net[*](https://www.monasterium.net/mom/index). When you switch the setting in the attribute panel to "controlled vocabularies" you can select from which controlled vocabulary you want to take your terms (`indexType`) and then select the term.
 * the date field carries a `value` and `dateRange` a `from` and a `to` attribute. Both use a specific format to express dates: `(Y)YYYMMDD` (e.g. `8001224` for the christmas eve of the year 800 (24.12.800). You can put `99` for month or date to express unknown information. `99999999` represents a completely unkown date.
+
+This section is work in progress. See also the [How to Use EditMOM3 Environment-Section](./User-interventions:-How-to-Use-EditMOM3-Environment).
