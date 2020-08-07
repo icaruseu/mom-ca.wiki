@@ -72,7 +72,11 @@ The mark up created by these menus is represented by `»«`. These guillemet sig
 # Sharing documents
 You can select a document in your collections and share it with other users by clicking selecting the document and clicking on the "share document" button in the head of the page. You then have to enter the e-mail-adress of the user you want to share your document with. The document will then appear in the section "shared collections" in the collection in which the original user has put it.
 
+# Preview your collection
+In the head of the EditMOM3-collection environment you find a bread-crump navigation which links to the preview of the currently selected collection. You can access the preview via the "My Collections (preview)" link[[*](https://www.monasterium.net/mom/my-collections)] in the "My functions"-area of the collection list
 
+# Downloading your collection
+You can download your private collection as a one XML file (in CEI format) via the [preview of your collection](#preview-your-collection). You find a link to "Download collection as XML/CEI in the "My functions" area.
 
 # #######TODO
 check translation!
