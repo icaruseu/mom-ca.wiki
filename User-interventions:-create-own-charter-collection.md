@@ -2,7 +2,7 @@
 User must be logged in.
  
 # How to Proceed:
-In “MyArchiv” click on “[My Collections](https://www.monasterium.net/mom/my-collections-edit)”.
+In “MyArchiv” click on “My Collections[*](https://www.monasterium.net/mom/my-collections-edit)”.
  
 ## Edit My Collections:
 4 Menuitems:
@@ -29,7 +29,7 @@ The select “Edit My Collections” and click on “Bookmarks”. Drag and drop
 If you want to use the description of the charter from the source, select the "public version" in the "display" column (button "public version" will get a white background). If you prefer to display your own description of the charter, select your "own version".
 
 ## Copy the description of a charter to your collection:
-Go the archival fond/collection containing the charter you want do use as base description for your own. Go there to the full display of your charter. Then, click on "Copy charter". Select your collection, in which the charter should appear. You will be warned about possible consequences on intellectual property. After accepting this, the copy process will take a while. You will then find the charter in your "My Collections" area or in the [preview of your collection](#preview-a-private-collection)
+Go the archival fond/collection containing the charter you want do use as base description for your own. Go there to the full display of your charter. Then, click on "Copy charter". Select your collection, in which the charter should appear. You will be warned about possible consequences on intellectual property. After accepting this, the copy process will take a while. You will then find the charter in your "My Collections" area or in the preview of your collection[*](#preview-a-private-collection)
  
 ## Share a collection:
 Click on checkbox from new created charter, then click on “Share”.
@@ -37,4 +37,4 @@ A Popup appears with a Textfield, insert Email of an Mom-ca user an click on Inv
 You can invite more than one User.
 
 ## Preview a private collection
-If you are logged in and access Monasterium.net via the "collections" menu (https://www.monasterium.net/mom/collections) you see a "My Collections (Preview)" function in the red box on the right. There you can see a preview of your own charter descriptions as it would look like when published. In this preview you can select a single collection, manage it (remove, edit the preface) and download it ("Download collection as XML/CEI").
+If you are logged in and access Monasterium.net via the "collections" menu[*](https://www.monasterium.net/mom/collections) you see a "My Collections (Preview)" function in the red box on the right. There you can see a preview of your own charter descriptions as it would look like when published. In this preview you can select a single collection, manage it (remove, edit the preface) and download it ("Download collection as XML/CEI").
