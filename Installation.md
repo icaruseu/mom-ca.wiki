@@ -2,7 +2,7 @@ There is dockerized version of the installation at https://github.com/icaruseu/m
 
 # Setup Your Linux Environment
 
-Older versions worked with Java version 6 only. We upgraded to eXist 4 - und did not update the following description completly, as the docker version above.
+Older versions worked with Java version 6 only. We upgraded to eXist 4 - und did not update the following description completly, as for the docker version above.
 
 ## Linux
 
