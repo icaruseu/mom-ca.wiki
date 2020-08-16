@@ -9,7 +9,7 @@ Frontend-GUI access to archivist assignment for user-administrators is through
 1. defining a user as archivist in MyArchive > Manage Roles -> Archivists
 2. assigning archivist to archive: select the appropriate archives, then clicking on "Manage Archivists".
 
-A "community" contains all users with special rights to a collection or archive. The community-membership of a user is defined by the `$user-id.community.xml` in the user's collection. It refers to the `atom:id` of the archival fonds.
+A "community" contains all users with special rights to a collection or archive. The community-membership of a user is defined by the `$user-id.community.xml` in the user's collection. It refers to the `atom:id` of the archive.
 
 The [community-module](https://github.com/icaruseu/mom-ca/blob/master/my/XRX/src/core/app/auth/community.xqm) handles the modification of community membership.
 
