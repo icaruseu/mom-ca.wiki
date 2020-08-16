@@ -2,13 +2,9 @@ There is dockerized version of the installation at https://github.com/icaruseu/m
 
 # Setup Your Linux Environment
 
-**MOM-CA currently works with Java version 6 only!**
+Older versions worked with Java version 6 only. We upgraded to eXist 4 - und did not update the following description completly, as the docker version above.
 
 ## Linux
-
-Install a _Java JDK 6_ on your machine. E.g. on Ubuntu with:
-
-`sudo apt-get install openjdk-6-jdk`
 
 Set the JAVA_HOME environment variable, e.g. on Ubuntu mostly with:
 
