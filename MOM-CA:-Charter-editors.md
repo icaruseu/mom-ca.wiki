@@ -1,12 +1,12 @@
 # Modifying existing charters:
-* "Save and edit": creates an `xrx:saved`-entry in the `{user}.xml//xrx:saved_list` and copies the actual XML into `metadata.charter.saved` under the name of the atom:id (replacing `/` with `#`). Attention: if by any reasons the `/xrx:user/xrx:storage/xrx:saved_list`-path does not exist, the service cannot create the entry in the {user}.xml.
-* "edit": User modifies the copy in `metadata.charter.saved`
-* "release": ?? and send a notification to the moderator stored in `xrx.user\{user-id}\{user}.xml`
-* "moderate": ??
+* "Save and edit": creates an `xrx:saved`-entry in the `{USERID}.xml//xrx:saved_list` and copies the current XML into `metadata.charter.saved` under the name of the atom:id (replacing `/` with `#`). Attention: if by any reasons the `/xrx:user/xrx:storage/xrx:saved_list`-path does not exist, the service cannot create the entry in the {USERID}.xml.
+* "edit": User modifies the copy in `metadata.charter.saved`. The charters in their realm are listed in the user's individual profile `xrx.user/{USERID}.xml` in `xrx:saved`. The profile stores for each saved charter the atom:id (`xrx:id`), the date of saving (`xrx:start`) and the release status (`xrx:freigabe` with the default `no`, set to `yes` with the release, and `xrx:release` with the date_time of the release.
+* "release": In the user-profile `xrx:freigabe` is set to `yes`, `xrx:released` is added with the current time. Send a notification mail to the moderator stored in `xrx.user\{USERID}\{user}.xml` in `xrx:moderator`.
+* "moderate": ?? moderator can see diff (...), reject the changes (...), or release the version. "release" 
 
 # Creating a new charter via the MyCollections environment:
-* "add bookmarked charter to collection": creates an empty XML from the template in the collection, adding an `<atom:link rel="versionOf" href="[ATOM:ID]">` to the atom-header
-* "publish collection": copies the charter data from the user-space (user/metadata.charters) to metadata.charters.public and the collection data from user/metadata.mycollection to metata.mycollection.public
+* "add bookmarked charter to collection": creates an empty XML from the template in the collection, adding an `<atom:link rel="versionOf" href="{ATOM:ID}">` to the atom-header
+* "publish collection": copies the charter data from the user-space (`xrx.user/metadata.charters`) to metadata.charters.public and the collection data from user/metadata.mycollection to metata.mycollection.public
 
 
 * [Code structure of EditMOM3](./Code-structure-of-EditMOM3)
