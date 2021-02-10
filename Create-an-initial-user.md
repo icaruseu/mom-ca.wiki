@@ -15,3 +15,5 @@ The file could look like
    <xrx:role>user-administrator</xrx:role>
    <xrx:role>moderator</xrx:role>
 </xrx:roles>`
+
+* add the user to exist-db via exist own user management. The password is stored here.
