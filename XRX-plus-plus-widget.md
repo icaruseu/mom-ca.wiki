@@ -6,17 +6,17 @@ The XRX++-widget returns a HTML fragment. The HTML fragment to be returned is de
   * definitions of html-divisions (`xrx:divs`), 
   * XRX++-embedded widgets (`xrx:subwidget`), or 
   * a XRX++-template.
-The necessary CSS and JavaScript can be coded explicitely or imported via a reference to XRX++ CSS and XRX++ JavaScript objects (`xrx:csss` resp. `xrx:jss`).
+The necessary CSS and JavaScript can be coded explicitly or imported via a reference to XRX++ CSS and XRX++ JavaScript objects (`xrx:csss` resp. `xrx:jss`).
 
 `xrx:variables` defines the locally defined variables. `xrx:constructor` defines parameters to be passed to the widget.
 
-It can have to modes:
+It can have two modes:
 * main widget: The returned HTML will be inserted into the [XRX++-portal](xrx-plus-plus-portal) referenced in the XRX++-widget.
 * embedded widget: The returned HTML will be inserted into another XRX++-widget.
 
 The widget builds its HTML page via the [widget module](https://github.com/icaruseu/mom-ca/blob/master/my/XRX/src/core/app/xrx/widget.xqm#138) which evaluates the references to CSS and JavaScripts defined in the widget and integrates it into the [portal](./XRX-plus-plus-Concepts)
 
-* `xrx:model` defines XForms models which binds input elements to data. The references to the model in the `xrx:view` are handled by BetterForm.
+* `xrx:model` defines XForms models which bind input elements to data. The references to the model in the `xrx:view` are handled by BetterForm.
 
 
 # **TODO**: To be added:
