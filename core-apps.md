@@ -2,8 +2,8 @@
 - auth
 - data
 - editor: the deprecated VdUEdit (dojo based application).
-- htdoc
-- i18n
+- htdoc: a standard HTML WYSIWYG-editor
+- i18n: handling translations of messages and the user interface to manage them
 - metadata
 - oaiinterface
 - portal
