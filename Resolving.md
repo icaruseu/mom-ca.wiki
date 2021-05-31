@@ -1,4 +1,4 @@
-XRX++ identifies the code to be executed when calling an URL by a resolving mechanism. This mechanism splits the URL of the request into the following sections:
+[XRX++](./XRX-plus-plus-Concepts) identifies the code to be executed when calling an URL by a resolving mechanism. This mechanism splits the URL of the request into the following sections:
 
 * Server-URL
 * project identification
