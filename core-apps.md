@@ -1,4 +1,5 @@
-... ToDo ...:
+In the MOM-CA framework provides some core [XRX++-apps](XRX-plus-plus-app):
+
 - auth
 - data
 - editor: the deprecated VdUEdit (dojo based application).
