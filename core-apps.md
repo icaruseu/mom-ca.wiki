@@ -1,0 +1,11 @@
+... ToDo ...:
+- auth
+- data
+- editor: the deprecated VdUEdit (dojo based application).
+- htdoc
+- i18n
+- metadata
+- oaiinterface
+- portal
+- user
+- xrx 
