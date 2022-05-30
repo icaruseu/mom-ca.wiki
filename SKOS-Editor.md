@@ -13,4 +13,4 @@ The editor lists all available concepts from the current SKOS files. The user ca
 When all desired changes have been made, the personal copy of the vocabulary can be published by clicking on the _Publish_-button on the bottom right. The changes are then reviewed by a moderator, and afterwards added to the public file.
 
 # Under the hood
-[work in progress]
+The app is located under `[...]/src/mom/app/skos-editor/`. It consists of one widget, the main editor view, and separate services for adding, removing, and modifying the various SKOS elements, as well as copying the vocabulary file to the user directory and publishing it from there. The services are launched from the main widget via AJAX calls. Those services that update the SKOS file use [eXist-db's XQuery Update Extension](https://exist-db.org/exist/apps/doc/update_ext). The editor used for modifying description texts is [CKEditor](https://ckeditor.com/), which comes included with mom-ca and is available through `<script type="text/javascript" src="/bfResources/scripts/ckeditor/ckeditor.js"/>`.
