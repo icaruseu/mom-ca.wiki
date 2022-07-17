@@ -1,7 +1,7 @@
 General users can
 
-* [browse](./Browsing-MOM-CA) and
-* [search](./Search)
+* [browse](./User-Guide:-Browsing-MOM-CA) and
+* [search](./User-Guide:-Search)
 
 Registered users can
 
