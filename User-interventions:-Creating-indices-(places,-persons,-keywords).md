@@ -9,7 +9,9 @@ To create this kind of information you have to mark up the passage in the descri
 
 Before creating a type consider if your index shouldn't be part of the appropriate description area (e.g. for persons represented by seals the can go into the "seal description", witnesses can be described in the transcription by setting the appropriate mark up from the "indexing" menu around the person mark).
 
-Best practice is to use for the lemma a term that starts with the word by which you want to sort the index and try to use a term which is used in public available controlled vocabularies like [VIAF](http://viaf.org), [geonames](http://geonames.org), the [Vocubulaire Internationale de la Diplomatique](http://www.cei.lmu.de/VID) etc.
+Best practice is to use for the lemma a term that starts with the word by which you want to sort the index and try to use a term which is used in public available controlled vocabularies like [VIAF](http://viaf.org), [geonames](http://geonames.org), the [Vocubulaire Internationale de la Diplomatique (VID)](http://www.cei.lmu.de/VID) etc.
+
+Core vocabularies of diplomatics (VID, [Vocabulaire Internationale de la Sigillographie (VIS)](http://gams.uni-graz.at/o:vis)) are already part of Monasterium.net. You can modify them or create your own SKOS vocabulary with the [SKOS-editor](./SKOS-Editor) of MOM-CA, which is currently under development.
 
 Places and persons can be identified by using the URI (permalink) of the place/person from a controlled vocabulary in the key-attribute. For example: The placename "Vitulano" get's the key-attribute "http://www.geonames.org/3164025" (as referenced in the permalink section of the geonames page for Vitulano).
 
