@@ -1,18 +1,19 @@
-[work in progress, app to be released soon]
-
 # Introduction
 
 The SKOS-Editor-App allows users to modify SKOS files in the database with a simple user interface (currently only the [Glossary of Illuminated Charters](https://www.monasterium.net/mom/index/IllUrkGlossar) is supported, other files coming soon). [SKOS (Simple Knowledge Organization System)](https://www.w3.org/TR/skos-reference/) is a W3C recommendation for the representation of controlled vocabularies such as glossaries, taxonomies, etc. Several such controlled vocabularies are available through the [Monasterium index](https://www.monasterium.net/mom/index).
 
 # Usage
 
-To use the SKOS-Editor, the user first has to select a controlled vocabulary via Search -> Index Search. On the home page of the vocabulary there is a _Create Personal Copy_-Button - clicking this button creates a copy of the vocabulary in the user's personal directory in the database (this is only possible as long as no other user is currently modifying the same vocabulary). 
+To use the SKOS-Editor, the user first has to select a controlled vocabulary via Search -> Index Search. On the home page of the vocabulary there is a _Create Personal Copy_-Button - clicking this button creates a copy of the vocabulary in the user's personal directory in the database (this is only possible as long as no other user is currently modifying the same vocabulary - when that is the case, the button is replaced by a message indicating who is currently using the vocabulary). 
 
 ![Screenshot from 2022-06-01 15-32-16](https://user-images.githubusercontent.com/43009273/171428158-8dd6cb79-0a2a-4ec2-b880-0ccb70a0839d.png)
 
-The editor can now be accessed via MyArchive -> SKOS-Editor.
+The vocabulary can now be accessed via MyArchive -> Saved Vocabularies. This view lists all of the user's saved vocabularies, which can be edited by clicking on 'Open Vocabulary in SKOS-Editor'.
 
-![Screenshot from 2022-06-01 15-34-51](https://user-images.githubusercontent.com/43009273/171428098-d1e63395-0d28-4d53-a4a5-366dcde42a13.png)
+![saved_vocab](https://user-images.githubusercontent.com/43009273/201856422-04274cc6-fbac-4abf-a39c-d2e728257264.png)
+
+![open_editor](https://user-images.githubusercontent.com/43009273/201856429-3b542ed8-c7ed-4e7b-b2cb-453004407ebd.png)
+
 
 The editor lists all available concepts from the current SKOS files. The user can select a concept from the drop-down menu at the top or create a new concept. 
 
