@@ -8,7 +8,7 @@ To use the SKOS-Editor, the user first has to select a controlled vocabulary via
 
 ![Screenshot from 2022-06-01 15-32-16](https://user-images.githubusercontent.com/43009273/171428158-8dd6cb79-0a2a-4ec2-b880-0ccb70a0839d.png)
 
-The vocabulary can now be accessed via MyArchive -> Saved Vocabularies. This view lists all of the user's saved vocabularies, which can be edited by clicking on 'Open Vocabulary in SKOS-Editor'.
+The vocabulary can now be accessed via MyArchive -> Saved Vocabularies. This view lists all of the user's saved vocabularies, which can be edited by clicking on 'Open Vocabulary in SKOS-Editor'. Saved vocabularies can also be deleted from here.
 
 ![saved_vocab](https://user-images.githubusercontent.com/43009273/201856422-04274cc6-fbac-4abf-a39c-d2e728257264.png)
 
@@ -19,7 +19,7 @@ The editor lists all available concepts from the current SKOS files. The user ca
 
 ![Screenshot from 2022-06-01 16-15-17](https://user-images.githubusercontent.com/43009273/171428036-7aa7e715-30c0-4663-be78-6e88d089e909.png)
 
-The editor displays all available _skos:prefLabel_- and _skos:broader_- entries for the selected concept, i.e. preferred labels for the concept in different languages and umbrella terms. Such entries can be added or removed via the app. The description text can be modified in the editor window at the bottom. Changes to the text can be saved to the file by clicking on the _Save_-button on the bottom left.
+The editor displays all available _skos:prefLabel_- and _skos:broader_-entries for the selected concept, i.e. preferred labels for the concept in different languages and umbrella terms. Such entries can be added or removed via the app. The description text can be modified in the editor window at the bottom. Changes to the text can be saved to the file by clicking on the _Save_-button on the bottom left.
 
 When all desired changes have been made, the personal copy of the vocabulary can be published by clicking on the _Publish_-button on the bottom right. The changes are then reviewed by a moderator, and afterwards added to the public file.
 
