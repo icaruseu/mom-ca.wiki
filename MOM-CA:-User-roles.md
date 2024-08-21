@@ -4,7 +4,7 @@
 * **html-author** (can modify static texts)
 * **translator** (can modify translations of system messages)
 * **user-administrator** (can assign and remove roles to users)
-* **archivist** of a specific archive/collection (['community'](MOM-CA:-Authentication#community)) (can change description of archive and fonds, create and delete fonds, import charters; can publish [released](MOM-CA:-Charter-editors#modifying-existing-charters) charters from their archive/collection)
+* **archivist** of a specific archive/collection (['community'](MOM-CA:-Authentication#community)) (can change description of archive and fonds, create and delete fonds, import charters; can publish [released](https://github.com/icaruseu/mom-ca/wiki/MOM-CA:-Charter-editors#modifying-existing-charters) charters from their archive/collection)
 
 If you are a _user-adminstrator_ you can assign user roles in the frontend through `my-archive` > `manage-roles`. Only the role of _archivist_ is assigned in the page of the archive.
 
