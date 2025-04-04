@@ -1,6 +1,6 @@
 # Introduction
 
-The SKOS-Editor-App allows users to modify SKOS files in the database with a simple user interface (currently only the [Glossary of Illuminated Charters](https://www.monasterium.net/mom/index/IllUrkGlossar) is supported, other files coming soon). [SKOS (Simple Knowledge Organization System)](https://www.w3.org/TR/skos-reference/) is a W3C recommendation for the representation of controlled vocabularies such as glossaries, taxonomies, etc. Several such controlled vocabularies are available through the [Monasterium index](https://www.monasterium.net/mom/index).
+The SKOS-Editor-App allows users to modify SKOS files in the database with a simple user interface (currently only the [Glossary of Illuminated Charters](https://www.monasterium.net/mom/index/IllUrkGlossar) is supported, other files coming soon). [SKOS (Simple Knowledge Organization System)](https://www.w3.org/TR/skos-reference/) is a W3C recommendation for the representation of controlled vocabularies such as glossaries, taxonomies, etc. Several such controlled vocabularies are available through the [Monasterium index](https://www.monasterium.net/mom/index). The SKOS-Editor can be started after logging in into MOM-CA via https://www.monasterium.net/mom/skos-editor.
 
 # Usage
 
