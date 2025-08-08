@@ -21,6 +21,15 @@ The editor lists all available concepts from the current SKOS files. The user ca
 
 The editor displays all available _skos:prefLabel_- and _skos:broader_-entries for the selected concept, i.e. preferred labels for the concept in different languages and umbrella terms. Such entries can be added or removed via the app. The description text can be modified in the editor window at the bottom. Changes to the text can be saved to the file by clicking on the _Save_-button on the bottom left.
 
+Preferred labels for different languages
+
+<img width="1215" height="193" alt="grafik" src="https://github.com/user-attachments/assets/b5a93baf-7353-4827-9e16-fef70fea0a97" />
+
+Relationship to a broader concept
+
+<img width="625" height="173" alt="grafik" src="https://github.com/user-attachments/assets/c87b9b42-f09c-470d-879d-c24f5c77ee1a" />
+
+
 When all desired changes have been made, the personal copy of the vocabulary can be published by clicking on the _Publish_-button on the bottom right. The changes are then reviewed by a moderator, and afterwards added to the public file.
 
 ![Screenshot from 2022-06-01 16-17-33](https://user-images.githubusercontent.com/43009273/171427592-301e366d-dd67-490f-ab59-e914a1708a08.png)
