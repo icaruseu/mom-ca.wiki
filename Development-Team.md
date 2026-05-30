@@ -1,5 +1,6 @@
 The current MOM-CA development team are:
 
+* [Florian Atzenhofer-Baumgartner](/atzenhofer)
 * [Jan Bigalke](/JBigalke) (Cologne)
 * [Martina Bürgermeister](/maburg) (Graz)
 * [Simon Hoffmann](/s1hofmann) (Erlangen)
@@ -7,6 +8,7 @@ The current MOM-CA development team are:
 * [Stephan Makowski](/StephanMa) (Cologne)
 * [Gerlinde Schneider](/digsc) (Graz)
 * [Bernhard Strecker](/strec) (Cologne)
+* [Niklas Tscherne](/NTsch) (Graz)
 * [Georg Vogeler](/GVogeler) (Graz)
 * [Chris Theysen](/CTeyson) (Cologne)
 
@@ -20,6 +22,6 @@ They are standing on the work of the following giants (in descending chronologic
 * Mirko Gontek (Cologne)
 * Ben Burkhard (Cologne)
 
-and all those who created the basic technologies
+and all those who created the basic technologies (exist-db, saxon, ...)
 
-who where funded by Österreichischer Nationalfonds, DFG, EU
+who where funded by Österreichischer Nationalfonds, DFG, EU, FWF, ERC
